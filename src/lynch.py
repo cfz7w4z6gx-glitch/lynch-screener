@@ -117,6 +117,28 @@ def eps_track(r):
     return {"status": status, "declines": declines, "negatives": negatives, "n": len(chrono), "years": len(chrono) - 1}
 
 
+def gm_change(r):
+    """Veränderung der Bruttomarge (Prozentpunkte, letztes GJ vs. Vorjahr) oder None."""
+    gm = r.get("gm_hist") or []
+    return gm[0] - gm[1] if len(gm) >= 2 and ok(gm[0]) and ok(gm[1]) else None
+
+
+def inventory_red(r):
+    """Playbook (Turnaround): Lager wächst mehr als doppelt so schnell wie der Umsatz."""
+    inv, sg = r.get("inventory_growth"), r.get("sales_growth")
+    if not (ok(inv) and ok(sg)):
+        return None
+    return inv > 5 and inv > 2 * max(sg, 0)
+
+
+def debt_relapse(r):
+    """Schulden sanken mehrere Quartale in Folge und steigen jetzt wieder. Playbook: 5 Quartale; yfinance liefert meist nur ~5 Quartalswerte, geprüft werden daher 3 Rückgänge."""
+    dq = r.get("debt_q") or []
+    if len(dq) < 4:
+        return None
+    return dq[0] > dq[1] * 1.02 and dq[1] < dq[2] < dq[3]
+
+
 def quality(r, gi, ref):
     """Datenqualität A/B/C aus Quellenzahl, Frische, Analystenzahl, Spannenbreite."""
     pts, why = 0, []
@@ -238,6 +260,10 @@ def tests(r, cat, g, pe):
     if pt and ok(pe5) and pe5 > 0:
         yrs = r.get("pe_avg_years")
         add("pe_hist", "KGV vs. eigener Mehrjahresschnitt", f"{pt:.1f} vs. {pe5:.1f}" + (f" ({yrs} J.)" if yrs else ""), "neutral" if cat == "cyclical" else "pass" if pt < pe5 else "fail", "unter Schnitt erfüllt (Zykliker neutral)")
+    gmc = gm_change(r)
+    if gmc is not None and cat == "fast_grower":
+        add("gross_margin", "Bruttomarge ggü. Vorjahr (PP)", round(gmc, 1), "pass" if gmc >= -1 else "neutral" if gmc >= -3 else "fail",
+            "Playbook: sinkende Bruttomarge signalisiert Wettbewerb. ≥ −1 PP erfüllt, ≥ −3 PP neutral, darunter verfehlt (Schwellen: eigene Annahme)")
     pp, pn_ = r.get("peer_pe"), r.get("peer_n")
     if ok(pp) and ok(r.get("pe_fwd")) and r["pe_fwd"] > 0 and (pn_ or 0) >= 4:
         ratio = r["pe_fwd"] / pp
@@ -362,6 +388,12 @@ def evaluate(ticker, meta, r, ref=None):
         flags.append("Wachstum aus Vergangenheit, kein Konsens")
     if g is not None and g > 50:
         flags.append("Wachstum > 50 %: Lynch warnt")
+    elif g is not None and g > 25 and cat == "fast_grower":
+        flags.append("Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer")
+    eps_out = (r["eps_fwd"] / r["eps_ttm"] - 1) * 100 if ok(r.get("eps_fwd")) and ok(r.get("eps_ttm")) and r["eps_ttm"] > 0 and r["eps_fwd"] > 0 else None
+    if cat == "cyclical" and eps_out is not None and eps_out < -5:
+        flags.append(f"Konsens erwartet {eps_out:.0f} % Gewinnrückgang (Playbook: Zyklus von exzellent auf gut)")
+    ws_sat = bool(ok(r.get("analysts")) and r["analysts"] > 20 and ok(r.get("inst_pct")) and r["inst_pct"] >= 60)
     if gi["kind"] == "fmp+datei" and ok(r.get("g_fmp")):
         mid = r["ov_point"] if ok(r.get("ov_point")) else (r["ov_low"] + r["ov_high"]) / 2
         if abs(r["g_fmp"] - mid) > CONFLICT_PP:
@@ -399,6 +431,11 @@ def evaluate(ticker, meta, r, ref=None):
         "fair_gap_pct": fair, "div_yield": r.get("div_yield"), "ev_fcf": r.get("ev_fcf"),
         "tier": meta.get("tier") or "core", "analysts": r.get("analysts"), "inst_pct": r.get("inst_pct"), "g_hist_pct": r.get("g_hist"),
         "neglected": bool(ok(r.get("analysts")) and r["analysts"] <= 12 and ok(r.get("inst_pct")) and r["inst_pct"] < 60),
+        "g_warn": bool(g is not None and g > 25 and cat == "fast_grower"),
+        "eps_outlook_pct": eps_out, "ws_saturated": ws_sat, "gm_change_pp": gm_change(r), "inventory_red": inventory_red(r), "debt_relapse": debt_relapse(r),
+        "pe_hist_ratio": r["pe_ttm"] / r["pe_5y_avg"] if ok(r.get("pe_ttm")) and r["pe_ttm"] > 0 and ok(r.get("pe_5y_avg")) and r["pe_5y_avg"] > 0 else None,
+        "pe_peer_ratio": r["pe_fwd"] / r["peer_pe"] if ok(r.get("pe_fwd")) and r["pe_fwd"] > 0 and ok(r.get("peer_pe")) and (r.get("peer_n") or 0) >= 4 else None,
+        "insider_buys": r.get("insider_buys"), "perf_3m": r.get("perf_3m"), "perf_3y": r.get("perf_3y"), "inventory_growth": r.get("inventory_growth"), "sales_growth": r.get("sales_growth"),
         "price": r.get("price"), "mcap": r.get("mcap"), "sector": r.get("sector"), "currency": r.get("currency"), "tests": T, "flags": flags, "fetched": r.get("fetched"),
     }
 

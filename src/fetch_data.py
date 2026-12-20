@@ -39,6 +39,33 @@ def hist_cagr(vals):
     return ((v[0] / v[-1]) ** (1 / (len(v) - 1)) - 1) * 100
 
 
+def gross_margins(inc, n=4):
+    """Bruttomargen in % je Geschäftsjahr, neueste zuerst (None, wenn Bruttogewinn oder Umsatz fehlen)."""
+    out = []
+    for i in range(min(n, inc.shape[1] if inc is not None and not getattr(inc, "empty", True) else 0)):
+        gp, rev = row_val(inc, ["Gross Profit"], i), row_val(inc, ["Total Revenue", "Operating Revenue"], i)
+        out.append(gp / rev * 100 if gp is not None and rev else None)
+    return out
+
+
+def quarterly_debt(qbs, n=6):
+    """Gesamtschulden der letzten Quartale, neueste zuerst."""
+    if qbs is None or getattr(qbs, "empty", True):
+        return []
+    return [v for v in (row_val(qbs, ["Total Debt"], i) for i in range(min(n, qbs.shape[1]))) if v is not None]
+
+
+def price_perf(closes, months):
+    """Kursänderung in % über `months` Monatsschlusskurse (Reihe alt -> neu); None wenn zu kurz."""
+    try:
+        c = [float(x) for x in closes if x == x]
+    except (TypeError, ValueError):
+        return None
+    if len(c) <= months or c[-months - 1] <= 0:
+        return None
+    return (c[-1] / c[-months - 1] - 1) * 100
+
+
 FMP_URL = "https://financialmodelingprep.com/stable/analyst-estimates"
 
 
@@ -124,6 +151,7 @@ def fetch_one(sym):
         out["g_hist"] = hist_cagr(eps_hist)
         hp = t.history(period="6y", interval="1mo")["Close"]
         hp.index = pd.DatetimeIndex(hp.index).tz_localize(None)
+        out["perf_3m"], out["perf_3y"] = price_perf(hp.values, 3), price_perf(hp.values, 36)
         pes = []
         for i, e in enumerate(eps_hist):
             if e and e > 0:
@@ -135,7 +163,15 @@ def fetch_one(sym):
         out["pe_avg_years"] = len(pes)
         out["eps_history"] = [{"fy_end": str(inc.columns[i].date()), "eps": e} for i, e in enumerate(eps_hist) if e is not None]
     except Exception as e:
-        out.update(pe_5y_avg=None, pe_avg_years=0, eps_history=[], note_income=str(e)[:120])
+        out.update(pe_5y_avg=None, pe_avg_years=0, eps_history=[], perf_3m=None, perf_3y=None, note_income=str(e)[:120])
+    try:
+        out["gm_hist"] = gross_margins(t.income_stmt)
+    except Exception:
+        out["gm_hist"] = []
+    try:
+        out["debt_q"] = quarterly_debt(t.quarterly_balance_sheet)
+    except Exception:
+        out["debt_q"] = []
     try:
         bs = t.balance_sheet
         inv0, inv1 = row_val(bs, ["Inventory"], 0), row_val(bs, ["Inventory"], 1)

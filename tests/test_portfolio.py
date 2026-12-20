@@ -5,6 +5,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 import portfolio as P
 
 CFG = dict(P.PARAMS)
+FREE = dict(CFG, category_cap_pct={}, category_soft_cap_pct={})      # ohne Kategorielimits (Tests zu Sizing/Sektor)
 
 
 def st(ticker="AAA", **kw):
@@ -48,7 +49,7 @@ def test_eligible_baseline():
 # ---- Sizing, Sektorlimit, Cash
 def test_sizing_is_100_over_12_and_leaves_cash_when_few_candidates():
     S = stocks(*[st(f"S{i}", sector=f"Sec{i}") for i in range(5)])
-    res = P.propose(CFG, S, [])
+    res = P.propose(FREE, S, [])
     buys = [p for p in res["proposals"] if p["action"] == "BUY"]
     assert len(buys) == 5 and abs(res["target_weight_pct"] - 100 / 12) < 1e-9
     assert sum(p["value"] for p in buys) < 0.5 * CFG["start_cash"]          # mehr als die Hälfte Cash
@@ -56,7 +57,7 @@ def test_sizing_is_100_over_12_and_leaves_cash_when_few_candidates():
 
 def test_sizing_shrinks_below_8pct_with_many_candidates_and_caps_at_max_positions():
     S = stocks(*[st(f"S{i}", sector=f"Sec{i}") for i in range(30)])
-    res = P.propose(CFG, S, [])
+    res = P.propose(FREE, S, [])
     assert len([p for p in res["proposals"] if p["action"] == "BUY"]) == CFG["max_positions"]
     assert abs(res["target_weight_pct"] - 5.0) < 1e-9
 
@@ -84,8 +85,8 @@ HELD = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
 
 
 @pytest.mark.parametrize("kw,rule", [
-    (dict(row=4, row_label="Sehr teuer", row_lo=3, row_hi=4), "S1"),
-    (dict(row=3, row_label="Teuer", row_lo=3, row_hi=4), "S1"),
+    (dict(row=4, row_label="Sehr teuer", row_lo=4, row_hi=4), "S1"),
+    (dict(category="cyclical", category_label="Cyclical", row=3, row_label="Teuer", row_lo=3, row_hi=4), "S1"),
     (dict(fail=5), "S2"),
     (dict(category="stalwart", category_label="Stalwart", row=2, row_label="Fair"), "S3"),
     (dict(category="cyclical", category_label="Cyclical", flags=["Peak-Risiko"]), "S4"),
@@ -221,3 +222,171 @@ def test_held_position_that_fails_new_buy_test_is_kept_not_sold():
     held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
     res = P.propose(CFG, stocks(st("AAA", tests=[tst("eps_consistency", "fail")])), held)
     assert res["proposals"] == []
+
+
+# ---- Playbook-Regeln v2
+def story(status, ticker="AAA", date="2026-12-15", note="x"):
+    return [{"date": date, "ticker": ticker, "status": status, "note": note}]
+
+
+def props(S, held=None, stories=None, cfg=CFG, as_of="2026-12-20"):
+    return P.propose(cfg, S, held or [], stories, as_of)["proposals"]
+
+
+def acts(pr):
+    return [(p["action"], p["rule"]) for p in pr]
+
+
+def test_slow_grower_and_asset_play_not_buyable_by_default():
+    for cat, lab in (("slow_grower", "Slow Grower"), ("asset_play", "Asset Play")):
+        good, why = P.eligible(CFG, st(category=cat, category_label=lab))
+        assert not good and "nicht kaufbar" in why
+
+
+def test_fast_grower_hard_cap_40pct_and_cash_stays():
+    S = stocks(*[st(f"S{i}", sector=f"Sec{i}") for i in range(8)])
+    buys = [p for p in props(S) if p["action"] == "BUY"]
+    assert len(buys) == 4                                   # 4 × 8,33 % = 33,3 %, der fünfte wären 41,7 % > 40 %
+
+
+def test_cash_target_second_round_fills_with_soft_caps_for_stalwarts_only():
+    fast = [st(f"F{i}", sector=f"SecF{i}") for i in range(4)]
+    stal = [st(f"T{i}", sector=f"SecT{i}", category="stalwart", category_label="Stalwart") for i in range(6)]
+    buys = [p for p in props(stocks(*fast, *stal)) if p["action"] == "BUY"]
+    n_stal = sum(p["category"] == "stalwart" for p in buys)
+    assert n_stal == 3                                       # weiche Grenze 30 % = 3 × 8,33 % (hart wären 2)
+    assert sum(p["category"] == "fast_grower" for p in buys) == 4
+    only_hard = [p for p in props(stocks(*fast, *stal), cfg=dict(CFG, cash_target_pct=100.0)) if p["action"] == "BUY"]
+    assert sum(p["category"] == "stalwart" for p in only_hard) == 2
+
+
+@pytest.mark.parametrize("kw,rule", [
+    (dict(peg=1.1), "S7"),
+    (dict(pe_hist_ratio=1.4, pe_peer_ratio=None), "S7"),
+])
+def test_stalwart_sells_when_pe_above_growth_or_normal(kw, rule):
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0, category="stalwart")]
+    S = stocks(st("AAA", category="stalwart", category_label="Stalwart", row=1, **kw))
+    assert acts([p for p in props(S, held) if p["action"] == "SELL"]) == [("SELL", rule)]
+
+
+def test_stalwart_hold_when_pe_high_but_cheaper_than_peers():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0, category="stalwart")]
+    S = stocks(st("AAA", category="stalwart", category_label="Stalwart", pe_hist_ratio=1.4, pe_peer_ratio=0.9))
+    assert not [p for p in props(S, held) if p["action"] == "SELL"]
+
+
+def test_stalwart_gain_rule_at_50pct_but_not_for_fast_growers():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0, category="stalwart")]
+    S = stocks(st("AAA", category="stalwart", category_label="Stalwart", price=151.0))
+    assert acts([p for p in props(S, held) if p["action"] == "SELL"]) == [("SELL", "S8")]
+    S2 = stocks(st("AAA", category="stalwart", category_label="Stalwart", price=140.0))
+    assert not [p for p in props(S2, held) if p["action"] == "SELL"]
+    held_f = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
+    assert not [p for p in props(stocks(st("AAA", price=300.0)), held_f) if p["action"] == "SELL"]       # Fast Grower: Gewinner laufen lassen
+
+
+def test_fast_grower_sells_only_at_peg_over_2_not_at_expensive():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
+    assert not [p for p in props(stocks(st("AAA", row=3, row_label="Teuer", row_lo=3, row_hi=3)), held) if p["action"] == "SELL"]
+    assert acts([p for p in props(stocks(st("AAA", row=4, row_label="Sehr teuer", row_lo=4, row_hi=4)), held) if p["action"] == "SELL"]) == [("SELL", "S1")]
+
+
+def test_story_broken_sells_dubious_sells_after_plus_50_else_review():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
+    S = stocks(st("AAA"))
+    assert acts([p for p in props(S, held, story("gebrochen")) if p["action"] == "SELL"]) == [("SELL", "S5")]
+    S50 = stocks(st("AAA", price=160.0))
+    assert acts([p for p in props(S50, held, story("dubios")) if p["action"] == "SELL"]) == [("SELL", "S6")]
+    pr = props(S, held, story("dubios"))
+    assert acts(pr) == [("REVIEW", "R4")]
+    assert props(S, held, story("intakt")) == []
+
+
+def test_old_story_counts_as_open():
+    assert P.story_of(story("gebrochen", date="2026-01-01"), "AAA", "2026-12-20", 60)["status"] == "gebrochen"
+    assert P.story_of(story("intakt", date="2026-01-01"), "AAA", "2026-12-20", 60)["status"] == "offen"
+    assert P.story_of([], "AAA", "2026-12-20", 60) is None
+
+
+def test_gross_margin_decline_gives_review_not_sale():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
+    assert acts(props(stocks(st("AAA", gm_change_pp=-4.0)), held)) == [("REVIEW", "R5")]
+
+
+def test_cyclical_and_turnaround_sell_triggers():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0, category="cyclical")]
+    cyc = st("AAA", category="cyclical", category_label="Cyclical", row=1, eps_outlook_pct=-12.0, inventory_red=True)
+    assert acts([p for p in props(stocks(cyc), held) if p["action"] == "SELL"]) == [("SELL", "S9")]
+    assert not [p for p in props(stocks(dict(cyc, inventory_red=False)), held) if p["action"] == "SELL"]
+    heldt = [trade("2026-12-01", "AAA", "BUY", 10, 100.0, category="turnaround")]
+    tn = st("AAA", category="turnaround", category_label="Turnaround", row=1)
+    assert acts([p for p in props(stocks(dict(tn, inventory_red=True)), heldt) if p["action"] == "SELL"]) == [("SELL", "S10")]
+    assert acts([p for p in props(stocks(dict(tn, debt_relapse=True)), heldt) if p["action"] == "SELL"]) == [("SELL", "S11")]
+    assert acts(props(stocks(dict(tn, price=210.0)), heldt)) == [("REVIEW", "R6")]
+
+
+def test_turnaround_needs_story_before_buy_and_is_sized_small():
+    tn = st("TTT", category="turnaround", category_label="Turnaround", row=1, row_hi=1)
+    pr = props(stocks(tn))
+    assert acts(pr) == [("STORY", "B2")]
+    pr = props(stocks(tn), stories=story("intakt", "TTT"))
+    buy = [p for p in pr if p["action"] == "BUY"]
+    assert len(buy) == 1 and buy[0]["value"] <= 0.05 * 30000 + 1e-6
+    assert not [p for p in props(stocks(tn), stories=story("dubios", "TTT")) if p["action"] == "BUY"]
+
+
+@pytest.mark.parametrize("kw", [dict(row=3, row_label="Teuer", row_hi=3), dict(row=5, row_label="Nicht bewertbar"), dict(quality="C"),
+                                dict(inventory_red=True), dict(debt_relapse=True), dict(tests=[tst("debt_equity", "fail")]),
+                                dict(currency="EUR")])
+def test_turnaround_gates(kw):
+    tn = st("TTT", **{**dict(category="turnaround", category_label="Turnaround", row=1, row_hi=1), **kw})
+    assert not P.eligible_turnaround(CFG, tn)[0]
+    assert P.eligible_turnaround(CFG, st("TTT", category="turnaround", category_label="Turnaround", row=1, row_hi=1))[0]
+
+
+def test_add_after_drop_requires_intact_story_and_still_meeting_buy_criteria():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
+    S = stocks(st("AAA", price=80.0))                     # −20 %
+    assert acts(props(S, held)) == [("STORY", "A0")]
+    pr = props(S, held, story("intakt"))
+    adds = [p for p in pr if p["action"] == "ADD"]
+    assert len(adds) == 1 and adds[0]["shares"] == math_floor(0.10 * (30000 - 1000 + 800) - 800, 80.0)
+    # nicht bei kleinem Rückgang, nicht wenn Kaufkriterien verfehlt (z. B. nur noch „Fair“)
+    assert props(stocks(st("AAA", price=95.0)), held, story("intakt")) == []
+    assert not [p for p in props(stocks(st("AAA", price=80.0, row=2, row_label="Fair", row_hi=2)), held, story("intakt")) if p["action"] == "ADD"]
+
+
+def math_floor(target_value, price):
+    import math
+    return math.floor(target_value / price)
+
+
+def test_apply_add_inherits_story_and_marks_note(tmp_path):
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
+    held[0]["story_check"] = "intakt: Backlog"
+    S = stocks(st("AAA", price=80.0))
+    pr = P.propose(CFG, S, held, story("intakt"), "2026-12-20")["proposals"]
+    new = P.apply_trades(CFG, S, held, pr, ["AAA"], "2026-12-20")
+    assert new[-1]["action"] == "BUY" and new[-1]["story_check"] == "intakt: Backlog" and new[-1]["note"] == "Nachkauf"
+    assert P.positions_from(new)["AAA"]["shares"] > 10
+
+
+def test_rank_prefers_growth_below_25_at_equal_row():
+    a, b = st("A", g_warn=True), st("B", g_warn=False)
+    assert P.rank_key(b) < P.rank_key(a)
+    assert P.rank_key(st("C", row=0, row_lo=0, row_hi=0, g_warn=True)) < P.rank_key(b)
+
+
+def test_stories_roundtrip_and_validation(tmp_path):
+    rows = P.add_story([], "AAA", "intakt", "ok", "2026-12-20")
+    P.write_stories(rows, tmp_path)
+    assert P.read_stories(tmp_path)[0]["status"] == "intakt"
+    with pytest.raises(ValueError):
+        P.add_story([], "AAA", "super", "x", "2026-12-20")
+
+
+def test_repo_config_has_all_current_params():
+    import json
+    cfg = json.loads((Path(P.PDIR) / "config.json").read_text(encoding="utf-8"))
+    assert set(P.PARAMS) <= set(cfg) and cfg["buy_categories"] == P.PARAMS["buy_categories"]

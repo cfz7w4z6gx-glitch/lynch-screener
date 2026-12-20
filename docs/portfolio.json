@@ -12,9 +12,19 @@
   "buy_categories": [
    "fast_grower",
    "stalwart",
-   "slow_grower",
    "cyclical"
   ],
+  "category_cap_pct": {
+   "fast_grower": 40.0,
+   "stalwart": 20.0,
+   "cyclical": 20.0,
+   "turnaround": 20.0
+  },
+  "category_soft_cap_pct": {
+   "stalwart": 30.0,
+   "cyclical": 30.0
+  },
+  "cash_target_pct": 5.0,
   "buy_max_row": 1,
   "buy_max_row_hi": 2,
   "buy_qualities": [
@@ -24,7 +34,17 @@
   "buy_max_fail": 3,
   "buy_max_growth_fast": 50.0,
   "require_consistent_eps": true,
+  "turnaround_enabled": true,
+  "turnaround_position_pct": 5.0,
+  "turnaround_max_row": 2,
+  "story_max_age_days": 60,
+  "add_drop_pct": 15.0,
   "sell_fail": 5,
+  "stalwart_sell_peg": 1.0,
+  "stalwart_pe_hist_max": 1.3,
+  "stalwart_gain_pct": 50.0,
+  "fast_gain_story_pct": 50.0,
+  "turnaround_review_gain_pct": 100.0,
   "drawdown_alarm_pct": 20.0,
   "start_date": "2026-12-20"
  },
@@ -63,6 +83,8 @@
    "peg": 0.8086373877992515,
    "growth": 29.908938623060767,
    "story_check": "offen",
+   "story_status": "offen",
+   "story_note": "",
    "flags": [
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Quellen weit auseinander: 23.9 bis 35.9 % p.a.",
@@ -89,6 +111,8 @@
    "peg": 0.34581156037991867,
    "growth": 36.849999999999994,
    "story_check": "offen",
+   "story_status": "offen",
+   "story_note": "",
    "flags": [
     "1J FY27→FY28 +55 %; Management: >$30 EPS FY28; Bandbreite = Definitionsunterschied (3J inkl. lfd. GJ vs. 2J ab FY27)",
     "Trailing-KGV 42 vs. Forward 13: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
@@ -115,6 +139,8 @@
    "peg": 0.7892367315175097,
    "growth": 12.850000000000001,
    "story_check": "offen",
+   "story_status": "offen",
+   "story_note": "",
    "flags": [
     "FY28-Konsens streut stark (28,48-34,78)"
    ]
@@ -139,6 +165,8 @@
    "peg": 0.8552998001836936,
    "growth": 19.14577788569931,
    "story_check": "offen",
+   "story_status": "offen",
+   "story_note": "",
    "flags": [
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Kategorie unsicher: Stalwart bis Fast Grower je nach Quelle"
@@ -164,6 +192,8 @@
    "peg": 0.2740201836675442,
    "growth": 31.004099356080616,
    "story_check": "offen",
+   "story_status": "offen",
+   "story_note": "",
    "flags": [
     "Keine 3J-Rate verfügbar: 2J-CAGR FY27e-FY28e (ca. 64 %)",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
@@ -190,6 +220,8 @@
    "peg": 0.3457543302180685,
    "growth": 32.1,
    "story_check": "offen",
+   "story_status": "offen",
+   "story_note": "",
    "flags": [
     "Reihe folgt Managementziel $21 EPS FY2030; FCF negativ",
     "Quellen weit auseinander: 26.2 bis 38.0 % p.a.",
@@ -211,7 +243,33 @@
    "weight_pct": 7.9314
   }
  ],
- "proposals": [],
+ "categories": [
+  {
+   "category": "Fast Grower",
+   "weight_pct": 39.98953333333333
+  },
+  {
+   "category": "Stalwart",
+   "weight_pct": 8.265833333333331
+  }
+ ],
+ "proposals": [
+  {
+   "action": "STORY",
+   "ticker": "UNH",
+   "name": "UnitedHealth",
+   "shares": 0,
+   "price": 347.28,
+   "value": 0.0,
+   "rule": "B2",
+   "reason": "Turnaround-Kandidat (EV/FCF 13.8): Story-Check nötig (Plan, Überleben, Bilanz), dann ‚story UNH intakt …‘",
+   "category": "turnaround",
+   "row_label": "Sehr günstig",
+   "peg": 0.9798350932730356,
+   "growth": 14.988871189478314,
+   "sector": "Healthcare"
+  }
+ ],
  "skipped_candidates": [
   "MSFT",
   "AMD"

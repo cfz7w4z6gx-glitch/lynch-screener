@@ -25,7 +25,7 @@
   td.wrapc { white-space:normal; min-width:240px; text-align:left; }
   tr:last-child td { border-bottom:none; }
   .tag { display:inline-block; border-radius:4px; padding:0 5px; font-size:11px; font-weight:600; border:1px solid var(--border); }
-  .BUY { color:var(--hi); border-color:var(--hi); } .SELL, .TRIM { color:var(--lo); border-color:var(--lo); } .REVIEW { color:var(--mid); border-color:var(--mid); }
+  .BUY, .ADD { color:var(--hi); border-color:var(--hi); } .SELL, .TRIM { color:var(--lo); border-color:var(--lo); } .REVIEW, .STORY { color:var(--mid); border-color:var(--mid); }
   .legend { display:flex; gap:14px; font-size:12px; color:var(--text2); margin:4px 0; } .legend i { display:inline-block; width:14px; height:3px; vertical-align:middle; margin-right:4px; }
   svg text { fill:var(--text2); font-size:10px; } .empty { color:var(--text2); font-size:12px; padding:8px 0; }
   details { margin:14px 0; font-size:12px; color:var(--text2); line-height:1.55; border:1px solid var(--border); border-radius:8px; padding:8px 12px; }
@@ -46,6 +46,8 @@
   <div class="table-wrap"><table id="pos"></table></div>
   <h2>Sektorgewichte</h2>
   <div class="table-wrap"><table id="sec"></table></div>
+  <h2>Kategoriegewichte</h2>
+  <div class="table-wrap"><table id="cat"></table></div>
   <h2>Offene Vorschläge (regelbasiert, noch nicht ausgeführt)</h2>
   <div class="table-wrap"><table id="prop"></table></div>
   <div class="sub" id="skipped" style="margin-top:6px"></div>
@@ -87,20 +89,25 @@ fetch('portfolio.json', {cache:'no-store'}).then(r => r.json()).then(d => {
     k('Überrendite', s.excess_pct == null ? '–' : (s.excess_pct > 0 ? '+' : '') + de(s.excess_pct, 2) + ' PP', cls(s.excess_pct)) + k('Drawdown', de(s.drawdown_pct, 1) + ' %', cls(s.drawdown_pct)) +
     k('Investiert / Cash', de(s.invested_pct, 0) + ' % / ' + de(s.cash_pct, 0) + ' %') + k('Positionen', s.n_positions) + k('Weitere Kandidaten', s.n_candidates);
   chart(d.nav);
-  table('pos', ['Ticker', 'Name', 'Sektor', 'Stück', 'Ø Kurs', 'Kurs', 'Wert', 'Gewicht', 'G/V', 'seit', 'Kategorie (Kauf → jetzt)', 'Urteil jetzt', 'Daten', 'PEG', 'Story-Check', 'Hinweise'],
+  table('pos', ['Ticker', 'Name', 'Sektor', 'Stück', 'Ø Kurs', 'Kurs', 'Wert', 'Gewicht', 'G/V', 'seit', 'Kategorie (Kauf → jetzt)', 'Urteil jetzt', 'Daten', 'PEG', 'Story', 'Story-Check', 'Hinweise'],
     d.positions.map(x => [x.ticker, x.name, x.sector, x.shares, de(x.avg_cost, 2), de(x.price, 2), usd(x.value), de(x.weight_pct, 1) + ' %', {h:'<span class="' + cls(x.pnl_pct) + '">' + sg(x.pnl_pct) + '</span>'}, x.buy_date,
-      esc(x.category_buy) + ' → ' + esc(x.category_now), esc(x.row_now) + (x.range_now && x.range_now !== x.row_now ? ' (' + esc(x.range_now) + ')' : ''), x.quality, de(x.peg, 2), x.story_check, {w:1, h:esc((x.flags || []).join(' · '))}]), [0, 1, 2, 10, 11, 14, 15]);
-  table('sec', ['Sektor', 'Gewicht', 'Limit'], d.sectors.map(x => [x.sector, de(x.weight_pct, 1) + ' %', p.sector_cap_pct + ' %']).concat([['Cash', de(s.cash_pct, 1) + ' %', '–']]));
+      esc(x.category_buy) + ' → ' + esc(x.category_now), esc(x.row_now) + (x.range_now && x.range_now !== x.row_now ? ' (' + esc(x.range_now) + ')' : ''), x.quality, de(x.peg, 2), esc(x.story_status), x.story_check, {w:1, h:esc((x.flags || []).join(' · '))}]), [0, 1, 2, 10, 11, 14, 15, 16]);
+  table('sec', ['Sektor', 'Gewicht', 'Limit'], d.sectors.map(x => [x.sector, de(x.weight_pct, 1) + ' %', p.sector_cap_pct + ' %']).concat([['Cash', de(s.cash_pct, 1) + ' %', 'Ziel ≤ ' + p.cash_target_pct + ' %']]));
+  const catKey = {'Fast Grower':'fast_grower', 'Stalwart':'stalwart', 'Cyclical':'cyclical', 'Turnaround':'turnaround'};
+  table('cat', ['Kategorie', 'Gewicht', 'Obergrenze'], (d.categories || []).map(x => { const k = catKey[x.category], hard = (p.category_cap_pct || {})[k], soft = (p.category_soft_cap_pct || {})[k]; return [x.category, de(x.weight_pct, 1) + ' %', hard == null ? '0 % (nicht kaufbar)' : hard + ' %' + (soft ? ' (weich bis ' + soft + ' %)' : '')]; }));
   table('prop', ['Aktion', 'Ticker', 'Stück', 'Kurs', 'Wert', 'Regel', 'Begründung'],
     d.proposals.map(x => [{h:'<span class="tag ' + x.action + '">' + x.action + '</span>'}, x.ticker, x.shares || '–', de(x.price, 2), usd(x.value), x.rule, {w:1, h:esc(x.reason)}]), [0, 1, 6]);
   document.getElementById('skipped').textContent = d.skipped_candidates.length ? 'Kriterien erfüllt, aber wegen Sektorlimit, Cash oder Positionszahl nicht im Vorschlag: ' + d.skipped_candidates.join(', ') : '';
   table('trades', ['Datum', 'Ticker', 'Aktion', 'Stück', 'Kurs', 'Regel', 'Begründung', 'Story-Check', 'Notiz'],
     d.trades.map(x => [x.date, x.ticker, {h:'<span class="tag ' + (x.action === 'BUY' ? 'BUY' : 'SELL') + '">' + x.action + '</span>'}, x.shares, de(x.price, 2), x.rule, {w:1, h:esc(x.reason)}, x.story_check, {w:1, h:esc(x.note)}]), [0, 1, 2, 6, 7, 8]);
   document.getElementById('rules').innerHTML = [
-    'Kauf: Kategorie Fast Grower / Stalwart / Slow Grower / Cyclical · Urteil „Sehr günstig“ oder „Günstig“ · auch im schlechtesten Fall der Wachstumsspanne höchstens „Fair“ · Datenqualität A/B · höchstens ' + p.buy_max_fail + ' verfehlte Tests und mehr erfüllte als verfehlte · Fast Grower höchstens ' + p.buy_max_growth_fast + ' % Wachstum · Zykliker ohne Peak-Risiko · Kurs in ' + p.currency + '. Turnaround, Asset Play und nicht bewertbare Titel werden nicht gekauft.',
-    'Gewicht: 100 % ÷ max(' + p.min_positions_sizing + ', Zahl der Positionen), höchstens ' + p.max_position_pct + ' % je Position, höchstens ' + p.max_positions + ' Positionen, Sektorlimit ' + p.sector_cap_pct + ' % beim Kauf. Wenige Kandidaten bedeuten mehr Cash (Cash folgt dem Angebot günstiger Titel, nicht einer Makro-Prognose).',
-    'Verkauf: S1 „Sehr teuer“ oder „Teuer“ auch bei optimistischem Wachstum · S2 mindestens ' + p.sell_fail + ' verfehlte Tests · S3 Kategoriewechsel mit Bewertung ab „Fair“ · S4 Zykliker mit Gewinn-Peak. Kürzung auf ' + p.max_position_pct + ' % bei Gewicht über ' + p.trim_threshold_pct + ' %. Kein Stoppkurs; Drawdown ab −' + p.drawdown_alarm_pct + ' % löst nur einen Alarm aus.',
-    'Ablauf: Die GitHub Action bewertet das Depot täglich und erzeugt Vorschläge, sie handelt nie. Die monatliche Review (Claude) prüft die Story der Kandidaten und führt Trades im Ledger aus. „Story-Check offen“ heißt: nur quantitativ geprüft.'
+    'Kategorien (Playbook): Fast Grower höchstens ' + p.category_cap_pct.fast_grower + ' %, Stalwarts ' + p.category_cap_pct.stalwart + ' % (weich bis ' + p.category_soft_cap_pct.stalwart + ' %), Zykliker ' + p.category_cap_pct.cyclical + ' % (weich bis ' + p.category_soft_cap_pct.cyclical + ' %), Turnarounds ' + p.category_cap_pct.turnaround + ' % mit höchstens ' + p.turnaround_position_pct + ' % je Position. Slow Grower und Asset Plays: 0 %.',
+    'Kauf: Urteil „Sehr günstig“ oder „Günstig“ · auch im schlechtesten Fall der Wachstumsspanne höchstens „Fair“ · Datenqualität A/B · höchstens ' + p.buy_max_fail + ' verfehlte Tests und mehr erfüllte als verfehlte · Fast Grower höchstens ' + p.buy_max_growth_fast + ' % Wachstum (ab 25 % Rang-Nachteil) · Zykliker ohne Peak-Risiko · Kurs in ' + p.currency + '. Turnarounds nur per Kategorie-Override, mit Bilanzfilter und Story-Check „intakt“ vor dem Kauf.',
+    'Gewicht und Cash: 100 % ÷ max(' + p.min_positions_sizing + ', Zahl der Positionen), höchstens ' + p.max_position_pct + ' % je Position, höchstens ' + p.max_positions + ' Positionen, Sektorlimit ' + p.sector_cap_pct + ' % beim Kauf. Lynch blieb voll investiert: Ziel höchstens ' + p.cash_target_pct + ' % Cash, aufgefüllt mit den nächstbesten zulässigen Kandidaten (weiche Grenzen). Gibt es zu wenige zulässige Kandidaten, bleibt Cash übrig.',
+    'Nachkauf: Kurs mindestens ' + p.add_drop_pct + ' % unter Einstand, Kaufkriterien weiter erfüllt und Story „intakt“ (' + p.story_max_age_days + ' Tage gültig), bis ' + p.max_position_pct + ' % Gewicht.',
+    'Verkauf Fast Grower: PEG über 2 (S1) · Story „gebrochen“ (S5) · +' + p.fast_gain_story_pct + ' % und Story „dubios“ (S6). Gewinne allein sind kein Grund. Stalwart: PEG über ' + p.stalwart_sell_peg + ' oder KGV über ' + Math.round(p.stalwart_pe_hist_max * 100) + ' % des eigenen Schnitts (S7) · +' + p.stalwart_gain_pct + ' % (S8). Zykliker: Gewinn-Peak (S4) · Konsens erwartet Gewinnrückgang und Lager wächst schneller als Umsatz (S9). Turnaround: Lager über doppelt so schnell wie Umsatz (S10) · Schulden steigen wieder (S11). Alle: ≥ ' + p.sell_fail + ' verfehlte Tests (S2) · Kategoriewechsel mit Bewertung ab „Fair“ (S3) · Story „gebrochen“ (S5).',
+    'Prüfungen (REVIEW): fehlende Daten, nicht bewertbar, Datenqualität C, Story „dubios“, Fast Grower mit Bruttomarge −3 PP oder schlechter, Turnaround über +' + p.turnaround_review_gain_pct + ' %. Kürzung auf ' + p.max_position_pct + ' % bei Gewicht über ' + p.trim_threshold_pct + ' %. Kein Stoppkurs; Drawdown ab −' + p.drawdown_alarm_pct + ' % löst nur einen Alarm aus.',
+    'Ablauf: Die GitHub Action bewertet das Depot täglich und erzeugt Vorschläge, sie handelt nie. Die monatliche Review (Claude) macht den Story-Check nach der Kategorie-Checkliste, trägt den Status ein und führt Trades im Ledger aus. „Story offen“ heißt: nur quantitativ geprüft.'
   ].map(t => '<li>' + esc(t) + '</li>').join('');
 }).catch(e => { document.getElementById('sub').textContent = 'portfolio.json konnte nicht geladen werden (' + e.message + '). Lokal über einen Webserver öffnen: python3 -m http.server -d docs.'; });
 </script>

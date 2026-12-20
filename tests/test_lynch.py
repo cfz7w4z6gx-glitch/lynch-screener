@@ -307,3 +307,52 @@ def test_small_cap_quality_is_capped_at_b_and_needs_substance():
 def test_tier_is_passed_through():
     s = lynch.evaluate("X", {"name": "X", "category_override": "", "tier": "ext"}, rec(), REF)
     assert s["tier"] == "ext" and ev(rec())["tier"] == "core"
+
+
+# ---- Playbook-Erweiterung: Bruttomarge, Lager, Schulden, Wachstumswarnung, Kennzahlen
+def test_gm_change_and_gross_margin_test():
+    assert lynch.gm_change({"gm_hist": [60.0, 62.0, 61.0]}) == -2.0
+    assert lynch.gm_change({"gm_hist": [60.0]}) is None and lynch.gm_change({"gm_hist": [None, 5.0]}) is None
+    assert status(ev(rec(g_lt=25, gm_hist=[70.0, 70.5])), "gross_margin") == "pass"
+    assert status(ev(rec(g_lt=25, gm_hist=[66.0, 70.0])), "gross_margin") == "fail"
+    assert status(ev(rec(g_lt=25, gm_hist=[68.0, 70.0])), "gross_margin") == "neutral"
+    assert not any(t["id"] == "gross_margin" for t in ev(rec(g_lt=10, gm_hist=[60.0, 70.0]))["tests"])   # nur Fast Grower
+
+
+def test_inventory_red_and_debt_relapse():
+    assert lynch.inventory_red({"inventory_growth": 30, "sales_growth": 10}) is True
+    assert lynch.inventory_red({"inventory_growth": 12, "sales_growth": 10}) is False
+    assert lynch.inventory_red({"inventory_growth": 12, "sales_growth": -5}) is True
+    assert lynch.inventory_red({"inventory_growth": None, "sales_growth": 5}) is None
+    assert lynch.debt_relapse({"debt_q": [110, 100, 105, 120]}) is True      # neu > Vorquartal, davor zwei Rückgänge (älter -> neu)
+    assert lynch.debt_relapse({"debt_q": [100, 100, 105, 120]}) is False
+    assert lynch.debt_relapse({"debt_q": [100, 105]}) is None
+
+
+def test_growth_warning_above_25_only_for_fast_growers():
+    r = ev(rec(g_lt=30))
+    assert r["g_warn"] and any("25 %" in f for f in r["flags"])
+    assert not ev(rec(g_lt=22))["g_warn"] and not ev(rec(g_lt=12))["g_warn"]
+
+
+def test_cyclical_flags_expected_earnings_decline_and_outputs_metrics():
+    r = ev(rec(g_lt=10, eps_ttm=10.0, eps_fwd=8.0, pe_ttm=20, pe_5y_avg=15, peer_pe=18, peer_n=5, pe_fwd=19), override="cyclical")
+    assert abs(r["eps_outlook_pct"] + 20) < 1e-9 and any("Gewinnrückgang" in f for f in r["flags"])
+    assert abs(r["pe_hist_ratio"] - 20 / 15) < 1e-9 and abs(r["pe_peer_ratio"] - 19 / 18) < 1e-9
+
+
+def test_ws_saturation_and_perf_fields_pass_through():
+    r = ev(rec(analysts=30, inst_pct=70, perf_3m=5.0, perf_3y=80.0, insider_buys=2))
+    assert r["ws_saturated"] and r["perf_3m"] == 5.0 and r["insider_buys"] == 2
+    assert not ev(rec(analysts=5, inst_pct=40))["ws_saturated"]
+
+
+def test_fetch_helpers_gross_margin_debt_and_perf():
+    import pandas as pd
+    inc = pd.DataFrame({"2025": [60.0, 100.0], "2024": [50.0, 100.0]}, index=["Gross Profit", "Total Revenue"])
+    assert fd.gross_margins(inc) == [60.0, 50.0]
+    assert fd.gross_margins(None) == []
+    qb = pd.DataFrame({"q1": [10.0], "q2": [12.0], "q3": [None]}, index=["Total Debt"])
+    assert fd.quarterly_debt(qb) == [10.0, 12.0]
+    assert abs(fd.price_perf([100.0, 105.0, 110.0, 120.0], 3) - 20.0) < 1e-9
+    assert fd.price_perf([100.0, 105.0], 3) is None

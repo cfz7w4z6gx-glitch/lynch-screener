@@ -22,18 +22,33 @@ NAV_COLS = ["date", "nav", "cash", "invested", "n_positions", "bench_price", "po
 PARAMS = {
     "start_cash": 30000.0, "currency": "USD", "benchmark": "SPY",
     "max_position_pct": 10.0,        # Obergrenze je Position beim Kauf
-    "min_positions_sizing": 12,      # Sollgewicht = 100 % / max(12, Zahl der Positionen): weniger Kandidaten -> mehr Cash
+    "min_positions_sizing": 12,      # Sollgewicht = 100 % / max(12, Zahl der Positionen)
     "max_positions": 20,
     "sector_cap_pct": 35.0,          # beim Kauf geprüft
     "trim_threshold_pct": 12.0,      # Kürzung auf max_position_pct, wenn ein Gewicht darüber driftet
-    "buy_categories": ["fast_grower", "stalwart", "slow_grower", "cyclical"],
+    # Kategorien (Playbook): Slow Grower und Asset Plays 0 %; Fast Grower nie über 30–40 %; Stalwarts 10–20 %; Zykliker 10–20 %; Turnarounds 20–50 %
+    "buy_categories": ["fast_grower", "stalwart", "cyclical"],
+    "category_cap_pct": {"fast_grower": 40.0, "stalwart": 20.0, "cyclical": 20.0, "turnaround": 20.0},      # erste Kaufrunde
+    "category_soft_cap_pct": {"stalwart": 30.0, "cyclical": 30.0},   # zweite Runde nur, solange Cash über dem Cash-Ziel liegt (Obergrenzen = eigene Annahme)
+    "cash_target_pct": 5.0,          # Lynch blieb voll investiert (Cash nur für Rückgaben): Ziel höchstens 5 % Cash, soweit zulässige Kandidaten da sind
     "buy_max_row": 1,                # Sehr günstig / Günstig (Punktwert)
     "buy_max_row_hi": 2,             # auch im schlechtesten Fall der Wachstumsspanne höchstens „Fair“
     "buy_qualities": ["A", "B"],
     "buy_max_fail": 3,               # verfehlte Tests; zusätzlich: erfüllt > verfehlt
-    "buy_max_growth_fast": 50.0,     # Lynch warnt vor > 50 % Wachstum
+    "buy_max_growth_fast": 50.0,     # Lynch warnt vor > 50 % Wachstum (ab 25 % nur Flag und Rang-Nachteil)
     "require_consistent_eps": True,  # Wachstumskategorien: stetige EPS-Historie und Historie stützt Prognose (kein „fail“)
+    # Turnarounds: nur per Kategorie-Override, Bilanzfilter und Story-Check „intakt“ vor dem Kauf
+    "turnaround_enabled": True, "turnaround_position_pct": 5.0, "turnaround_max_row": 2,
+    "story_max_age_days": 60,        # ein Story-Check älter als das gilt als „offen“
+    # Nachkauf (Memo 3b, Fast-Grower-Kapitel): Kurs mindestens so viel unter Einstand, Kaufkriterien weiter erfüllt, Story intakt
+    "add_drop_pct": 15.0,
+    # Verkauf
     "sell_fail": 5,                  # ab so vielen verfehlten Tests: Fundamentalverschlechterung
+    "stalwart_sell_peg": 1.0,        # Stalwart: KGV über Wachstum („P > E“)
+    "stalwart_pe_hist_max": 1.3,     # Stalwart: KGV über 130 % des eigenen Mehrjahresschnitts (und nicht unter dem Sektor-Median)
+    "stalwart_gain_pct": 50.0,       # Stalwart: 30–50 % mitnehmen, in den nächsten Stalwart rotieren
+    "fast_gain_story_pct": 50.0,     # Fast Grower: +50 % und Story „dubios“ -> verkaufen und rotieren
+    "turnaround_review_gain_pct": 100.0,
     "drawdown_alarm_pct": 20.0,      # nur Alarm im Bericht, kein Zwangsverkauf
 }
 
@@ -109,13 +124,53 @@ def price_of(stocks, ticker, fallback):
     return s["price"] if s and ok(s.get("price")) else fallback
 
 
+# ------------------------------------------------------------------ Story-Status
+STORY_COLS = ["date", "ticker", "status", "note"]
+STORY_STATES = ("intakt", "dubios", "gebrochen", "offen")
+
+
+def read_stories(pdir=None):
+    p = Path(pdir or PDIR) / "stories.csv"
+    return list(csv.DictReader(open(p, encoding="utf-8"))) if p.exists() else []
+
+
+def write_stories(rows, pdir=None):
+    pdir = Path(pdir or PDIR)
+    pdir.mkdir(parents=True, exist_ok=True)
+    with open(pdir / "stories.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=STORY_COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def add_story(rows, ticker, status, note, date):
+    if status not in STORY_STATES:
+        raise ValueError(f"Status muss einer von {STORY_STATES} sein")
+    return rows + [{"date": date, "ticker": ticker, "status": status, "note": note}]
+
+
+def story_of(stories, ticker, as_of, max_age):
+    """Jüngster Eintrag {status, date, note}; älter als max_age Tage zählt als „offen“. Kein Eintrag -> None."""
+    mine = sorted((r for r in (stories or []) if r["ticker"] == ticker), key=lambda r: r["date"])
+    if not mine:
+        return None
+    last = dict(mine[-1])
+    try:
+        age = (dt.date.fromisoformat(str(as_of)[:10]) - dt.date.fromisoformat(last["date"][:10])).days
+    except (TypeError, ValueError):
+        age = 0
+    if age > max_age and last["status"] in ("intakt", "dubios"):
+        last["status"] = "offen"
+    return last
+
+
 # ------------------------------------------------------------------ Regeln
 def test_status(s, tid):
     return next((t["status"] for t in s.get("tests", []) if t["id"] == tid), None)
 
 
 def eligible(cfg, s):
-    """(True, "") oder (False, Grund)."""
+    """(True, "") oder (False, Grund) für Käufe der Kategorien in buy_categories."""
     if s.get("currency") != cfg["currency"]:
         return False, f"Kurswährung {s.get('currency')}"
     if not ok(s.get("price")) or s["price"] <= 0:
@@ -142,34 +197,78 @@ def eligible(cfg, s):
     return True, ""
 
 
+def eligible_turnaround(cfg, s):
+    """Datenfilter für Turnarounds (Kategorie kommt per Override). Der Story-Check kommt zusätzlich und ist Pflicht."""
+    if not cfg.get("turnaround_enabled") or s.get("category") != "turnaround":
+        return False, "kein Turnaround-Pfad"
+    if s.get("currency") != cfg["currency"] or not ok(s.get("price")) or s["price"] <= 0:
+        return False, "Kurs/Währung"
+    if s["row"] == 5 or s["row"] > cfg["turnaround_max_row"]:
+        return False, f"Bewertung {s['row_label']}"
+    if s["quality"] not in cfg["buy_qualities"]:
+        return False, f"Datenqualität {s['quality']}"
+    if s["fail"] > cfg["buy_max_fail"]:
+        return False, f"Tests {s['pass']}✓ {s['fail']}✗"
+    for tid, why in (("debt_equity", "Verschuldung zu hoch"), ("inventory", "Lager wächst schneller als Umsatz")):
+        if test_status(s, tid) == "fail":
+            return False, why
+    if s.get("inventory_red") or s.get("debt_relapse"):
+        return False, "Lager- oder Schuldenwarnsignal"
+    return True, ""
+
+
 def rank_key(s):
-    # bei gleicher Bewertung und Stabilität zuerst vernachlässigte Werte (Lynchs Vorteil), dann Datenqualität und Testbilanz
-    return (s["row"], 0 if s["stable"] else 1, 0 if s.get("neglected") else 1, s["quality"], -(s["pass"] - s["fail"]), s["peg"] if ok(s.get("peg")) else 99)
+    # bei gleicher Bewertung und Stabilität: Wachstum ≤ 25 % vor > 25 % (Playbook-Warnzone), dann vernachlässigte Werte, Datenqualität, Testbilanz
+    return (s["row"], 0 if s["stable"] else 1, 1 if s.get("g_warn") else 0, 0 if s.get("neglected") else 1, s["quality"],
+            -(s["pass"] - s["fail"]), s["peg"] if ok(s.get("peg")) else 99)
 
 
-def sell_reason(cfg, pos, s):
-    """(regel, text) oder None."""
-    if s["row"] == 4:
-        return "S1", f"Sehr teuer ({s['metric']})"
-    if s["row"] == 3 and s["row_lo"] >= 3:
-        return "S1", f"Teuer, auch bei optimistischem Wachstum ({s['range_label']})"
+def sell_reason(cfg, pos, s, story=None, gain=None):
+    """(regel, text) oder None. Reihenfolge: Story, kategoriespezifische Playbook-Regeln, allgemeine Regeln."""
+    cat, stat = s["category"], (story or {}).get("status")
+    if stat == "gebrochen":
+        return "S5", "Story-Check: These gebrochen, Fundamentaldaten haben sich geändert"
+    if stat == "dubios" and cat == "fast_grower" and gain is not None and gain >= cfg["fast_gain_story_pct"]:
+        return "S6", f"Fast Grower +{gain:.0f} % und Story dubios: verkaufen und rotieren"
+    if cat == "fast_grower":
+        if s["row"] == 4:
+            return "S1", f"PEG über 2 („sehr negativ“, {s['metric']})"
+    elif cat == "stalwart":
+        peg, hr, pr = s.get("peg"), s.get("pe_hist_ratio"), s.get("pe_peer_ratio")
+        if ok(peg) and peg > cfg["stalwart_sell_peg"]:
+            return "S7", f"Stalwart: KGV über Wachstum (PEG {peg:.2f})"
+        if ok(hr) and hr > cfg["stalwart_pe_hist_max"] and (pr is None or pr > 1.0):
+            return "S7", f"Stalwart: KGV {hr:.2f}× über eigenem Mehrjahresschnitt"
+        if gain is not None and gain >= cfg["stalwart_gain_pct"]:
+            return "S8", f"Stalwart +{gain:.0f} %: mitnehmen und in nächsten Stalwart rotieren"
+    else:
+        if s["row"] == 4:
+            return "S1", f"Sehr teuer ({s['metric']})"
+        if s["row"] == 3 and s["row_lo"] >= 3:
+            return "S1", f"Teuer, auch bei optimistischem Wachstum ({s['range_label']})"
     if s["fail"] >= cfg["sell_fail"]:
         return "S2", f"{s['fail']} verfehlte Tests (Fundamentalverschlechterung)"
-    if pos.get("category") and s["category"] != pos["category"] and s["row"] >= 2:
-        return "S3", f"Kategorie von {pos['category']} zu {s['category']} gewechselt, Bewertung {s['row_label']}"
-    if s["category"] == "cyclical" and any("Peak-Risiko" in f for f in s["flags"]):
+    if pos.get("category") and cat != pos["category"] and s["row"] >= 2:
+        return "S3", f"Kategorie von {pos['category']} zu {cat} gewechselt, Bewertung {s['row_label']}"
+    if cat == "cyclical" and any("Peak-Risiko" in f for f in s["flags"]):
         return "S4", "Zykliker mit Gewinn-Peak-Risiko"
+    if cat == "cyclical" and ok(s.get("eps_outlook_pct")) and s["eps_outlook_pct"] < -5 and (s.get("inventory_red") or test_status(s, "inventory") == "fail"):
+        return "S9", f"Zykliker: Konsens erwartet {s['eps_outlook_pct']:.0f} % Gewinn und Lager wächst schneller als Umsatz"
+    if cat == "turnaround" and s.get("inventory_red"):
+        return "S10", "Turnaround: Lager wächst mehr als doppelt so schnell wie der Umsatz"
+    if cat == "turnaround" and s.get("debt_relapse"):
+        return "S11", "Turnaround: Schulden sanken mehrere Quartale und steigen wieder"
     return None
 
 
-def propose(cfg, stocks, trades):
-    """Regelbasierte Vorschläge. stocks = {ticker: Eintrag aus lynch.json}."""
+def propose(cfg, stocks, trades, stories=None, as_of=None):
+    """Regelbasierte Vorschläge. stocks = {ticker: Eintrag aus lynch.json}; stories = Zeilen aus stories.csv."""
+    as_of = as_of or dt.date.today().isoformat()
     pos = positions_from(trades)
     cash = cash_from(cfg, trades)
     nav = cash + sum(p["shares"] * price_of(stocks, k, p["avg_cost"]) for k, p in pos.items())
-    out = []
-    keep = {}
-    freed = 0.0
+    out, keep, freed = [], {}, 0.0
+    story = lambda k: story_of(stories, k, as_of, cfg["story_max_age_days"])
 
     def item(action, ticker, shares, price, rule, reason, s=None):
         s = s or stocks.get(ticker) or {}
@@ -187,14 +286,22 @@ def propose(cfg, stocks, trades):
             out.append(item("REVIEW", k, 0, s["price"], "R2", "Urteil nicht mehr bewertbar", s))
             keep[k] = p
             continue
-        r = sell_reason(cfg, p, s)
+        gain = (s["price"] / p["avg_cost"] - 1) * 100 if ok(s.get("price")) and p["avg_cost"] else None
+        st = story(k)
+        r = sell_reason(cfg, p, s, st, gain)
         if r:
             out.append(item("SELL", k, p["shares"], s["price"], r[0], r[1], s))
             freed += p["shares"] * s["price"]
-        else:
-            keep[k] = p
-            if s["quality"] == "C":
-                out.append(item("REVIEW", k, 0, s["price"], "R3", "Datenqualität C: Wachstumsquelle prüfen", s))
+            continue
+        keep[k] = p
+        if s["quality"] == "C":
+            out.append(item("REVIEW", k, 0, s["price"], "R3", "Datenqualität C: Wachstumsquelle prüfen", s))
+        if st and st["status"] == "dubios":
+            out.append(item("REVIEW", k, 0, s["price"], "R4", f"Story-Check „dubios“: {st.get('note', '')}", s))
+        if s["category"] == "fast_grower" and ok(s.get("gm_change_pp")) and s["gm_change_pp"] < -3:
+            out.append(item("REVIEW", k, 0, s["price"], "R5", f"Bruttomarge {s['gm_change_pp']:.1f} PP: Wettbewerb prüfen", s))
+        if s["category"] == "turnaround" and gain is not None and gain >= cfg["turnaround_review_gain_pct"]:
+            out.append(item("REVIEW", k, 0, s["price"], "R6", f"Turnaround +{gain:.0f} %: ist die Wende abgeschlossen und allgemein bekannt?", s))
     # Kürzungen
     for k, p in sorted(keep.items()):
         s = stocks.get(k)
@@ -207,62 +314,110 @@ def propose(cfg, stocks, trades):
             if n > 0:
                 out.append(item("TRIM", k, n, s["price"], "T1", f"Gewicht {w:.1f} % > {cfg['trim_threshold_pct']:.0f} %, zurück auf {cfg['max_position_pct']:.0f} %", s))
                 freed += n * s["price"]
-    # Käufe
-    cash_after = cash + freed
-    cands = []
+    # Kandidaten (Kategorien nach Playbook), Turnarounds nur mit Story-Check
+    cands, tstory = [], []
     for k, s in stocks.items():
         if k in keep:
             continue
-        good, _ = eligible(cfg, s)
-        if good:
+        if s.get("category") == "turnaround":
+            good, _ = eligible_turnaround(cfg, s)
+            if good:
+                st = story(k)
+                (cands if st and st["status"] == "intakt" else tstory).append(s)
+        elif eligible(cfg, s)[0]:
             cands.append(s)
     cands.sort(key=rank_key)
+    for s in sorted(tstory, key=rank_key):
+        out.append(item("STORY", s["ticker"], 0, s["price"], "B2", f"Turnaround-Kandidat ({s['metric']}): Story-Check nötig (Plan, Überleben, Bilanz), dann ‚story {s['ticker']} intakt …‘", s))
     n_target = min(cfg["max_positions"], len(keep) + len(cands))
     w = min(cfg["max_position_pct"], 100.0 / max(cfg["min_positions_sizing"], n_target))
-    sector_w = {}
+    cash_after = cash + freed
+    sector_w, cat_w = {}, {}
     for k, p in keep.items():
-        sec = (stocks.get(k) or {}).get("sector") or "?"
-        sector_w[sec] = sector_w.get(sec, 0.0) + p["shares"] * price_of(stocks, k, p["avg_cost"]) / nav * 100
+        s = stocks.get(k) or {}
+        v = p["shares"] * price_of(stocks, k, p["avg_cost"]) / nav * 100
+        sector_w[s.get("sector") or "?"] = sector_w.get(s.get("sector") or "?", 0.0) + v
+        cat_w[s.get("category") or p.get("category")] = cat_w.get(s.get("category") or p.get("category"), 0.0) + v
     n_pos = len(keep)
-    for s in cands:
-        if n_pos >= cfg["max_positions"]:
-            break
-        sec = s.get("sector") or "?"
-        shares = math.floor(w / 100 * nav / s["price"])
-        cost = shares * s["price"]
-        if shares < 1:
-            continue
+
+    def room(s, cost, caps):
+        sec, cat = s.get("sector") or "?", s["category"]
         if sector_w.get(sec, 0.0) + cost / nav * 100 > cfg["sector_cap_pct"] + 1e-9:
+            return False
+        cap = caps.get(cat)
+        return not (cap is not None and cat_w.get(cat, 0.0) + cost / nav * 100 > cap + 1e-9)
+
+    def book(s, cost):
+        nonlocal cash_after
+        cash_after -= cost
+        sec = s.get("sector") or "?"
+        sector_w[sec] = sector_w.get(sec, 0.0) + cost / nav * 100
+        cat_w[s["category"]] = cat_w.get(s["category"], 0.0) + cost / nav * 100
+
+    # Nachkäufe: Kurs deutlich unter Einstand, Kaufkriterien weiter erfüllt, Story intakt
+    for k, p in sorted(keep.items()):
+        s = stocks.get(k)
+        if not s or not ok(s.get("price")) or s["price"] > p["avg_cost"] * (1 - cfg["add_drop_pct"] / 100):
             continue
-        if cost > cash_after + 1e-9:
+        if not eligible(cfg, s)[0]:
             continue
+        st = story(k)
+        if not st or st["status"] != "intakt":
+            out.append(item("STORY", k, 0, s["price"], "A0", f"Kurs {(s['price'] / p['avg_cost'] - 1) * 100:.0f} % unter Einstand, Kaufkriterien erfüllt: Story-Check für Nachkauf nötig", s))
+            continue
+        val = p["shares"] * s["price"]
+        shares = math.floor((cfg["max_position_pct"] / 100 * nav - val) / s["price"])
+        cost = shares * s["price"]
+        if shares >= 1 and cost <= cash_after + 1e-9 and room(s, cost, {}):
+            out.append(item("ADD", k, shares, s["price"], "A1", f"Nachkauf: Kurs {(s['price'] / p['avg_cost'] - 1) * 100:.0f} % unter Einstand, Story intakt, {s['row_label']} ({s['metric']})", s))
+            book(s, cost)
+
+    bought = set()
+
+    def attempt(s, weight, caps):
+        nonlocal n_pos
+        if n_pos >= cfg["max_positions"]:
+            return
+        shares = math.floor(weight / 100 * nav / s["price"])
+        cost = shares * s["price"]
+        if shares < 1 or cost > cash_after + 1e-9 or not room(s, cost, caps):
+            return
         out.append(item("BUY", s["ticker"], shares, s["price"], "B1",
                         f"{s['category_label']}, {s['row_label']} ({s['metric']}), Wachstum {s['growth']:.1f} % ({s['growth_low']:.0f}–{s['growth_high']:.0f}), {s['pass']}✓ {s['fail']}✗, Daten {s['quality']}", s))
-        cash_after -= cost
-        sector_w[sec] = sector_w.get(sec, 0.0) + cost / nav * 100
+        book(s, cost)
+        bought.add(s["ticker"])
         n_pos += 1
+
+    wt = lambda s: min(w, cfg["turnaround_position_pct"]) if s["category"] == "turnaround" else w
+    for s in cands:                                                   # Runde 1: harte Kategorie-Obergrenzen
+        attempt(s, wt(s), cfg["category_cap_pct"])
+    soft = {**cfg["category_cap_pct"], **cfg["category_soft_cap_pct"]}
+    if cash_after / nav * 100 > cfg["cash_target_pct"]:               # Runde 2: Cash-Ziel (voll investiert), weiche Grenzen für Stalwarts/Zykliker
+        for s in cands:
+            if s["ticker"] not in bought and cash_after / nav * 100 > cfg["cash_target_pct"]:
+                attempt(s, wt(s), soft)
     return {"nav": nav, "cash": cash, "target_weight_pct": w, "n_candidates": len(cands), "proposals": out}
 
 
-def skipped_candidates(cfg, stocks, trades):
-    """Gut bewertete Titel, die nur wegen Sektorlimit/Cash/Positionszahl nicht im Kaufvorschlag stehen (für den Bericht)."""
+def skipped_candidates(cfg, stocks, trades, stories=None, as_of=None):
+    """Gut bewertete Titel, die nur wegen Sektor-/Kategorielimit, Cash oder Positionszahl nicht im Kaufvorschlag stehen (für den Bericht)."""
     held = set(positions_from(trades))
-    res = propose(cfg, stocks, trades)
+    res = propose(cfg, stocks, trades, stories, as_of)
     bought = {p["ticker"] for p in res["proposals"] if p["action"] == "BUY"}
-    return [k for k, s in stocks.items() if k not in held and k not in bought and eligible(cfg, s)[0]]
+    return [k for k, s in stocks.items() if k not in held and k not in bought and s.get("category") != "turnaround" and eligible(cfg, s)[0]]
 
 
 # ------------------------------------------------------------------ Ausführung
 def apply_trades(cfg, stocks, trades, proposals, tickers, date, note="", story="offen"):
     """Fügt die gewählten Vorschläge (BUY/SELL/TRIM) dem Ledger hinzu. Rückgabe: neue Liste von Trades."""
     new = list(trades)
-    by = {p["ticker"]: p for p in proposals if p["action"] in ("BUY", "SELL", "TRIM")}
+    by = {p["ticker"]: p for p in proposals if p["action"] in ("BUY", "ADD", "SELL", "TRIM")}
     cash = cash_from(cfg, trades)
     for t in tickers:
         p = by.get(t)
         if not p:
             raise ValueError(f"kein ausführbarer Vorschlag für {t}")
-        action = "BUY" if p["action"] == "BUY" else "SELL"
+        action = "BUY" if p["action"] in ("BUY", "ADD") else "SELL"
         amount = p["shares"] * p["price"]
         if action == "BUY":
             if amount > cash + 1e-9:
@@ -270,11 +425,12 @@ def apply_trades(cfg, stocks, trades, proposals, tickers, date, note="", story="
             cash -= amount
         else:
             cash += amount
+        prev = next((x["story_check"] for x in reversed(new) if x["ticker"] == t and x["action"] == "BUY"), "")
         new.append({"date": date, "ticker": t, "action": action, "shares": p["shares"], "price": p["price"],
                     "reason": p["reason"], "rule": p["rule"], "category": p.get("category"), "row_label": p.get("row_label"),
                     "peg": "" if p.get("peg") is None else round(p["peg"], 3),
                     "growth": "" if p.get("growth") is None else round(p["growth"], 2),
-                    "story_check": story if action == "BUY" else "", "note": note})
+                    "story_check": (prev if p["action"] == "ADD" and story == "offen" else story) if action == "BUY" else "", "note": note or ("Nachkauf" if p["action"] == "ADD" else "")})
     positions_from(new)       # validiert Bestände
     return new
 
@@ -315,23 +471,25 @@ def mark(cfg, stocks, trades, as_of, bench_price, nav_rows):
     return rows, row
 
 
-def build_output(cfg, stocks, trades, nav_rows, as_of):
+def build_output(cfg, stocks, trades, nav_rows, as_of, stories=None):
     pos = positions_from(trades)
-    res = propose(cfg, stocks, trades)
+    res = propose(cfg, stocks, trades, stories, as_of)
     nav = res["nav"]
-    plist, sectors = [], {}
+    plist, sectors, cats = [], {}, {}
     for k, p in sorted(pos.items()):
         s = stocks.get(k) or {}
         pr = price_of(stocks, k, p["avg_cost"])
         val = p["shares"] * pr
         sec = s.get("sector") or "?"
         sectors[sec] = sectors.get(sec, 0.0) + val / nav * 100
+        cats[s.get("category_label") or p.get("category") or "?"] = cats.get(s.get("category_label") or p.get("category") or "?", 0.0) + val / nav * 100
+        st = story_of(stories, k, as_of, cfg["story_max_age_days"]) or {}
         buy = next((t for t in reversed(trades) if t["ticker"] == k and t["action"] == "BUY"), {})
         plist.append({"ticker": k, "name": s.get("name", k), "sector": sec, "shares": p["shares"], "avg_cost": p["avg_cost"], "price": pr,
                       "value": val, "weight_pct": val / nav * 100, "pnl_pct": (pr / p["avg_cost"] - 1) * 100, "pnl_usd": val - p["cost"],
                       "buy_date": p["buy_date"], "category_buy": p.get("category"), "category_now": s.get("category_label"),
                       "row_now": s.get("row_label"), "range_now": s.get("range_label"), "quality": s.get("quality"),
-                      "peg": s.get("peg"), "growth": s.get("growth"), "story_check": buy.get("story_check", ""), "flags": s.get("flags", [])})
+                      "peg": s.get("peg"), "growth": s.get("growth"), "story_check": buy.get("story_check", ""), "story_status": st.get("status", "offen"), "story_note": st.get("note", ""), "flags": s.get("flags", [])})
     last = nav_rows[-1] if nav_rows else None
     bench_idx = next((float(r["bench_idx"]) for r in reversed(nav_rows) if r.get("bench_idx")), None)
     port_idx = nav / cfg["start_cash"] * 100
@@ -343,7 +501,8 @@ def build_output(cfg, stocks, trades, nav_rows, as_of):
                "target_weight_pct": res["target_weight_pct"], "n_candidates": res["n_candidates"]}
     return {"as_of": as_of, "params": cfg, "summary": summary, "positions": plist,
             "sectors": [{"sector": k, "weight_pct": v} for k, v in sorted(sectors.items(), key=lambda x: -x[1])],
-            "proposals": res["proposals"], "skipped_candidates": skipped_candidates(cfg, stocks, trades),
+            "categories": [{"category": k, "weight_pct": v} for k, v in sorted(cats.items(), key=lambda x: -x[1])],
+            "proposals": res["proposals"], "skipped_candidates": skipped_candidates(cfg, stocks, trades, stories, as_of),
             "nav": [{k: (None if v == "" else (v if k == "date" else float(v))) for k, v in r.items()} for r in nav_rows],
             "trades": trades[-60:][::-1]}
 
@@ -378,7 +537,7 @@ def cmd_init(args):
 def cmd_propose(args):
     cfg = load_config()
     stocks, as_of = load_stocks()
-    res = propose(cfg, stocks, read_trades())
+    res = propose(cfg, stocks, read_trades(), read_stories(), as_of)
     print(f"NAV {res['nav']:.2f} | Cash {res['cash']:.2f} | Sollgewicht {res['target_weight_pct']:.2f} % | Kandidaten {res['n_candidates']}")
     for p in res["proposals"]:
         print(f"{p['action']:6} {p['ticker']:6} {p['shares']:4} × {p['price']:.2f} = {p['value']:>9.2f}  [{p['rule']}] {p['reason']}")
@@ -388,16 +547,26 @@ def cmd_apply(args):
     cfg = load_config()
     stocks, as_of = load_stocks()
     trades = read_trades()
-    res = propose(cfg, stocks, trades)
-    tickers = args.tickers or [p["ticker"] for p in res["proposals"] if p["action"] in ("BUY", "SELL", "TRIM")]
+    res = propose(cfg, stocks, trades, read_stories(), args.date or as_of)
+    tickers = args.tickers or [p["ticker"] for p in res["proposals"] if p["action"] in ("BUY", "ADD", "SELL", "TRIM")]
     new = apply_trades(cfg, stocks, trades, res["proposals"], tickers, args.date or as_of, args.note or "", args.story or "offen")
     write_trades(new)
     print(f"{len(new) - len(trades)} Trades ausgeführt:", ", ".join(tickers))
 
 
 def cmd_story(args):
-    write_trades(set_story(read_trades(), args.ticker, args.text))
-    print("Story-Check eingetragen:", args.ticker)
+    """story TICKER TEXT [--status intakt|dubios|gebrochen|offen]: mit --status wird der Story-Status geführt (stories.csv), der Verkaufs-, Nachkauf- und Turnaround-Regeln steuert."""
+    trades = read_trades()
+    if args.status:
+        _, as_of = load_stocks()
+        write_stories(add_story(read_stories(), args.ticker, args.status, args.text, args.date or as_of))
+        try:
+            write_trades(set_story(trades, args.ticker, f"{args.status}: {args.text}"))
+        except ValueError:
+            pass                     # Titel noch nicht im Depot (z. B. Turnaround-Kandidat vor dem Kauf)
+    else:
+        write_trades(set_story(trades, args.ticker, args.text))
+    print("Story-Check eingetragen:", args.ticker, args.status or "")
 
 
 def cmd_mark(args):
@@ -411,7 +580,7 @@ def cmd_mark(args):
     trades = read_trades()
     rows, row = mark(cfg, stocks, trades, as_of, bench, read_nav())
     write_nav(rows)
-    out = build_output(cfg, stocks, trades, rows, as_of)
+    out = build_output(cfg, stocks, trades, rows, as_of, read_stories())
     (ROOT / "docs" / "portfolio.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     s = out["summary"]
     print(f"NAV {s['nav']:.2f} ({s['return_pct']:+.2f} %), Benchmark {s['bench_return_pct'] if s['bench_return_pct'] is None else round(s['bench_return_pct'], 2)} %, Cash {s['cash_pct']:.0f} %, Drawdown {s['drawdown_pct']:.1f} %")
@@ -428,7 +597,7 @@ def main():
     sub.add_parser("propose").set_defaults(f=cmd_propose)
     a = sub.add_parser("apply"); a.add_argument("tickers", nargs="*"); a.add_argument("--date"); a.add_argument("--note"); a.add_argument("--story"); a.set_defaults(f=cmd_apply)
     sub.add_parser("mark").set_defaults(f=cmd_mark)
-    sc = sub.add_parser("story"); sc.add_argument("ticker"); sc.add_argument("text"); sc.set_defaults(f=cmd_story)
+    sc = sub.add_parser("story"); sc.add_argument("ticker"); sc.add_argument("text"); sc.add_argument("--status", choices=STORY_STATES); sc.add_argument("--date"); sc.set_defaults(f=cmd_story)
     args = ap.parse_args()
     args.f(args)
 

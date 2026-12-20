@@ -91,17 +91,38 @@ Start 20.12.2026, 30.000 USD, Benchmark SPY (S&P 500), nur Long, ganze Stücke, 
 
 **Arbeitsteilung.** Die GitHub Action bewertet das Depot werktags (`portfolio.py mark`: NAV, Benchmark, Drawdown, Vorschläge) und **handelt nie**. Die monatliche Review (Claude, geplante Aufgabe) prüft die Story der Kandidaten und führt Trades mit `portfolio.py apply` im Ledger `data/portfolio/trades.csv` aus. Parameter stehen in `data/portfolio/config.json`.
 
-**Kauf** (alle Bedingungen; zusätzlich für Wachstumskategorien: Gewinnhistorie nicht „verfehlt“ und Historie stützt die Prognose, schaltbar über `require_consistent_eps`; bei gleicher Bewertung und Stabilität zuerst vernachlässigte Werte): Kategorie Fast Grower / Stalwart / Slow Grower / Cyclical · Urteil „Sehr günstig“ oder „Günstig“ · auch im schlechtesten Fall der Wachstumsspanne höchstens „Fair“ · Datenqualität A/B · ≤ 3 verfehlte Tests und mehr erfüllte als verfehlte · Fast Grower ≤ 50 % Wachstum · Zykliker ohne Peak-Risiko · Kurswährung USD. Turnaround, Asset Play und nicht bewertbare Titel werden nicht gekauft.
+**Regelwerk v2 (Playbook).** Grundlage sind das „Peter Lynch Playbook“ (Notizen zu „One Up on Wall Street“ und „Beating the Street“, Sekundärquelle) und Lynchs Memo „Ways to improve investment performance“. Schwellen, die dort nicht stehen, sind als *eigene Annahme* markiert.
 
-**Gewicht.** 100 % ÷ max(12, Positionen), höchstens 10 % je Position, höchstens 20 Positionen, Sektorlimit 35 % (nur beim Kauf geprüft). Wenige Kandidaten ergeben automatisch viel Cash. Das ist die Umsetzung von „Cash 0–100 %“: Cash folgt dem Angebot günstiger Titel, nicht einer Makro-Prognose.
+**Kategorien und Gewichte.** Slow Grower und Asset Plays: 0 % (Playbook). Fast Grower höchstens 40 % (hart), Stalwarts 20 % und Zykliker 20 % in der ersten Kaufrunde, danach weich bis 30 % (eigene Annahme), Turnarounds höchstens 20 % und 5 % je Position (vorsichtiger als das Playbook mit 20–50 %).
 
-**Verkauf.** S1 „Sehr teuer“, oder „Teuer“ auch bei optimistischem Wachstum · S2 ≥ 5 verfehlte Tests · S3 Kategoriewechsel mit Bewertung ab „Fair“ · S4 Zykliker mit Gewinn-Peak. Kürzung auf 10 % bei Gewicht > 12 %. Kein Stoppkurs; Drawdown ab −20 % vom Höchststand löst nur einen Alarm aus. Gehaltene Titel bleiben, solange sie nicht „Teuer“ werden (Haltezone „Fair“ gegen Hin-und-her-Handel). Fehlen Daten oder wird ein Titel unbewertbar oder Qualität C, gibt es eine Prüfung (`REVIEW`), keinen Verkauf.
+**Kauf** (alle Bedingungen; zusätzlich für Wachstumskategorien: Gewinnhistorie nicht „verfehlt“ und Historie stützt die Prognose, schaltbar über `require_consistent_eps`): Kategorie Fast Grower / Stalwart / Cyclical · Urteil „Sehr günstig“ oder „Günstig“ · auch im schlechtesten Fall der Wachstumsspanne höchstens „Fair“ · Datenqualität A/B · ≤ 3 verfehlte Tests und mehr erfüllte als verfehlte · Fast Grower ≤ 50 % Wachstum · Zykliker ohne Peak-Risiko · Kurswährung USD. Rang bei gleicher Bewertung und Stabilität: Wachstum ≤ 25 % vor > 25 % (Playbook: 20–25 % nachhaltig), dann vernachlässigte Werte.
+- **Turnaround-Pfad:** nur per `category_override`, Bewertung (EV/FCF) höchstens „Fair“, Bilanzfilter (Schulden/Eigenkapital, Lager nicht schneller als Umsatz, keine Schuldenrückkehr) und Story-Check „intakt“ **vor** dem Kauf (`STORY`-Vorschlag, dann `portfolio.py story TICKER "Text" --status intakt`).
+- **Nachkauf (A1):** Kurs mindestens 15 % unter Einstand (eigene Annahme), Kaufkriterien weiter erfüllt, Story „intakt“ (60 Tage gültig), bis 10 % Gewicht. Ohne Story-Eintrag erscheint ein `STORY`-Vorschlag (A0).
+
+**Gewicht und Cash.** 100 % ÷ max(12, Positionen), höchstens 10 % je Position, höchstens 20 Positionen, Sektorlimit 35 % (nur beim Kauf geprüft; kein Lynch-Kriterium). Lynch ging nie in Cash und lehnte Market Timing ab: Ziel ist höchstens 5 % Cash (`cash_target_pct`), aufgefüllt mit den nächstbesten zulässigen Kandidaten über die weichen Kategoriegrenzen. Gibt es zu wenige zulässige Kandidaten, bleibt Cash übrig; es wird nicht in unzulässige Titel investiert und nicht in SPY geparkt.
+
+**Verkauf.**
+- **Fast Grower:** S1 PEG über 2 („sehr negativ“) · S6 +50 % und Story „dubios“ · Gewinne allein sind kein Verkaufsgrund (Buffett/Lynch: Gewinner nicht zu früh verkaufen).
+- **Stalwart:** S7 PEG über 1 („P > E“) oder KGV über 130 % des eigenen Mehrjahresschnitts bei gleichzeitig nicht niedrigerem Sektor-Median (Schwelle eigene Annahme) · S8 +50 % (Playbook: 30–50 % mitnehmen, in den nächsten Stalwart rotieren).
+- **Zykliker:** S1 sehr teuer auf normalisiertem Gewinn · S4 Gewinn-Peak · S9 Konsens erwartet mehr als 5 % Gewinnrückgang und Lager wächst schneller als Umsatz.
+- **Turnaround:** S10 Lager wächst mehr als doppelt so schnell wie Umsatz · S11 Schulden sanken und steigen wieder (yfinance liefert meist nur ~5 Quartale, geprüft werden 3 Rückgänge statt 5).
+- **Alle:** S2 ≥ 5 verfehlte Tests · S3 Kategoriewechsel mit Bewertung ab „Fair“ · S5 Story-Status „gebrochen“ (Memo: bei geänderten Fundamentaldaten Fehler verkaufen).
+- **Prüfungen (`REVIEW`):** fehlende Daten (R1), nicht bewertbar (R2), Datenqualität C (R3), Story „dubios“ (R4), Fast Grower mit Bruttomarge −3 PP oder schlechter (R5), Turnaround über +100 % (R6). Kürzung auf 10 % bei Gewicht > 12 %. Kein Stoppkurs; Drawdown ab −20 % löst nur einen Alarm aus.
+
+**Story-Check je Kategorie** (Review, Websuche, Ergebnis in `data/portfolio/stories.csv` mit Status `intakt / dubios / gebrochen / offen` und Quelle):
+- *Fast Grower:* Wachstumsspielraum (Marktsättigung, Marktanteil), Same-Store-Sales/Neuaufträge, Verwässerung durch Übernahmen, Abgang von Führungskräften, Marktstimmung (Analysten, Institutionelle, Presse).
+- *Stalwart:* neue Produkte der letzten 2 Jahre, Division über 25 % des Umsatzes konjunkturabhängig, Gewinnwachstum nur durch Kostensenkung, Insiderkäufe im letzten Jahr.
+- *Zykliker:* Lagerlage, Rohstoffpreise (Futures unter Spot), Preiskrieg/neue Anbieter, Kapazitätsausbau, Lohnforderungen, Position im Zyklus.
+- *Turnaround:* Plan und Fortschritt, Überleben (Cash, Schulden, Fälligkeiten), Kundenkonzentration, Wende allgemein bekannt?
+
+**Gemessene, aber ohne Regel:** Wall-Street-Sättigung (`ws_saturated`: > 20 Analysten und ≥ 60 % Institutionelle), 3-Monats- und 3-Jahres-Kursentwicklung (`perf_3m`, `perf_3y`, Memo 2h), Insiderkäufe. Das sind Kontextwerte, keine Auslöser. Das Playbook nennt sie als Merkmale des Endes einer Fast-Grower-Phase, die Kern-Werte erfüllen sie nahezu alle.
 
 **Grenzen.**
-- Die Regeln sind quantitativ. Lynchs „Two-Minute-Drill“ (Story, Wettbewerb, Risiken) macht die Review qualitativ; bis dahin steht beim Kauf `story_check = offen`.
-- Bestandsschutz: Ein Titel, der heute die Kaufkriterien nicht mehr erfüllt (z. B. AMZN: unstetige EPS-Historie), wird nicht verkauft, solange keine Verkaufsregel S1–S4 greift. Gekauft würde er nicht mehr.
-- Aufgestockt wird nicht (kein Nachkaufen), Sektorlimit wird nur beim Kauf geprüft, nicht bei Kursdrift.
-- Die Auswahl hängt direkt an den Screener-Daten. Ein einzelner Quellenfehler (z. B. Wachstum) kann einen Kauf auslösen; deshalb die Datenqualitätsfilter und die Review.
+- Die Quellen sind Sekundärnotizen; die Playbook-Kapitel nennen für Zykliker und Turnarounds qualitative Auslöser (Inflation, Preiskrieg, Marktanteil), die nur die Story-Prüfung abdeckt, nicht die Daten.
+- Bestandsschutz: Ein Titel, der heute die Kaufkriterien nicht mehr erfüllt (z. B. AMZN: unstetige EPS-Historie), wird nicht verkauft, solange keine Verkaufsregel greift. Gekauft würde er nicht mehr.
+- Sektorlimit und Kategoriegrenzen werden nur beim Kauf geprüft, nicht bei Kursdrift.
+- Nicht umgesetzt: Rezessionsverhalten der EPS (Yahoo liefert nur ~4 Jahre), Marktanteil, Spin-offs, Kundenkonzentration (Spalte leer, nur mit Quelle füllen).
+- Die Auswahl hängt direkt an den Screener-Daten. Ein einzelner Quellenfehler (z. B. Wachstum) kann einen Kauf auslösen; deshalb Datenqualitätsfilter und Review.
 - Der Benchmark wird ab dem ersten Datenlauf mit SPY-Kurs verglichen (Basis = erster Lauf mit Benchmarkkurs).
 
 ## Bekannte Grenzen
