@@ -1,0 +1,27 @@
+{
+ "start_cash": 30000.0,
+ "currency": "USD",
+ "benchmark": "SPY",
+ "max_position_pct": 10.0,
+ "min_positions_sizing": 12,
+ "max_positions": 20,
+ "sector_cap_pct": 35.0,
+ "trim_threshold_pct": 12.0,
+ "buy_categories": [
+  "fast_grower",
+  "stalwart",
+  "slow_grower",
+  "cyclical"
+ ],
+ "buy_max_row": 1,
+ "buy_max_row_hi": 2,
+ "buy_qualities": [
+  "A",
+  "B"
+ ],
+ "buy_max_fail": 3,
+ "buy_max_growth_fast": 50.0,
+ "sell_fail": 5,
+ "drawdown_alarm_pct": 20.0,
+ "start_date": "2026-12-20"
+}

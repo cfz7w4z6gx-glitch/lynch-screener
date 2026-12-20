@@ -152,21 +152,39 @@ def fetch_one(sym):
 
 
 def insider_counts(df, today=None, days=180):
-    """(Käufe, Verkäufe) der letzten `days` Tage aus yfinance.insider_transactions. Unbekannte Struktur -> (None, None)."""
+    """(Käufe, Verkäufe) der letzten `days` Tage aus yfinance.insider_transactions.
+
+    Ausgewertet werden die Spalten „Transaction“ und „Text“ zusammen (yfinance füllt je nach Version nur eine).
+    Unbekannte Struktur oder keine einzige erkennbare Transaktion -> (None, None), damit „0 / 0“ nicht als Ergebnis zählt.
+    """
     if df is None or getattr(df, "empty", True):
         return None, None
     cols = {str(c).lower(): c for c in df.columns}
     dcol = cols.get("start date") or cols.get("date")
-    tcol = cols.get("transaction") or cols.get("text")
-    if dcol is None or tcol is None:
+    tcols = [cols[k] for k in ("transaction", "text") if k in cols]
+    if dcol is None or not tcols:
         return None, None
     today = pd.Timestamp(today or dt.date.today())
     d = pd.to_datetime(df[dcol], errors="coerce").dt.tz_localize(None)
     recent = df[d >= today - pd.Timedelta(days=days)]
-    txt = recent[tcol].astype(str).str.lower()
+    if recent.empty:
+        return None, None
+    txt = pd.Series([" ".join(map(str, row)).lower() for row in recent[tcols].itertuples(index=False)])
     buys = int(txt.str.contains("purchase|buy|acquisition").sum())
     sells = int(txt.str.contains("sale|sell").sum())
+    if buys == 0 and sells == 0:
+        return None, None
     return buys, sells
+
+
+def fetch_benchmark(symbol="SPY"):
+    """Kurs des Benchmarks (investierbarer Proxy für den S&P 500). Bei Fehler None."""
+    try:
+        info = yf.Ticker(symbol).get_info() or {}
+        price = num(info.get("regularMarketPrice") or info.get("currentPrice") or info.get("previousClose"))
+        return {"symbol": symbol, "price": price} if price else None
+    except Exception:
+        return None
 
 
 def main():
@@ -193,7 +211,7 @@ def main():
             fmp_status[r["ticker"]] = status
         time.sleep(1.0)
     (ROOT / "data").mkdir(exist_ok=True)
-    (ROOT / "data" / "raw.json").write_text(json.dumps({"as_of": dt.date.today().isoformat(), "stocks": data, "errors": errors, "fmp_status": fmp_status}, indent=1, ensure_ascii=False), encoding="utf-8")
+    (ROOT / "data" / "raw.json").write_text(json.dumps({"as_of": dt.date.today().isoformat(), "stocks": data, "errors": errors, "fmp_status": fmp_status, "benchmark": fetch_benchmark()}, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{len(data)} geladen, {len(errors)} Fehler", errors if errors else "")
     if fmp_key:
         ok_n = sum(v.startswith("ok") for v in fmp_status.values())

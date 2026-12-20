@@ -1,0 +1,7 @@
+date,ticker,action,shares,price,reason,rule,category,row_label,peg,growth,story_check,note
+2026-12-20,NVDA,BUY,17,141.22,"Fast Grower, Sehr günstig (PEG 0.27), Wachstum 31.0 % (25–37), 7✓ 2✗, Daten B",B1,fast_grower,Sehr günstig,0.274,31.0,offen,"Startaufbau nach Regelwerk v1, Daten 2026-12-20"
+2026-12-20,AVGO,BUY,6,391.05,"Fast Grower, Sehr günstig (PEG 0.35), Wachstum 36.8 % (29–45), 5✓ 1✗, Daten B",B1,fast_grower,Sehr günstig,0.346,36.85,offen,"Startaufbau nach Regelwerk v1, Daten 2026-12-20"
+2026-12-20,ORCL,BUY,20,120.46,"Fast Grower, Sehr günstig (PEG 0.35), Wachstum 32.1 % (26–38), 5✓ 2✗, Daten B",B1,fast_grower,Sehr günstig,0.346,32.1,offen,"Startaufbau nach Regelwerk v1, Daten 2026-12-20"
+2026-12-20,DELL,BUY,7,354.25,"Stalwart, Günstig (PEG 0.79), Wachstum 12.9 % (12–14), 6✓ 2✗, Daten A",B1,stalwart,Günstig,0.789,12.85,offen,"Startaufbau nach Regelwerk v1, Daten 2026-12-20"
+2026-12-20,AMZN,BUY,9,264.38,"Fast Grower, Günstig (PEG 0.81), Wachstum 29.9 % (24–36), 4✓ 1✗, Daten B",B1,fast_grower,Günstig,0.809,29.91,offen,"Startaufbau nach Regelwerk v1, Daten 2026-12-20"
+2026-12-20,NFLX,BUY,40,61.53,"Fast Grower, Günstig (PEG 0.86), Wachstum 19.1 % (15–23), 4✓ 1✗, Daten B",B1,fast_grower,Günstig,0.855,19.15,offen,"Startaufbau nach Regelwerk v1, Daten 2026-12-20"

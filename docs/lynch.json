@@ -50,6 +50,8 @@
    "ev_fcf": 43.33287997366277,
    "price": 141.22,
    "mcap": 3389279961088.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -180,6 +182,8 @@
    "ev_fcf": 46.81263144248947,
    "price": 337.76,
    "mcap": 4908390023168.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -315,6 +319,8 @@
    "ev_fcf": null,
    "price": 282.49,
    "mcap": 3472931946496.0,
+   "sector": "Communication Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -432,6 +438,8 @@
    "ev_fcf": 1144.6334724744377,
    "price": 452.15,
    "mcap": 3357753737216.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -561,6 +569,8 @@
    "ev_fcf": null,
    "price": 264.38,
    "mcap": 2858777575424.0,
+   "sector": "Consumer Cyclical",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -684,6 +694,8 @@
    "ev_fcf": 11.346856597568141,
    "price": 355.06,
    "mcap": 1841509040128.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -812,6 +824,8 @@
    "ev_fcf": 57.16192740153903,
    "price": 391.05,
    "mcap": 1870773878784.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -942,6 +956,8 @@
    "ev_fcf": 110.016479420052,
    "price": 712.46,
    "mcap": 1821219618816.0,
+   "sector": "Communication Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -1057,6 +1073,8 @@
    "ev_fcf": 292.9066167380676,
    "price": 393.33,
    "mcap": 1554738315264.0,
+   "sector": "Consumer Cyclical",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -1180,6 +1198,8 @@
    "ev_fcf": -4.64181862348077,
    "price": 576.17,
    "mcap": 1224084291584.0,
+   "sector": "Financial Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -1302,6 +1322,8 @@
    "ev_fcf": 130.13557147643206,
    "price": 1315.0,
    "mcap": 1171329646592.0,
+   "sector": "Healthcare",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -1436,6 +1458,8 @@
    "ev_fcf": 17.781222470806235,
    "price": 806.37,
    "mcap": 911726346240.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -1575,6 +1599,8 @@
    "ev_fcf": null,
    "price": 304.23,
    "mcap": 807916142592.0,
+   "sector": "Financial Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -1699,6 +1725,8 @@
    "ev_fcf": 226.11937435946078,
    "price": 121.78,
    "mcap": 964311252992.0,
+   "sector": "Consumer Defensive",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -1834,6 +1862,8 @@
    "ev_fcf": 113.43253117652564,
    "price": 512.84,
    "mcap": 848783867904.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -1963,6 +1993,8 @@
    "ev_fcf": 2941.8078237438212,
    "price": 1434.43,
    "mcap": 552854749184.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -2088,6 +2120,8 @@
    "ev_fcf": 37.8226145394952,
    "price": 428.21,
    "mcap": 798311514112.0,
+   "sector": "Financial Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -2217,6 +2251,8 @@
    "ev_fcf": 23.245827757192814,
    "price": 154.31,
    "mcap": 629464825856.0,
+   "sector": "Energy",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -2347,6 +2383,8 @@
    "ev_fcf": 34.54485556366924,
    "price": 254.11,
    "mcap": 611721609216.0,
+   "sector": "Healthcare",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -2483,6 +2521,8 @@
    "ev_fcf": 35.113258029710515,
    "price": 654.8,
    "mcap": 570446118912.0,
+   "sector": "Financial Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -2611,6 +2651,8 @@
    "ev_fcf": 403.3391543048393,
    "price": 58.8,
    "mcap": 312521981952.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -2736,6 +2778,8 @@
    "ev_fcf": 32.479235801468676,
    "price": 285.17,
    "mcap": 504071159808.0,
+   "sector": "Healthcare",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -2865,6 +2909,8 @@
    "ev_fcf": 51.09871752247139,
    "price": 130.97,
    "mcap": 516342448128.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -3001,6 +3047,8 @@
    "ev_fcf": null,
    "price": 46.56,
    "mcap": 321273757696.0,
+   "sector": "Financial Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -3126,6 +3174,8 @@
    "ev_fcf": 107.06923029136794,
    "price": 328.26,
    "mcap": 258382495744.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -3263,6 +3313,8 @@
    "ev_fcf": 22.68038147775639,
    "price": 1041.02,
    "mcap": 461976829952.0,
+   "sector": "Consumer Defensive",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -3398,6 +3450,8 @@
    "ev_fcf": 75.36263838786721,
    "price": 571.11,
    "mcap": 261336596480.0,
+   "sector": "Industrials",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -3528,6 +3582,8 @@
    "ev_fcf": 16.037198088864844,
    "price": 200.57,
    "mcap": 391362969600.0,
+   "sector": "Energy",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -3657,6 +3713,8 @@
    "ev_fcf": 13.750360257133215,
    "price": 347.28,
    "mcap": 311170727936.0,
+   "sector": "Healthcare",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -3779,6 +3837,8 @@
    "ev_fcf": 53.33533236623363,
    "price": 197.18,
    "mcap": 246311518208.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -3916,6 +3976,8 @@
    "ev_fcf": 57.13100860937005,
    "price": 339.44,
    "mcap": 350760992768.0,
+   "sector": "Industrials",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -4043,6 +4105,8 @@
    "ev_fcf": null,
    "price": 75.99,
    "mcap": 259386114048.0,
+   "sector": "Financial Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -4161,6 +4225,8 @@
    "ev_fcf": 98.81710981722578,
    "price": 93.38,
    "mcap": 401711628288.0,
+   "sector": "Consumer Defensive",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -4296,6 +4362,8 @@
    "ev_fcf": 33.86463728038283,
    "price": 174.28,
    "mcap": 403943227392.0,
+   "sector": "Consumer Defensive",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -4428,6 +4496,8 @@
    "ev_fcf": null,
    "price": 168.21,
    "mcap": 262919618560.0,
+   "sector": "Financial Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -4558,6 +4628,8 @@
    "ev_fcf": 33.81724073085026,
    "price": 332.2,
    "mcap": 331486527488.0,
+   "sector": "Consumer Cyclical",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -4686,6 +4758,8 @@
    "ev_fcf": null,
    "price": 120.46,
    "mcap": 378177781760.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -4809,6 +4883,8 @@
    "ev_fcf": null,
    "price": 822.92,
    "mcap": 237358596096.0,
+   "sector": "Financial Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -4940,6 +5016,8 @@
    "ev_fcf": 27.069447996894176,
    "price": 136.02,
    "mcap": 335322742784.0,
+   "sector": "Healthcare",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -5076,6 +5154,8 @@
    "ev_fcf": 28.203871966294106,
    "price": 180.94,
    "mcap": 282023165952.0,
+   "sector": "Consumer Defensive",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -5203,6 +5283,8 @@
    "ev_fcf": 28.478200339481415,
    "price": 148.82,
    "mcap": 281064964096.0,
+   "sector": "Healthcare",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -5331,6 +5413,8 @@
    "ev_fcf": 181.6953951635319,
    "price": 204.26,
    "mcap": 492163956736.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -5454,6 +5538,8 @@
    "ev_fcf": 10.283052687843481,
    "price": 61.53,
    "mcap": 252662235136.0,
+   "sector": "Communication Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -5568,6 +5654,8 @@
    "ev_fcf": null,
    "price": 178.78,
    "mcap": 245981020160.0,
+   "sector": "Financial Services",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -5685,6 +5773,8 @@
    "ev_fcf": 36.573632191968166,
    "price": 201.7,
    "mcap": 272182149120.0,
+   "sector": "Industrials",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -5810,6 +5900,8 @@
    "ev_fcf": 47.82578013310033,
    "price": 354.25,
    "mcap": 220886269952.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -5937,6 +6029,8 @@
    "ev_fcf": 180.95977046553617,
    "price": 195.25,
    "mcap": 208917495808.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",
@@ -6058,6 +6152,8 @@
    "ev_fcf": 71.13295833006916,
    "price": 152.82,
    "mcap": 199118733312.0,
+   "sector": "Technology",
+   "currency": "USD",
    "tests": [
     {
      "id": "lynch_ratio",

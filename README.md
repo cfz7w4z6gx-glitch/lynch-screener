@@ -8,9 +8,11 @@ overrides.csv        manuell recherchierter EPS-Konsens (Spanne, Quellen, Analys
 src/fetch_data.py    Rohdaten (Yahoo, FMP, Insider)      -> data/raw.json, data/fmp_status.csv
 src/lynch.py         Tests und Urteil                    -> data/lynch.csv, docs/lynch.json, data/history.csv
 src/track.py         Out-of-sample-Auswertung            -> data/track.csv
+src/portfolio.py     Musterdepot (init, propose, apply, mark) -> data/portfolio/*, docs/portfolio.json
+docs/portfolio.html  Depot-Dashboard
 docs/index.html      Dashboard (liest docs/lynch.json), per GitHub Pages
 .github/workflows/lynch.yml   werktags automatisch, committet die Ergebnisse
-tests/               pytest (34 Tests)
+tests/               pytest (66 Tests)
 ```
 
 ## Einrichtung
@@ -65,6 +67,23 @@ Eine geplante Aufgabe in Claude frischt die Datei am 3. jedes Monats für Titel 
 
 ## Out-of-sample-Tracking
 `lynch.py` hängt täglich einen Schnappschuss an `data/history.csv` (Datum, Ticker, Kategorie, Urteil, stabil, PEG, Wachstum, Qualität, Kurs). `src/track.py` vergleicht nach ≥ 90 Tagen den Kurs mit dem Schnappschuss und fasst je Urteil, Kategorie und Qualität zusammen (`data/track.csv`: Mittel, Median, Trefferquote, Überrendite ggü. Universum). Das ist **kein Backtest**: Historische Konsensschätzungen stehen nicht zur Verfügung, sonst gäbe es Look-ahead-Bias. Bei 48 Titeln und kurzer Laufzeit ist die Aussagekraft gering; Gruppen mit n < 5 sind markiert.
+
+## Musterdepot (Papierdepot, streng nach Lynch)
+Start 20.12.2026, 30.000 USD, Benchmark SPY (S&P 500), nur Long, ganze Stücke, ohne Gebühren/Slippage, Ausführung zum Kurs des Datenlaufs (Vortagesschluss). Dashboard: `docs/portfolio.html`.
+
+**Arbeitsteilung.** Die GitHub Action bewertet das Depot werktags (`portfolio.py mark`: NAV, Benchmark, Drawdown, Vorschläge) und **handelt nie**. Die monatliche Review (Claude, geplante Aufgabe) prüft die Story der Kandidaten und führt Trades mit `portfolio.py apply` im Ledger `data/portfolio/trades.csv` aus. Parameter stehen in `data/portfolio/config.json`.
+
+**Kauf** (alle Bedingungen): Kategorie Fast Grower / Stalwart / Slow Grower / Cyclical · Urteil „Sehr günstig“ oder „Günstig“ · auch im schlechtesten Fall der Wachstumsspanne höchstens „Fair“ · Datenqualität A/B · ≤ 3 verfehlte Tests und mehr erfüllte als verfehlte · Fast Grower ≤ 50 % Wachstum · Zykliker ohne Peak-Risiko · Kurswährung USD. Turnaround, Asset Play und nicht bewertbare Titel werden nicht gekauft.
+
+**Gewicht.** 100 % ÷ max(12, Positionen), höchstens 10 % je Position, höchstens 20 Positionen, Sektorlimit 35 % (nur beim Kauf geprüft). Wenige Kandidaten ergeben automatisch viel Cash. Das ist die Umsetzung von „Cash 0–100 %“: Cash folgt dem Angebot günstiger Titel, nicht einer Makro-Prognose.
+
+**Verkauf.** S1 „Sehr teuer“, oder „Teuer“ auch bei optimistischem Wachstum · S2 ≥ 5 verfehlte Tests · S3 Kategoriewechsel mit Bewertung ab „Fair“ · S4 Zykliker mit Gewinn-Peak. Kürzung auf 10 % bei Gewicht > 12 %. Kein Stoppkurs; Drawdown ab −20 % vom Höchststand löst nur einen Alarm aus. Gehaltene Titel bleiben, solange sie nicht „Teuer“ werden (Haltezone „Fair“ gegen Hin-und-her-Handel). Fehlen Daten oder wird ein Titel unbewertbar oder Qualität C, gibt es eine Prüfung (`REVIEW`), keinen Verkauf.
+
+**Grenzen.**
+- Die Regeln sind quantitativ. Lynchs „Two-Minute-Drill“ (Story, Wettbewerb, Risiken) macht die Review qualitativ; bis dahin steht beim Kauf `story_check = offen`.
+- Aufgestockt wird nicht (kein Nachkaufen), Sektorlimit wird nur beim Kauf geprüft, nicht bei Kursdrift.
+- Die Auswahl hängt direkt an den Screener-Daten. Ein einzelner Quellenfehler (z. B. Wachstum) kann einen Kauf auslösen; deshalb die Datenqualitätsfilter und die Review.
+- Der Benchmark wird ab dem ersten Datenlauf mit SPY-Kurs verglichen (Basis = erster Lauf mit Benchmarkkurs).
 
 ## Bekannte Grenzen
 - **Kategorie:** automatisch nach Wachstum (< 8 % / 8–18 % / ≥ 18 %), bei Spannen über Grenzen hinweg mit Flag „Kategorie unsicher“; Zykliker, Turnaround und Asset Play nur über `category_override`.

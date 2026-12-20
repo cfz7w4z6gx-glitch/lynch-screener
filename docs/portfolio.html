@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lynch-Musterdepot</title>
+<style>
+  :root { --bg:#fff; --text:#0b0b0b; --text2:#52514e; --border:#e1e0d9; --accent:#2a78d6; --bench:#8a8980; --hi:#1f7a4d; --mid:#b8790a; --lo:#b23a3a; --head:#f4f3ee; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#14140f; --text:#f5f4ef; --text2:#c3c2b7; --border:#33322d; --accent:#3987e5; --bench:#9b9a90; --hi:#3fae7a; --mid:#e0a020; --lo:#e06a6a; --head:#1d1d17; } }
+  html, body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+  .wrap { padding:16px 20px 32px; box-sizing:border-box; max-width:1400px; margin:0 auto; }
+  h1 { font-size:16px; margin:0 0 4px; } h2 { font-size:13px; margin:22px 0 6px; }
+  .sub { font-size:12px; color:var(--text2); margin-bottom:12px; line-height:1.5; } .sub a { color:var(--accent); }
+  .kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px; margin:10px 0 14px; }
+  .kpi { border:1px solid var(--border); border-radius:8px; padding:8px 10px; }
+  .kpi small { display:block; color:var(--text2); font-size:11px; } .kpi b { font-size:16px; font-variant-numeric:tabular-nums; }
+  .pos { color:var(--hi); } .neg { color:var(--lo); }
+  .box { border:1px solid var(--border); border-radius:8px; padding:8px 12px; font-size:12px; line-height:1.55; color:var(--text2); }
+  .alarm { border-color:var(--lo); color:var(--lo); font-weight:600; }
+  .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:8px; }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  th, td { padding:6px 10px; text-align:right; border-bottom:1px solid var(--border); white-space:nowrap; }
+  th { background:var(--head); font-weight:600; position:sticky; top:0; }
+  th:first-child, td:first-child, td.l, th.l { text-align:left; }
+  td.wrapc { white-space:normal; min-width:240px; text-align:left; }
+  tr:last-child td { border-bottom:none; }
+  .tag { display:inline-block; border-radius:4px; padding:0 5px; font-size:11px; font-weight:600; border:1px solid var(--border); }
+  .BUY { color:var(--hi); border-color:var(--hi); } .SELL, .TRIM { color:var(--lo); border-color:var(--lo); } .REVIEW { color:var(--mid); border-color:var(--mid); }
+  .legend { display:flex; gap:14px; font-size:12px; color:var(--text2); margin:4px 0; } .legend i { display:inline-block; width:14px; height:3px; vertical-align:middle; margin-right:4px; }
+  svg text { fill:var(--text2); font-size:10px; } .empty { color:var(--text2); font-size:12px; padding:8px 0; }
+  details { margin:14px 0; font-size:12px; color:var(--text2); line-height:1.55; border:1px solid var(--border); border-radius:8px; padding:8px 12px; }
+  details summary { cursor:pointer; color:var(--text); font-weight:600; } details ul { margin:6px 0 4px 18px; padding:0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Lynch-Musterdepot (Papierdepot)</h1>
+  <div class="sub" id="sub">Lade Daten …</div>
+  <div id="alarm"></div>
+  <div class="kpis" id="kpis"></div>
+  <h2>Depotwert gegen Benchmark (Start = 100)</h2>
+  <div class="legend"><span><i style="background:var(--accent)"></i>Depot</span><span><i style="background:var(--bench)"></i>S&amp;P 500 (SPY)</span></div>
+  <div class="box" style="padding:4px"><svg id="chart" width="100%" viewBox="0 0 900 220" preserveAspectRatio="none"></svg></div>
+
+  <h2>Positionen</h2>
+  <div class="table-wrap"><table id="pos"></table></div>
+  <h2>Sektorgewichte</h2>
+  <div class="table-wrap"><table id="sec"></table></div>
+  <h2>Offene Vorschläge (regelbasiert, noch nicht ausgeführt)</h2>
+  <div class="table-wrap"><table id="prop"></table></div>
+  <div class="sub" id="skipped" style="margin-top:6px"></div>
+  <h2>Handelsprotokoll</h2>
+  <div class="table-wrap"><table id="trades"></table></div>
+
+  <details><summary>Regelwerk</summary><ul id="rules"></ul></details>
+</div>
+<script>
+const de = (v, d=1) => v == null || !isFinite(v) ? '–' : Number(v).toLocaleString('de-DE', {minimumFractionDigits:d, maximumFractionDigits:d});
+const usd = v => v == null ? '–' : Number(v).toLocaleString('de-DE', {style:'currency', currency:'USD', maximumFractionDigits:0});
+const sg = v => v == null ? '–' : (v > 0 ? '+' : '') + de(v, 2) + ' %';
+const cls = v => v == null ? '' : v >= 0 ? 'pos' : 'neg';
+const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+function table(id, head, rows, lefts = [0]) {
+  const t = document.getElementById(id);
+  if (!rows.length) { t.outerHTML = '<div class="empty" id="' + id + '">Keine Einträge.</div>'; return; }
+  t.innerHTML = '<thead><tr>' + head.map((h, i) => '<th class="' + (lefts.includes(i) ? 'l' : '') + '">' + h + '</th>').join('') + '</tr></thead><tbody>' +
+    rows.map(r => '<tr>' + r.map((c, i) => '<td class="' + (lefts.includes(i) ? 'l' : '') + (c && c.w ? ' wrapc' : '') + '">' + (c && c.h !== undefined ? c.h : esc(c)) + '</td>').join('') + '</tr>').join('') + '</tbody>';
+}
+function chart(nav) {
+  const svg = document.getElementById('chart'), W = 900, H = 220, P = {l:40, r:10, t:10, b:22};
+  const pts = nav.filter(n => n.port_idx != null);
+  if (pts.length < 2) { svg.outerHTML = '<div class="empty">Der Verlauf erscheint ab dem zweiten Handelstag.</div>'; return; }
+  const vals = pts.flatMap(n => [n.port_idx, n.bench_idx]).filter(v => v != null), lo = Math.min(...vals) - 1, hi = Math.max(...vals) + 1;
+  const x = i => P.l + (W - P.l - P.r) * i / (pts.length - 1), y = v => P.t + (H - P.t - P.b) * (1 - (v - lo) / (hi - lo));
+  const path = k => pts.map((n, i) => n[k] == null ? null : (x(i) + ',' + y(n[k]))).filter(Boolean).map((p, i) => (i ? 'L' : 'M') + p).join(' ');
+  let g = '';
+  for (let i = 0; i <= 4; i++) { const v = lo + (hi - lo) * i / 4; g += '<line x1="' + P.l + '" x2="' + (W - P.r) + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--border)"/><text x="4" y="' + (y(v) + 3) + '">' + de(v, 1) + '</text>'; }
+  g += '<text x="' + P.l + '" y="' + (H - 6) + '">' + pts[0].date + '</text><text x="' + (W - P.r) + '" y="' + (H - 6) + '" text-anchor="end">' + pts[pts.length - 1].date + '</text>';
+  svg.innerHTML = g + '<path d="' + path('bench_idx') + '" fill="none" stroke="var(--bench)" stroke-width="1.5"/><path d="' + path('port_idx') + '" fill="none" stroke="var(--accent)" stroke-width="2"/>';
+}
+fetch('portfolio.json', {cache:'no-store'}).then(r => r.json()).then(d => {
+  const s = d.summary, p = d.params;
+  document.getElementById('sub').innerHTML = 'Datenstand <b>' + d.as_of + '</b> · Startkapital ' + usd(p.start_cash) + ' am ' + (p.start_date || '–') + ' · Ausführung zum Kurs des Datenlaufs (Vortagesschluss), ganze Stücke, ohne Gebühren · Basis: <a href="index.html">Lynch-Screener</a>';
+  if (s.drawdown_alarm) document.getElementById('alarm').innerHTML = '<div class="box alarm">Drawdown-Alarm: ' + de(s.drawdown_pct, 1) + ' % vom Höchststand (Budget −' + p.drawdown_alarm_pct + ' %). Kein Zwangsverkauf, Review nötig.</div>';
+  const k = (l, v, c) => '<div class="kpi"><small>' + l + '</small><b class="' + (c || '') + '">' + v + '</b></div>';
+  document.getElementById('kpis').innerHTML = k('Depotwert', usd(s.nav)) + k('Rendite seit Start', sg(s.return_pct), cls(s.return_pct)) + k('S&P 500 (SPY)', sg(s.bench_return_pct), cls(s.bench_return_pct)) +
+    k('Überrendite', s.excess_pct == null ? '–' : (s.excess_pct > 0 ? '+' : '') + de(s.excess_pct, 2) + ' PP', cls(s.excess_pct)) + k('Drawdown', de(s.drawdown_pct, 1) + ' %', cls(s.drawdown_pct)) +
+    k('Investiert / Cash', de(s.invested_pct, 0) + ' % / ' + de(s.cash_pct, 0) + ' %') + k('Positionen', s.n_positions) + k('Weitere Kandidaten', s.n_candidates);
+  chart(d.nav);
+  table('pos', ['Ticker', 'Name', 'Sektor', 'Stück', 'Ø Kurs', 'Kurs', 'Wert', 'Gewicht', 'G/V', 'seit', 'Kategorie (Kauf → jetzt)', 'Urteil jetzt', 'Daten', 'PEG', 'Story-Check', 'Hinweise'],
+    d.positions.map(x => [x.ticker, x.name, x.sector, x.shares, de(x.avg_cost, 2), de(x.price, 2), usd(x.value), de(x.weight_pct, 1) + ' %', {h:'<span class="' + cls(x.pnl_pct) + '">' + sg(x.pnl_pct) + '</span>'}, x.buy_date,
+      esc(x.category_buy) + ' → ' + esc(x.category_now), esc(x.row_now) + (x.range_now && x.range_now !== x.row_now ? ' (' + esc(x.range_now) + ')' : ''), x.quality, de(x.peg, 2), x.story_check, {w:1, h:esc((x.flags || []).join(' · '))}]), [0, 1, 2, 10, 11, 14, 15]);
+  table('sec', ['Sektor', 'Gewicht', 'Limit'], d.sectors.map(x => [x.sector, de(x.weight_pct, 1) + ' %', p.sector_cap_pct + ' %']).concat([['Cash', de(s.cash_pct, 1) + ' %', '–']]));
+  table('prop', ['Aktion', 'Ticker', 'Stück', 'Kurs', 'Wert', 'Regel', 'Begründung'],
+    d.proposals.map(x => [{h:'<span class="tag ' + x.action + '">' + x.action + '</span>'}, x.ticker, x.shares || '–', de(x.price, 2), usd(x.value), x.rule, {w:1, h:esc(x.reason)}]), [0, 1, 6]);
+  document.getElementById('skipped').textContent = d.skipped_candidates.length ? 'Kriterien erfüllt, aber wegen Sektorlimit, Cash oder Positionszahl nicht im Vorschlag: ' + d.skipped_candidates.join(', ') : '';
+  table('trades', ['Datum', 'Ticker', 'Aktion', 'Stück', 'Kurs', 'Regel', 'Begründung', 'Story-Check', 'Notiz'],
+    d.trades.map(x => [x.date, x.ticker, {h:'<span class="tag ' + (x.action === 'BUY' ? 'BUY' : 'SELL') + '">' + x.action + '</span>'}, x.shares, de(x.price, 2), x.rule, {w:1, h:esc(x.reason)}, x.story_check, {w:1, h:esc(x.note)}]), [0, 1, 2, 6, 7, 8]);
+  document.getElementById('rules').innerHTML = [
+    'Kauf: Kategorie Fast Grower / Stalwart / Slow Grower / Cyclical · Urteil „Sehr günstig“ oder „Günstig“ · auch im schlechtesten Fall der Wachstumsspanne höchstens „Fair“ · Datenqualität A/B · höchstens ' + p.buy_max_fail + ' verfehlte Tests und mehr erfüllte als verfehlte · Fast Grower höchstens ' + p.buy_max_growth_fast + ' % Wachstum · Zykliker ohne Peak-Risiko · Kurs in ' + p.currency + '. Turnaround, Asset Play und nicht bewertbare Titel werden nicht gekauft.',
+    'Gewicht: 100 % ÷ max(' + p.min_positions_sizing + ', Zahl der Positionen), höchstens ' + p.max_position_pct + ' % je Position, höchstens ' + p.max_positions + ' Positionen, Sektorlimit ' + p.sector_cap_pct + ' % beim Kauf. Wenige Kandidaten bedeuten mehr Cash (Cash folgt dem Angebot günstiger Titel, nicht einer Makro-Prognose).',
+    'Verkauf: S1 „Sehr teuer“ oder „Teuer“ auch bei optimistischem Wachstum · S2 mindestens ' + p.sell_fail + ' verfehlte Tests · S3 Kategoriewechsel mit Bewertung ab „Fair“ · S4 Zykliker mit Gewinn-Peak. Kürzung auf ' + p.max_position_pct + ' % bei Gewicht über ' + p.trim_threshold_pct + ' %. Kein Stoppkurs; Drawdown ab −' + p.drawdown_alarm_pct + ' % löst nur einen Alarm aus.',
+    'Ablauf: Die GitHub Action bewertet das Depot täglich und erzeugt Vorschläge, sie handelt nie. Die monatliche Review (Claude) prüft die Story der Kandidaten und führt Trades im Ledger aus. „Story-Check offen“ heißt: nur quantitativ geprüft.'
+  ].map(t => '<li>' + esc(t) + '</li>').join('');
+}).catch(e => { document.getElementById('sub').textContent = 'portfolio.json konnte nicht geladen werden (' + e.message + '). Lokal über einen Webserver öffnen: python3 -m http.server -d docs.'; });
+</script>
+</body>
+</html>

@@ -25,12 +25,15 @@ jobs:
         run: python src/fetch_data.py
       - name: Lynch-Tests rechnen
         run: python src/lynch.py
+      - name: Musterdepot bewerten (handelt nie)
+        run: python src/portfolio.py mark
       - name: Out-of-sample-Auswertung
         run: python src/track.py
       - name: Ergebnis committen
         run: |
           git config user.name "lynch-screener-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data docs/lynch.json
+          git add data docs/lynch.json docs/portfolio.json
           git diff --staged --quiet || git commit -m "Daten aktualisiert $(date -u +%F)"
+          git pull --rebase -q
           git push

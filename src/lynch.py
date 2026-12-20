@@ -340,7 +340,7 @@ def evaluate(ticker, meta, r, ref=None):
         "peg_high": pe / gi["low"] if pe and gi["low"] and gi["low"] > 0 else None,
         "lynch_ratio": next((t["value"] for t in T if t["id"] == "lynch_ratio"), None),
         "fair_gap_pct": fair, "div_yield": r.get("div_yield"), "ev_fcf": r.get("ev_fcf"),
-        "price": r.get("price"), "mcap": r.get("mcap"), "tests": T, "flags": flags, "fetched": r.get("fetched"),
+        "price": r.get("price"), "mcap": r.get("mcap"), "sector": r.get("sector"), "currency": r.get("currency"), "tests": T, "flags": flags, "fetched": r.get("fetched"),
     }
 
 

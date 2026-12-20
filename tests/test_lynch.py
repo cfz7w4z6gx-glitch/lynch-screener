@@ -185,6 +185,11 @@ def test_insider_counts_parses_yfinance_frame():
     df = pd.DataFrame({"Start Date": ["2026-12-01", "2026-11-01", "2026-01-01"], "Transaction": ["Purchase at price", "Sale at price", "Purchase at price"]})
     assert fd.insider_counts(df, today="2026-12-20") == (1, 1)
     assert fd.insider_counts(pd.DataFrame({"x": [1]})) == (None, None)
+    # Text steht nur in „Text“, „Transaction“ leer (so lieferte yfinance es live nicht erkennbar)
+    df2 = pd.DataFrame({"Start Date": ["2026-12-01", "2026-12-02"], "Transaction": ["", ""], "Text": ["Sale at price 100", "Stock Gift at price 0"]})
+    assert fd.insider_counts(df2, today="2026-12-20") == (0, 1)
+    # keine erkennbare Transaktion im Zeitraum -> unbekannt statt 0 / 0
+    assert fd.insider_counts(df, today="2027-12-20") == (None, None)
 
 
 # ---- Gesamtlauf: Merge, Warnungen, Historie, Tracking
