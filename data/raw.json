@@ -3,7 +3,7 @@
  "stocks": {
   "NVDA": {
    "yahoo": "NVDA",
-   "fetched": "2026-12-20T10:08:34Z",
+   "fetched": "2026-12-20T10:30:38Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -27,7 +27,7 @@
    "g_lt": null,
    "g_1y": 72.269994,
    "g_hist": 206.60722620765335,
-   "pe_5y_avg": 61.33777339823869,
+   "pe_5y_avg": 61.33776992165885,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -49,11 +49,12 @@
    ],
    "inventory_growth": 112.33134920634922,
    "lt_debt": 7469000000.0,
-   "share_change": -0.7067859623319905
+   "share_change": -0.7067859623319905,
+   "g_fmp": 43.03124724603755
   },
   "AAPL": {
    "yahoo": "AAPL",
-   "fetched": "2026-12-20T10:08:36Z",
+   "fetched": "2026-12-20T10:30:40Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -77,7 +78,7 @@
    "g_lt": null,
    "g_1y": 12.350000399999999,
    "g_hist": 13.572177900514792,
-   "pe_5y_avg": 34.13738969651618,
+   "pe_5y_avg": 34.13738970163378,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -99,11 +100,12 @@
    ],
    "inventory_growth": 154.302203567681,
    "lt_debt": 68208000000.0,
-   "share_change": -1.6313325562536618
+   "share_change": -1.6313325562536618,
+   "g_fmp": 8.220329823755424
   },
   "GOOGL": {
    "yahoo": "GOOGL",
-   "fetched": "2026-12-20T10:08:38Z",
+   "fetched": "2026-12-20T10:30:42Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Communication Services",
@@ -127,7 +129,7 @@
    "g_lt": null,
    "g_1y": -23.809999,
    "g_hist": 33.33790189024399,
-   "pe_5y_avg": 23.814031156721907,
+   "pe_5y_avg": 23.814033356756674,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -149,11 +151,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 46547000000.0,
-   "share_change": -1.0072885103595164
+   "share_change": -1.0072885103595164,
+   "g_fmp": 3.1697827747398266
   },
   "MSFT": {
    "yahoo": "MSFT",
-   "fetched": "2026-12-20T10:08:40Z",
+   "fetched": "2026-12-20T10:30:44Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -177,7 +180,7 @@
    "g_lt": null,
    "g_1y": 20.879998999999998,
    "g_hist": 22.855998285745226,
-   "pe_5y_avg": 32.03189115621819,
+   "pe_5y_avg": 32.03189092739737,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -199,11 +202,12 @@
    ],
    "inventory_growth": 48.93390191897655,
    "lt_debt": 31067000000.0,
-   "share_change": -0.09629408426985453
+   "share_change": -0.09629408426985453,
+   "g_fmp": 19.391296305878104
   },
   "AMZN": {
    "yahoo": "AMZN",
-   "fetched": "2026-12-20T10:08:42Z",
+   "fetched": "2026-12-20T10:30:46Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Cyclical",
@@ -249,11 +253,12 @@
    ],
    "inventory_growth": 12.015549190389896,
    "lt_debt": 65648000000.0,
-   "share_change": 1.3027470971396227
+   "share_change": 1.3027470971396227,
+   "g_fmp": 12.151541608192007
   },
   "TSM": {
    "yahoo": "TSM",
-   "fetched": "2026-12-20T10:08:44Z",
+   "fetched": "2026-12-20T10:30:47Z",
    "currency": "USD",
    "fin_currency": "TWD",
    "sector": "Technology",
@@ -277,7 +282,7 @@
    "g_lt": null,
    "g_1y": 33.82,
    "g_hist": 19.578286214432914,
-   "pe_5y_avg": 0.6894578025068269,
+   "pe_5y_avg": 0.6894578219962023,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -299,11 +304,12 @@
    ],
    "inventory_growth": 0.08361447992975002,
    "lt_debt": 896062000000.0,
-   "share_change": -0.0008048553850947826
+   "share_change": -0.0008048553850947826,
+   "g_fmp": 20.459702792520783
   },
   "AVGO": {
    "yahoo": "AVGO",
-   "fetched": "2026-12-20T10:08:46Z",
+   "fetched": "2026-12-20T10:30:49Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -327,7 +333,7 @@
    "g_lt": null,
    "g_1y": 55.35,
    "g_hist": 41.3008610570784,
-   "pe_5y_avg": 68.07581244386685,
+   "pe_5y_avg": 68.07581302184954,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -349,11 +355,12 @@
    ],
    "inventory_growth": 28.97727272727273,
    "lt_debt": 61984000000.0,
-   "share_change": 1.1737089201877993
+   "share_change": 1.1737089201877993,
+   "g_fmp": null
   },
   "META": {
    "yahoo": "META",
-   "fetched": "2026-12-20T10:08:49Z",
+   "fetched": "2026-12-20T10:30:51Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Communication Services",
@@ -377,7 +384,7 @@
    "g_lt": null,
    "g_1y": 16.27,
    "g_hist": 39.83950890412,
-   "pe_5y_avg": 22.45343292833292,
+   "pe_5y_avg": 22.453434508463086,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -399,11 +406,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 58744000000.0,
-   "share_change": -0.19133389649935717
+   "share_change": -0.19133389649935717,
+   "g_fmp": 19.24445632742
   },
   "TSLA": {
    "yahoo": "TSLA",
-   "fetched": "2026-12-20T10:08:51Z",
+   "fetched": "2026-12-20T10:30:53Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Cyclical",
@@ -449,11 +457,12 @@
    ],
    "inventory_growth": 3.1205791794957083,
    "lt_debt": 6584000000.0,
-   "share_change": 16.63557213930349
+   "share_change": 16.63557213930349,
+   "g_fmp": 40.59637572188952
   },
   "BRK.B": {
    "yahoo": "BRK-B",
-   "fetched": "2026-12-20T10:08:53Z",
+   "fetched": "2026-12-20T10:30:55Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -499,11 +508,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 125763000000.0,
-   "share_change": 0.0
+   "share_change": 0.0,
+   "g_fmp": null
   },
   "LLY": {
    "yahoo": "LLY",
-   "fetched": "2026-12-20T10:08:55Z",
+   "fetched": "2026-12-20T10:30:57Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -527,7 +537,7 @@
    "g_lt": null,
    "g_1y": 43.46,
    "g_hist": 49.27183319275166,
-   "pe_5y_avg": 65.39277223802767,
+   "pe_5y_avg": 65.39277486885338,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -549,11 +559,12 @@
    ],
    "inventory_growth": 81.10422980629859,
    "lt_debt": 40868000000.0,
-   "share_change": -0.3050567218323863
+   "share_change": -0.3050567218323863,
+   "g_fmp": null
   },
   "MU": {
    "yahoo": "MU",
-   "fetched": "2026-12-20T10:08:57Z",
+   "fetched": "2026-12-20T10:30:58Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -568,16 +579,16 @@
    "de": 2.576,
    "inst_pct": 79.934996,
    "analysts": 45.0,
-   "cash": 71404003328.0,
+   "cash": 74913996800.0,
    "total_debt": 4744000000.0,
    "shares": 1130655076.0,
    "div_yield": 0.07440753004204025,
-   "ev_fcf": 19.347217687300574,
+   "ev_fcf": 17.781222470806235,
    "fcf_negative": false,
    "g_lt": null,
    "g_1y": 14.180000000000001,
    "g_hist": null,
-   "pe_5y_avg": 55.051155379768666,
+   "pe_5y_avg": 55.051151746723654,
    "pe_avg_years": 3,
    "eps_history": [
     {
@@ -599,11 +610,12 @@
    ],
    "inventory_growth": 24.141232794733703,
    "lt_debt": 2792000000.0,
-   "share_change": 0.8021390374331583
+   "share_change": 0.8021390374331583,
+   "g_fmp": null
   },
   "JPM": {
    "yahoo": "JPM",
-   "fetched": "2026-12-20T10:08:59Z",
+   "fetched": "2026-12-20T10:31:00Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -627,7 +639,7 @@
    "g_lt": null,
    "g_1y": 7.35,
    "g_hist": 18.307585413289562,
-   "pe_5y_avg": 11.848294730858996,
+   "pe_5y_avg": 11.848294144907385,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -649,11 +661,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 433970000000.0,
-   "share_change": -3.6226439070780825
+   "share_change": -3.6226439070780825,
+   "g_fmp": 11.249048771824132
   },
   "WMT": {
    "yahoo": "WMT",
-   "fetched": "2026-12-20T10:09:01Z",
+   "fetched": "2026-12-20T10:31:04Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
@@ -677,7 +690,7 @@
    "g_lt": null,
    "g_1y": 11.68,
    "g_hist": 24.343980975625712,
-   "pe_5y_avg": 35.89242806806068,
+   "pe_5y_avg": 35.89242447039385,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -699,11 +712,12 @@
    ],
    "inventory_growth": 4.281031274918057,
    "lt_debt": 34624000000.0,
-   "share_change": -0.6854436689930243
+   "share_change": -0.6854436689930243,
+   "g_fmp": 11.33559492793954
   },
   "AMD": {
    "yahoo": "AMD",
-   "fetched": "2026-12-20T10:09:03Z",
+   "fetched": "2026-12-20T10:31:06Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -749,11 +763,12 @@
    ],
    "inventory_growth": 38.12347401464946,
    "lt_debt": 2348000000.0,
-   "share_change": 0.4932182490752224
+   "share_change": 0.4932182490752224,
+   "g_fmp": 61.24590999349704
   },
   "ASML": {
    "yahoo": "ASML",
-   "fetched": "2026-12-20T10:09:05Z",
+   "fetched": "2026-12-20T10:31:08Z",
    "currency": "USD",
    "fin_currency": "EUR",
    "sector": "Technology",
@@ -777,7 +792,7 @@
    "g_lt": null,
    "g_1y": 37.55,
    "g_hist": 20.478678306052124,
-   "pe_5y_avg": 38.265085391554564,
+   "pe_5y_avg": 38.265087577244074,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -799,11 +814,12 @@
    ],
    "inventory_growth": 4.9377955286232345,
    "lt_debt": 2709000000.0,
-   "share_change": -2.000096774918625
+   "share_change": -2.000096774918625,
+   "g_fmp": null
   },
   "V": {
    "yahoo": "V",
-   "fetched": "2026-12-20T10:09:07Z",
+   "fetched": "2026-12-20T10:31:10Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -827,7 +843,7 @@
    "g_lt": null,
    "g_1y": 14.109999,
    "g_hist": 14.163372646989902,
-   "pe_5y_avg": 29.285884415537748,
+   "pe_5y_avg": 29.285884876249977,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -849,11 +865,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 19355000000.0,
-   "share_change": -2.9188653350427973
+   "share_change": -2.9188653350427973,
+   "g_fmp": 11.525828518351645
   },
   "XOM": {
    "yahoo": "XOM",
-   "fetched": "2026-12-20T10:09:09Z",
+   "fetched": "2026-12-20T10:31:11Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Energy",
@@ -877,7 +894,7 @@
    "g_lt": null,
    "g_1y": -9.71,
    "g_hist": -20.351593235352716,
-   "pe_5y_avg": 11.979893155909165,
+   "pe_5y_avg": 11.979893754579953,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -899,11 +916,12 @@
    ],
    "inventory_growth": 11.809216119707532,
    "lt_debt": 27928000000.0,
-   "share_change": -3.9993281689667426
+   "share_change": -3.9993281689667426,
+   "g_fmp": -7.632001405399247
   },
   "JNJ": {
    "yahoo": "JNJ",
-   "fetched": "2026-12-20T10:09:12Z",
+   "fetched": "2026-12-20T10:31:13Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -927,7 +945,7 @@
    "g_lt": null,
    "g_1y": 6.2,
    "g_hist": 17.90172233284293,
-   "pe_5y_avg": 19.023319280596198,
+   "pe_5y_avg": 19.023318054934037,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -949,11 +967,12 @@
    ],
    "inventory_growth": 14.038894246223087,
    "lt_debt": 39438000000.0,
-   "share_change": 0.04225313491670324
+   "share_change": 0.04225313491670324,
+   "g_fmp": 14.752070622667324
   },
   "MA": {
    "yahoo": "MA",
-   "fetched": "2026-12-20T10:09:14Z",
+   "fetched": "2026-12-20T10:31:15Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -977,7 +996,7 @@
    "g_lt": null,
    "g_1y": 15.609999,
    "g_hist": 17.359895932136805,
-   "pe_5y_avg": 35.10508411675113,
+   "pe_5y_avg": 35.10508882022537,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -999,11 +1018,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 18251000000.0,
-   "share_change": -2.119808955550695
+   "share_change": -2.119808955550695,
+   "g_fmp": null
   },
   "INTC": {
    "yahoo": "INTC",
-   "fetched": "2026-12-20T10:09:16Z",
+   "fetched": "2026-12-20T10:31:17Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -1049,11 +1069,12 @@
    ],
    "inventory_growth": -4.754877848827677,
    "lt_debt": 44086000000.0,
-   "share_change": 15.334872979214786
+   "share_change": 15.334872979214786,
+   "g_fmp": 45.805208564540976
   },
   "ABBV": {
    "yahoo": "ABBV",
-   "fetched": "2026-12-20T10:09:18Z",
+   "fetched": "2026-12-20T10:31:19Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -1077,7 +1098,7 @@
    "g_lt": null,
    "g_1y": 16.07,
    "g_hist": -29.02943338974997,
-   "pe_5y_avg": 59.03226530025768,
+   "pe_5y_avg": 59.032263884326184,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1099,11 +1120,12 @@
    ],
    "inventory_growth": 18.416646735230803,
    "lt_debt": 58941000000.0,
-   "share_change": 0.14836644300355584
+   "share_change": 0.14836644300355584,
+   "g_fmp": 12.12467291878767
   },
   "CSCO": {
    "yahoo": "CSCO",
-   "fetched": "2026-12-20T10:09:20Z",
+   "fetched": "2026-12-20T10:31:21Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -1127,7 +1149,7 @@
    "g_lt": null,
    "g_1y": 10.479999,
    "g_hist": 2.746874400366228,
-   "pe_5y_avg": 23.618006309944704,
+   "pe_5y_avg": 23.61800611843182,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1149,11 +1171,12 @@
    ],
    "inventory_growth": 79.96207332490519,
    "lt_debt": 19372000000.0,
-   "share_change": -0.3534895564017648
+   "share_change": -0.3534895564017648,
+   "g_fmp": 6.872277959488682
   },
   "BAC": {
    "yahoo": "BAC",
-   "fetched": "2026-12-20T10:09:22Z",
+   "fetched": "2026-12-20T10:31:23Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -1177,7 +1200,7 @@
    "g_lt": null,
    "g_1y": 16.610001,
    "g_hist": 6.09903426261329,
-   "pe_5y_avg": 11.73585067606556,
+   "pe_5y_avg": 11.735850926373779,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1199,11 +1222,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 317816000000.0,
-   "share_change": -5.234596944740344
+   "share_change": -5.234596944740344,
+   "g_fmp": 12.36328100030688
   },
   "AMAT": {
    "yahoo": "AMAT",
-   "fetched": "2026-12-20T10:09:24Z",
+   "fetched": "2026-12-20T10:31:25Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -1227,7 +1251,7 @@
    "g_lt": null,
    "g_1y": 27.93,
    "g_hist": 15.881159896875797,
-   "pe_5y_avg": 23.5589909944617,
+   "pe_5y_avg": 23.558991437515967,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1249,11 +1273,12 @@
    ],
    "inventory_growth": 9.112709832134303,
    "lt_debt": 6455000000.0,
-   "share_change": -3.0562347188264005
+   "share_change": -3.0562347188264005,
+   "g_fmp": null
   },
   "COST": {
    "yahoo": "COST",
-   "fetched": "2026-12-20T10:09:26Z",
+   "fetched": "2026-12-20T10:31:26Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
@@ -1277,7 +1302,7 @@
    "g_lt": null,
    "g_1y": 9.15,
    "g_hist": 11.490584815226379,
-   "pe_5y_avg": 43.701405495211766,
+   "pe_5y_avg": 43.701411391460724,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1299,11 +1324,12 @@
    ],
    "inventory_growth": 6.66813866195628,
    "lt_debt": 3914000000.0,
-   "share_change": 0.006542775084206198
+   "share_change": 0.006542775084206198,
+   "g_fmp": 8.652417086392926
   },
   "CAT": {
    "yahoo": "CAT",
-   "fetched": "2026-12-20T10:09:28Z",
+   "fetched": "2026-12-20T10:31:28Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Industrials",
@@ -1327,7 +1353,7 @@
    "g_lt": null,
    "g_1y": 18.98,
    "g_hist": 14.168748532167829,
-   "pe_5y_avg": 19.563135647147945,
+   "pe_5y_avg": 19.56313501036633,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1349,11 +1375,12 @@
    ],
    "inventory_growth": 7.773221608129788,
    "lt_debt": 30690000000.0,
-   "share_change": -2.6457092986093778
+   "share_change": -2.6457092986093778,
+   "g_fmp": null
   },
   "CVX": {
    "yahoo": "CVX",
-   "fetched": "2026-12-20T10:09:30Z",
+   "fetched": "2026-12-20T10:31:30Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Energy",
@@ -1377,7 +1404,7 @@
    "g_lt": null,
    "g_1y": -11.03,
    "g_hist": -28.68529133996226,
-   "pe_5y_avg": 13.9695432829796,
+   "pe_5y_avg": 13.969544922408918,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1399,11 +1426,12 @@
    ],
    "inventory_growth": 7.020057306590255,
    "lt_debt": 39122000000.0,
-   "share_change": 11.940892163645888
+   "share_change": 11.940892163645888,
+   "g_fmp": -9.331048057330483
   },
   "UNH": {
    "yahoo": "UNH",
-   "fetched": "2026-12-20T10:09:32Z",
+   "fetched": "2026-12-20T10:31:32Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -1427,7 +1455,7 @@
    "g_lt": null,
    "g_1y": 14.2,
    "g_hist": -14.517352798270888,
-   "pe_5y_avg": 24.768107119576847,
+   "pe_5y_avg": 24.768105678709134,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1449,11 +1477,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 72320000000.0,
-   "share_change": -1.001243715847
+   "share_change": -1.001243715847,
+   "g_fmp": 14.664646903158074
   },
   "LRCX": {
    "yahoo": "LRCX",
-   "fetched": "2026-12-20T10:09:34Z",
+   "fetched": "2026-12-20T10:31:34Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -1477,7 +1506,7 @@
    "g_lt": null,
    "g_1y": 25.979999999999997,
    "g_hist": 20.160427998514162,
-   "pe_5y_avg": 38.27385041905546,
+   "pe_5y_avg": 38.2738482735854,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1499,11 +1528,12 @@
    ],
    "inventory_growth": -0.7400201161051667,
    "lt_debt": 3721914000.0,
-   "share_change": -1.376326118826554
+   "share_change": -1.376326118826554,
+   "g_fmp": null
   },
   "GE": {
    "yahoo": "GE",
-   "fetched": "2026-12-20T10:09:36Z",
+   "fetched": "2026-12-20T10:31:36Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Industrials",
@@ -1527,7 +1557,7 @@
    "g_lt": null,
    "g_1y": 14.29,
    "g_hist": 446.0320482827598,
-   "pe_5y_avg": 275.2838199947704,
+   "pe_5y_avg": 275.28380163040435,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1549,11 +1579,12 @@
    ],
    "inventory_growth": 21.560995595616106,
    "lt_debt": 18809000000.0,
-   "share_change": -2.3214736397126234
+   "share_change": -2.3214736397126234,
+   "g_fmp": 13.867144468466574
   },
   "HSBC": {
    "yahoo": "HSBC",
-   "fetched": "2026-12-20T10:09:38Z",
+   "fetched": "2026-12-20T10:31:38Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -1577,7 +1608,7 @@
    "g_lt": null,
    "g_1y": 10.15,
    "g_hist": 18.56311014966876,
-   "pe_5y_avg": 8.068793810666495,
+   "pe_5y_avg": 8.068793617358997,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1599,11 +1630,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 256139000000.0,
-   "share_change": -4.437128996356909
+   "share_change": -4.437128996356909,
+   "g_fmp": null
   },
   "KO": {
    "yahoo": "KO",
-   "fetched": "2026-12-20T10:09:40Z",
+   "fetched": "2026-12-20T10:31:39Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
@@ -1627,7 +1659,7 @@
    "g_lt": null,
    "g_1y": 5.35,
    "g_hist": 11.551776147388226,
-   "pe_5y_avg": 23.560923605295716,
+   "pe_5y_avg": 23.56092360686524,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1649,11 +1681,12 @@
    ],
    "inventory_growth": -6.408629441624369,
    "lt_debt": 42119000000.0,
-   "share_change": -0.009092398884236186
+   "share_change": -0.009092398884236186,
+   "g_fmp": 6.146892294094108
   },
   "PG": {
    "yahoo": "PG",
-   "fetched": "2026-12-20T10:09:43Z",
+   "fetched": "2026-12-20T10:31:41Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
@@ -1677,7 +1710,7 @@
    "g_lt": null,
    "g_1y": 6.329999999999999,
    "g_hist": 3.9127071473470387,
-   "pe_5y_avg": 23.598176067186678,
+   "pe_5y_avg": 23.598177430624997,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1699,11 +1732,12 @@
    ],
    "inventory_growth": 8.19758972321547,
    "lt_debt": 22842000000.0,
-   "share_change": -0.7722284990589023
+   "share_change": -0.7722284990589023,
+   "g_fmp": null
   },
   "MS": {
    "yahoo": "MS",
-   "fetched": "2026-12-20T10:09:45Z",
+   "fetched": "2026-12-20T10:31:43Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -1727,7 +1761,7 @@
    "g_lt": null,
    "g_1y": 5.74,
    "g_hist": 18.408680655257537,
-   "pe_5y_avg": 15.195103923646318,
+   "pe_5y_avg": 15.195104783840364,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1749,11 +1783,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 349392000000.0,
-   "share_change": -1.4825577478859708
+   "share_change": -1.4825577478859708,
+   "g_fmp": null
   },
   "HD": {
    "yahoo": "HD",
-   "fetched": "2026-12-20T10:09:47Z",
+   "fetched": "2026-12-20T10:31:45Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Cyclical",
@@ -1777,7 +1812,7 @@
    "g_lt": null,
    "g_1y": 4.61,
    "g_hist": -5.176454930934304,
-   "pe_5y_avg": 22.734998003283135,
+   "pe_5y_avg": 22.734999470253893,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1799,11 +1834,12 @@
    ],
    "inventory_growth": 10.089121999061867,
    "lt_debt": 46341000000.0,
-   "share_change": 0.15206086519115036
+   "share_change": 0.15206086519115036,
+   "g_fmp": null
   },
   "ORCL": {
    "yahoo": "ORCL",
-   "fetched": "2026-12-20T10:09:49Z",
+   "fetched": "2026-12-20T10:31:47Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -1827,7 +1863,7 @@
    "g_lt": null,
    "g_1y": 32.349998,
    "g_hist": 23.834995611269672,
-   "pe_5y_avg": 34.930712337133784,
+   "pe_5y_avg": 34.930711352237694,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1849,11 +1885,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 122342000000.0,
-   "share_change": 2.6006412540078294
+   "share_change": 2.6006412540078294,
+   "g_fmp": null
   },
   "GS": {
    "yahoo": "GS",
-   "fetched": "2026-12-20T10:09:51Z",
+   "fetched": "2026-12-20T10:31:49Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -1877,7 +1914,7 @@
    "g_lt": null,
    "g_1y": 4.32,
    "g_hist": 19.517798624784866,
-   "pe_5y_avg": 14.134127049549605,
+   "pe_5y_avg": 14.134126550577996,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1899,11 +1936,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 296212000000.0,
-   "share_change": -4.563591431524127
+   "share_change": -4.563591431524127,
+   "g_fmp": 4.570777472381615
   },
   "MRK": {
    "yahoo": "MRK",
-   "fetched": "2026-12-20T10:09:53Z",
+   "fetched": "2026-12-20T10:31:50Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -1927,7 +1965,7 @@
    "g_lt": null,
    "g_1y": 217.87,
    "g_hist": 8.433903046142621,
-   "pe_5y_avg": 189.1108495527732,
+   "pe_5y_avg": 189.11087558754988,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1949,11 +1987,12 @@
    ],
    "inventory_growth": 8.986740874120148,
    "lt_debt": 46750000000.0,
-   "share_change": -2.0972379330676416
+   "share_change": -2.0972379330676416,
+   "g_fmp": null
   },
   "PM": {
    "yahoo": "PM",
-   "fetched": "2026-12-20T10:09:55Z",
+   "fetched": "2026-12-20T10:31:52Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
@@ -1977,7 +2016,7 @@
    "g_lt": null,
    "g_1y": 7.9,
    "g_hist": 7.709372585660357,
-   "pe_5y_avg": 19.54736633711166,
+   "pe_5y_avg": 19.5473669516562,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1999,11 +2038,12 @@
    ],
    "inventory_growth": 21.421770866391633,
    "lt_debt": 45134000000.0,
-   "share_change": 0.1164803116142199
+   "share_change": 0.1164803116142199,
+   "g_fmp": null
   },
   "NVS": {
    "yahoo": "NVS",
-   "fetched": "2026-12-20T10:09:57Z",
+   "fetched": "2026-12-20T10:31:54Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -2027,7 +2067,7 @@
    "g_lt": null,
    "g_1y": 9.25,
    "g_hist": 31.14415118326348,
-   "pe_5y_avg": 17.942858609592307,
+   "pe_5y_avg": 17.942858878232958,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2049,11 +2089,12 @@
    ],
    "inventory_growth": 9.540450812510915,
    "lt_debt": 27935000000.0,
-   "share_change": -3.3890908508454443
+   "share_change": -3.3890908508454443,
+   "g_fmp": null
   },
   "PLTR": {
    "yahoo": "PLTR",
-   "fetched": "2026-12-20T10:09:59Z",
+   "fetched": "2026-12-20T10:31:56Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -2099,11 +2140,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 183474000.0,
-   "share_change": 2.2403334085871807
+   "share_change": 2.2403334085871807,
+   "g_fmp": 55.799417279090505
   },
   "NFLX": {
    "yahoo": "NFLX",
-   "fetched": "2026-12-20T10:10:01Z",
+   "fetched": "2026-12-20T10:31:58Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Communication Services",
@@ -2149,11 +2191,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 13463971000.0,
-   "share_change": -1.2953344316201876
+   "share_change": -1.2953344316201876,
+   "g_fmp": 14.105559029933401
   },
   "RY": {
    "yahoo": "RY",
-   "fetched": "2026-12-20T10:10:03Z",
+   "fetched": "2026-12-20T10:31:59Z",
    "currency": "USD",
    "fin_currency": "CAD",
    "sector": "Financial Services",
@@ -2177,7 +2220,7 @@
    "g_lt": null,
    "g_1y": 10.27,
    "g_hist": 16.171502589867526,
-   "pe_5y_avg": 10.038611920388266,
+   "pe_5y_avg": 10.038612089930368,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2199,11 +2242,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 353809000000.0,
-   "share_change": -1.017338654267319
+   "share_change": -1.017338654267319,
+   "g_fmp": null
   },
   "RTX": {
    "yahoo": "RTX",
-   "fetched": "2026-12-20T10:10:05Z",
+   "fetched": "2026-12-20T10:32:01Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Industrials",
@@ -2227,7 +2271,7 @@
    "g_lt": null,
    "g_1y": 4.81,
    "g_hist": 12.323650810265118,
-   "pe_5y_avg": 32.55141136728356,
+   "pe_5y_avg": 32.55141059540205,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2249,11 +2293,12 @@
    ],
    "inventory_growth": 4.667919799498743,
    "lt_debt": 34288000000.0,
-   "share_change": 0.7630616577154914
+   "share_change": 0.7630616577154914,
+   "g_fmp": null
   },
   "DELL": {
    "yahoo": "DELL",
-   "fetched": "2026-12-20T10:10:07Z",
+   "fetched": "2026-12-20T10:32:03Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -2277,7 +2322,7 @@
    "g_lt": null,
    "g_1y": 8.01,
    "g_hist": 38.8859258627138,
-   "pe_5y_avg": 14.504364167760807,
+   "pe_5y_avg": 14.504363159818409,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2299,11 +2344,12 @@
    ],
    "inventory_growth": 55.40500297796307,
    "lt_debt": 23513000000.0,
-   "share_change": -6.372177098113607
+   "share_change": -6.372177098113607,
+   "g_fmp": null
   },
   "ARM": {
    "yahoo": "ARM",
-   "fetched": "2026-12-20T10:10:09Z",
+   "fetched": "2026-12-20T10:32:05Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -2349,11 +2395,12 @@
    ],
    "inventory_growth": null,
    "lt_debt": 393000000.0,
-   "share_change": 0.7136758121360165
+   "share_change": 0.7136758121360165,
+   "g_fmp": null
   },
   "KLAC": {
    "yahoo": "KLAC",
-   "fetched": "2026-12-20T10:10:12Z",
+   "fetched": "2026-12-20T10:32:07Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -2377,7 +2424,7 @@
    "g_lt": null,
    "g_1y": 22.16,
    "g_hist": 14.86507049039818,
-   "pe_5y_avg": 42.7058156332442,
+   "pe_5y_avg": 42.705816423036595,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2399,8 +2446,59 @@
    ],
    "inventory_growth": 13.585577754954702,
    "lt_debt": 5887415000.0,
-   "share_change": -1.0033857736909457
+   "share_change": -1.0033857736909457,
+   "g_fmp": null
   }
  },
- "errors": {}
+ "errors": {},
+ "fmp_status": {
+  "NVDA": "ok (2027-2030, 4 Jahre)",
+  "AAPL": "ok (2027-2030, 4 Jahre)",
+  "GOOGL": "ok (2026-2029, 4 Jahre)",
+  "MSFT": "ok (2027-2030, 4 Jahre)",
+  "AMZN": "ok (2026-2029, 4 Jahre)",
+  "TSM": "ok (2026-2029, 4 Jahre)",
+  "AVGO": "HTTP 402",
+  "META": "ok (2026-2029, 4 Jahre)",
+  "TSLA": "ok (2026-2029, 4 Jahre)",
+  "BRK.B": "HTTP 402",
+  "LLY": "HTTP 402",
+  "MU": "HTTP 402",
+  "JPM": "ok (2026-2029, 4 Jahre)",
+  "WMT": "ok (2027-2030, 4 Jahre)",
+  "AMD": "ok (2026-2029, 4 Jahre)",
+  "ASML": "HTTP 402",
+  "V": "ok (2027-2030, 4 Jahre)",
+  "XOM": "ok (2026-2029, 4 Jahre)",
+  "JNJ": "ok (2026-2029, 4 Jahre)",
+  "MA": "HTTP 402",
+  "INTC": "ok (2026-2029, 4 Jahre)",
+  "ABBV": "ok (2026-2029, 4 Jahre)",
+  "CSCO": "ok (2027-2030, 4 Jahre)",
+  "BAC": "ok (2026-2029, 4 Jahre)",
+  "AMAT": "HTTP 402",
+  "COST": "ok (2027-2030, 4 Jahre)",
+  "CAT": "HTTP 402",
+  "CVX": "ok (2026-2029, 4 Jahre)",
+  "UNH": "ok (2026-2029, 4 Jahre)",
+  "LRCX": "HTTP 402",
+  "GE": "ok (2026-2029, 4 Jahre)",
+  "HSBC": "HTTP 402",
+  "KO": "ok (2026-2029, 4 Jahre)",
+  "PG": "HTTP 402",
+  "MS": "HTTP 402",
+  "HD": "HTTP 402",
+  "ORCL": "HTTP 402",
+  "GS": "ok (2026-2029, 4 Jahre)",
+  "MRK": "HTTP 402",
+  "PM": "HTTP 402",
+  "NVS": "HTTP 402",
+  "PLTR": "ok (2026-2029, 4 Jahre)",
+  "NFLX": "ok (2026-2029, 4 Jahre)",
+  "RY": "HTTP 402",
+  "RTX": "HTTP 402",
+  "DELL": "HTTP 402",
+  "ARM": "HTTP 402",
+  "KLAC": "HTTP 402"
+ }
 }
