@@ -3,7 +3,7 @@
  "stocks": {
   "NVDA": {
    "yahoo": "NVDA",
-   "fetched": "2026-12-20T14:33:57Z",
+   "fetched": "2026-12-20T20:11:41Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -28,7 +28,9 @@
    "g_lt": null,
    "g_1y": 72.269994,
    "g_hist": 206.60722620765335,
-   "pe_5y_avg": 61.33777475299812,
+   "perf_3m": -38.06563079944976,
+   "perf_3y": 186.44982354540153,
+   "pe_5y_avg": 61.33777101691507,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -48,16 +50,30 @@
      "eps": 0.17
     }
    ],
+   "gm_hist": [
+    71.06808435754708,
+    74.98869705816992,
+    72.71757329043696,
+    56.928894490991325
+   ],
+   "debt_q": [
+    38351000000.0,
+    12348000000.0,
+    11040000000.0,
+    10481000000.0,
+    10598000000.0
+   ],
    "inventory_growth": 112.33134920634922,
    "lt_debt": 7469000000.0,
    "share_change": -0.7067859623319905,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 8,
+   "tier": "core",
    "g_fmp": 31.004099356080616
   },
   "AAPL": {
    "yahoo": "AAPL",
-   "fetched": "2026-12-20T14:34:00Z",
+   "fetched": "2026-12-20T20:11:44Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -82,7 +98,9 @@
    "g_lt": null,
    "g_1y": 12.350000399999999,
    "g_hist": 13.572177900514792,
-   "pe_5y_avg": 34.13738907933406,
+   "perf_3m": 1.5004061769713806,
+   "perf_3y": 77.70613120127679,
+   "pe_5y_avg": 34.13738895815268,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -102,16 +120,30 @@
      "eps": 6.13
     }
    ],
+   "gm_hist": [
+    48.78559166642302,
+    46.90516410716045,
+    46.206349815233935,
+    44.13112957720756
+   ],
+   "debt_q": [
+    80111000000.0,
+    84344000000.0,
+    84711000000.0,
+    90509000000.0,
+    98657000000.0
+   ],
    "inventory_growth": 154.302203567681,
    "lt_debt": 68208000000.0,
    "share_change": -1.6313325562536618,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 25,
+   "tier": "core",
    "g_fmp": 10.376440011497978
   },
   "GOOGL": {
    "yahoo": "GOOGL",
-   "fetched": "2026-12-20T14:34:01Z",
+   "fetched": "2026-12-20T20:11:46Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Communication Services",
@@ -136,7 +168,9 @@
    "g_lt": null,
    "g_1y": -23.809999,
    "g_hist": 33.33790189024399,
-   "pe_5y_avg": 23.81403163118674,
+   "perf_3m": -17.836572336070923,
+   "perf_3y": 104.30814433287772,
+   "pe_5y_avg": 23.814032345079788,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -156,25 +190,36 @@
      "eps": 4.56
     }
    ],
+   "gm_hist": [
+    59.65231508603998,
+    58.20043540617911,
+    56.625047984020505,
+    55.37944250378312
+   ],
+   "debt_q": [
+    141917000000.0,
+    112756000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 46547000000.0,
    "share_change": -1.0072885103595164,
-   "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "core",
    "g_fmp": 19.988055233496716
   },
   "MSFT": {
    "yahoo": "MSFT",
-   "fetched": "2026-12-20T14:34:03Z",
+   "fetched": "2026-12-20T20:11:49Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
    "price": 452.15,
    "mcap": 3357753737216.0,
    "pe_ttm": 23.598642,
-   "pe_fwd": 18.68098,
+   "pe_fwd": 18.662437,
    "eps_ttm": 19.16,
-   "eps_fwd": 24.20376,
+   "eps_fwd": 24.22781,
    "sales_growth": 18.8,
    "payout": 19.0,
    "de": 28.465,
@@ -190,7 +235,9 @@
    "g_lt": null,
    "g_1y": 20.879998999999998,
    "g_hist": 22.855998285745226,
-   "pe_5y_avg": 32.03189171555796,
+   "perf_3m": -11.674123707308514,
+   "perf_3y": 23.044055948643894,
+   "pe_5y_avg": 32.03189180277705,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -210,16 +257,30 @@
      "eps": 9.68
     }
    ],
+   "gm_hist": [
+    67.94409337058032,
+    68.8237423861652,
+    69.76444382797138,
+    68.92008588349103
+   ],
+   "debt_q": [
+    57200000000.0,
+    56826000000.0,
+    56965000000.0,
+    57607000000.0,
+    60556000000.0
+   ],
    "inventory_growth": 48.93390191897655,
    "lt_debt": 31067000000.0,
-   "share_change": -0.07699527634038583,
+   "share_change": -0.09629408426985453,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 7,
+   "tier": "core",
    "g_fmp": 21.41636266552631
   },
   "AMZN": {
    "yahoo": "AMZN",
-   "fetched": "2026-12-20T14:34:05Z",
+   "fetched": "2026-12-20T20:11:52Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Cyclical",
@@ -244,6 +305,8 @@
    "g_lt": null,
    "g_1y": -16.430001,
    "g_hist": null,
+   "perf_3m": 6.1127880230475995,
+   "perf_3y": 74.00289629767995,
    "pe_5y_avg": 41.41942273824608,
    "pe_avg_years": 3,
    "eps_history": [
@@ -264,16 +327,30 @@
      "eps": -0.27
     }
    ],
+   "gm_hist": [
+    50.28566486824266,
+    48.854393464156786,
+    46.98208895500057,
+    43.80533986532629
+   ],
+   "debt_q": [
+    271949000000.0,
+    209888000000.0,
+    152987000000.0,
+    135419000000.0,
+    133939000000.0
+   ],
    "inventory_growth": 12.015549190389896,
    "lt_debt": 65648000000.0,
    "share_change": 1.3027470971396227,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 22,
+   "tier": "core",
    "g_fmp": 29.908938623060767
   },
   "TSM": {
    "yahoo": "TSM",
-   "fetched": "2026-12-20T14:34:07Z",
+   "fetched": "2026-12-20T20:11:55Z",
    "currency": "USD",
    "fin_currency": "TWD",
    "sector": "Technology",
@@ -298,7 +375,9 @@
    "g_lt": null,
    "g_1y": 33.82,
    "g_hist": 19.578286214432914,
-   "pe_5y_avg": 0.6894577538080116,
+   "perf_3m": -21.92601193958459,
+   "perf_3y": 254.76262077983796,
+   "pe_5y_avg": 0.6894577754647211,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -318,16 +397,30 @@
      "eps": 191.45
     }
    ],
+   "gm_hist": [
+    59.891348884157416,
+    56.1223535424378,
+    54.35958455237685,
+    59.559166997108036
+   ],
+   "debt_q": [
+    1065988362000.0,
+    1064949595000.0,
+    1090768715000.0,
+    1064582700000.0,
+    1025432865000.0
+   ],
    "inventory_growth": 0.08361447992975002,
    "lt_debt": 896062000000.0,
    "share_change": -0.0008048553850947826,
-   "insider_buys": 0,
+   "insider_buys": 4,
    "insider_sells": 0,
+   "tier": "core",
    "g_fmp": 13.935432561887339
   },
   "AVGO": {
    "yahoo": "AVGO",
-   "fetched": "2026-12-20T14:34:09Z",
+   "fetched": "2026-12-20T20:11:58Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -352,7 +445,9 @@
    "g_lt": null,
    "g_1y": 55.35,
    "g_hist": 41.3008610570784,
-   "pe_5y_avg": 68.07581084441642,
+   "perf_3m": 11.349977241511278,
+   "perf_3y": 260.2261279586033,
+   "pe_5y_avg": 68.07581128790149,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -372,16 +467,30 @@
      "eps": 3.30001
     }
    ],
+   "gm_hist": [
+    null,
+    67.76652527118193,
+    63.03369915073487,
+    68.92989754041152
+   ],
+   "debt_q": [
+    59419000000.0,
+    64907000000.0,
+    66057000000.0,
+    65136000000.0,
+    64229000000.0
+   ],
    "inventory_growth": 28.97727272727273,
    "lt_debt": 61984000000.0,
    "share_change": 1.1737089201877993,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 8,
+   "tier": "core",
    "g_fmp": null
   },
   "META": {
    "yahoo": "META",
-   "fetched": "2026-12-20T14:34:11Z",
+   "fetched": "2026-12-20T20:12:01Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Communication Services",
@@ -406,7 +515,9 @@
    "g_lt": null,
    "g_1y": 16.27,
    "g_hist": 39.83950890412,
-   "pe_5y_avg": 22.453432842803124,
+   "perf_3m": -1.6789454151748817,
+   "perf_3y": 103.36580441807453,
+   "pe_5y_avg": 22.453433773347033,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -426,25 +537,39 @@
      "eps": 8.590008
     }
    ],
+   "gm_hist": [
+    81.9994426917986,
+    81.66515705071701,
+    80.75714222176099,
+    78.34729737841847
+   ],
+   "debt_q": [
+    114842000000.0,
+    112318000000.0,
+    86769000000.0,
+    83897000000.0,
+    51060000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 58744000000.0,
    "share_change": -0.19133389649935717,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 39,
+   "tier": "core",
    "g_fmp": 20.21690138600185
   },
   "TSLA": {
    "yahoo": "TSLA",
-   "fetched": "2026-12-20T14:34:13Z",
+   "fetched": "2026-12-20T20:12:04Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Cyclical",
    "price": 393.33,
    "mcap": 1554738315264.0,
-   "pe_ttm": 437.03333,
-   "pe_fwd": 181.6775,
-   "eps_ttm": 0.9,
-   "eps_fwd": 2.16499,
+   "pe_ttm": 414.03156,
+   "pe_fwd": 182.58241,
+   "eps_ttm": 0.95,
+   "eps_fwd": 2.15426,
    "sales_growth": -0.2,
    "payout": 0.0,
    "de": 18.295,
@@ -460,6 +585,8 @@
    "g_lt": null,
    "g_1y": 24.83,
    "g_hist": -33.18021688674605,
+   "perf_3m": 10.85651173268043,
+   "perf_3y": 58.2944274530478,
    "pe_5y_avg": 176.5454652419973,
    "pe_avg_years": 4,
    "eps_history": [
@@ -480,16 +607,30 @@
      "eps": 3.62
     }
    ],
+   "gm_hist": [
+    18.026511436616154,
+    17.862626676220696,
+    18.248891736331416,
+    25.598438535759005
+   ],
+   "debt_q": [
+    16445000000.0,
+    16080000000.0,
+    15890000000.0,
+    14719000000.0,
+    13788000000.0
+   ],
    "inventory_growth": 3.1205791794957083,
    "lt_debt": 6584000000.0,
    "share_change": 16.63557213930349,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 3,
+   "tier": "core",
    "g_fmp": 52.32592481590728
   },
   "BRK.B": {
    "yahoo": "BRK-B",
-   "fetched": "2026-12-20T14:34:15Z",
+   "fetched": "2026-12-20T20:12:06Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -514,6 +655,8 @@
    "g_lt": null,
    "g_1y": 0.4,
    "g_hist": null,
+   "perf_3m": 15.708398189696936,
+   "perf_3y": 61.54600375544352,
    "pe_5y_avg": 11.762321087787571,
    "pe_avg_years": 3,
    "eps_history": [
@@ -534,16 +677,30 @@
      "eps": -10.329338
     }
    ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    130783000000.0,
+    128599000000.0,
+    128886000000.0,
+    129081000000.0,
+    127020000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 125763000000.0,
    "share_change": 0.0,
-   "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_buys": 2,
+   "insider_sells": 1,
+   "tier": "core",
    "g_fmp": null
   },
   "LLY": {
    "yahoo": "LLY",
-   "fetched": "2026-12-20T14:34:16Z",
+   "fetched": "2026-12-20T20:12:09Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -568,7 +725,9 @@
    "g_lt": null,
    "g_1y": 43.46,
    "g_hist": 49.27183319275166,
-   "pe_5y_avg": 65.39277469819213,
+   "perf_3m": 13.786070171991827,
+   "perf_3y": 130.1384636057963,
+   "pe_5y_avg": 65.3927773043047,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -588,16 +747,30 @@
      "eps": 6.9
     }
    ],
+   "gm_hist": [
+    83.04361834333143,
+    81.31119152809538,
+    79.24627827921698,
+    76.77128662223997
+   ],
+   "debt_q": [
+    49503000000.0,
+    54908000000.0,
+    43370000000.0,
+    42503000000.0,
+    42506600000.0
+   ],
    "inventory_growth": 81.10422980629859,
    "lt_debt": 40868000000.0,
    "share_change": -0.3050567218323863,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 4,
+   "tier": "core",
    "g_fmp": null
   },
   "MU": {
    "yahoo": "MU",
-   "fetched": "2026-12-20T14:34:18Z",
+   "fetched": "2026-12-20T20:12:12Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -622,6 +795,8 @@
    "g_lt": null,
    "g_1y": 14.180000000000001,
    "g_hist": null,
+   "perf_3m": -24.280411022089844,
+   "perf_3y": 852.7338317886747,
    "pe_5y_avg": 55.051155379768666,
    "pe_avg_years": 3,
    "eps_history": [
@@ -642,16 +817,30 @@
      "eps": -5.34
     }
    ],
+   "gm_hist": [
+    80.71598041865633,
+    39.79078602386431,
+    22.352753773246782,
+    -9.111969111969112
+   ],
+   "debt_q": [
+    5179000000.0,
+    6376000000.0,
+    10798000000.0,
+    12425000000.0,
+    14577000000.0
+   ],
    "inventory_growth": 24.141232794733703,
    "lt_debt": 2792000000.0,
    "share_change": 0.8021390374331583,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 11,
+   "tier": "core",
    "g_fmp": null
   },
   "JPM": {
    "yahoo": "JPM",
-   "fetched": "2026-12-20T14:34:20Z",
+   "fetched": "2026-12-20T20:12:15Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -676,7 +865,9 @@
    "g_lt": null,
    "g_1y": 7.35,
    "g_hist": 18.307585413289562,
-   "pe_5y_avg": 11.848294727651254,
+   "perf_3m": -7.581593540711062,
+   "perf_3y": 90.60267885523396,
+   "pe_5y_avg": 11.848294573096494,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -696,25 +887,39 @@
      "eps": 12.09
     }
    ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    531499000000.0,
+    532953000000.0,
+    516812000000.0,
+    499982000000.0,
+    496558000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 433970000000.0,
    "share_change": -3.6226439070780825,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 2,
+   "tier": "core",
    "g_fmp": 15.102345945236117
   },
   "WMT": {
    "yahoo": "WMT",
-   "fetched": "2026-12-20T14:34:22Z",
+   "fetched": "2026-12-20T20:12:17Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
    "price": 121.78,
    "mcap": 964311252992.0,
-   "pe_ttm": 46.30418,
-   "pe_fwd": 37.741577,
-   "eps_ttm": 2.63,
-   "eps_fwd": 3.22668,
+   "pe_ttm": 44.123188,
+   "pe_fwd": 37.722637,
+   "eps_ttm": 2.76,
+   "eps_fwd": 3.2283,
    "sales_growth": 5.2,
    "payout": 37.31,
    "de": 77.307,
@@ -723,14 +928,16 @@
    "cash": 13432000512.0,
    "total_debt": 82533998592.0,
    "shares": 7918469898.0,
-   "pb": 9.626117,
+   "pb": 9.845581,
    "div_yield": 0.8129413696830349,
    "ev_fcf": 226.11937435946078,
    "fcf_negative": false,
    "g_lt": null,
    "g_1y": 11.68,
    "g_hist": 24.343980975625712,
-   "pe_5y_avg": 35.89242809512155,
+   "perf_3m": 17.419965549243564,
+   "perf_3y": 138.7465243137249,
+   "pe_5y_avg": 35.892425434120526,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -750,25 +957,39 @@
      "eps": 1.42
     }
    ],
+   "gm_hist": [
+    24.926699786724775,
+    24.851061330278934,
+    24.375390549662487,
+    24.140463839525985
+   ],
+   "debt_q": [
+    73755000000.0,
+    74179000000.0,
+    67095000000.0,
+    68424000000.0,
+    65014000000.0
+   ],
    "inventory_growth": 4.281031274918057,
    "lt_debt": 34624000000.0,
    "share_change": -0.6854436689930243,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 14,
+   "tier": "core",
    "g_fmp": 11.204222416166697
   },
   "AMD": {
    "yahoo": "AMD",
-   "fetched": "2026-12-20T14:34:24Z",
+   "fetched": "2026-12-20T20:12:20Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
    "price": 512.84,
    "mcap": 848783867904.0,
    "pe_ttm": 109.58121,
-   "pe_fwd": 29.071508,
+   "pe_fwd": 29.12846,
    "eps_ttm": 4.68,
-   "eps_fwd": 17.64064,
+   "eps_fwd": 17.60615,
    "sales_growth": 44.7,
    "payout": 0.0,
    "de": 13.469,
@@ -784,6 +1005,8 @@
    "g_lt": null,
    "g_1y": 118.19,
    "g_hist": 46.66355102918431,
+   "perf_3m": -16.16973671555518,
+   "perf_3y": 247.90042338713434,
    "pe_5y_avg": 139.21107946980246,
    "pe_avg_years": 4,
    "eps_history": [
@@ -804,16 +1027,30 @@
      "eps": 0.84
     }
    ],
+   "gm_hist": [
+    49.51644100580271,
+    49.350397517936784,
+    46.119929453262785,
+    44.92606245498072
+   ],
+   "debt_q": [
+    8916000000.0,
+    4276000000.0,
+    3871000000.0,
+    3847000000.0,
+    3870000000.0
+   ],
    "inventory_growth": 38.12347401464946,
    "lt_debt": 2348000000.0,
    "share_change": 0.4932182490752224,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 18,
+   "tier": "core",
    "g_fmp": 38.24080383446209
   },
   "ASML": {
    "yahoo": "ASML",
-   "fetched": "2026-12-20T14:34:26Z",
+   "fetched": "2026-12-20T20:12:23Z",
    "currency": "USD",
    "fin_currency": "EUR",
    "sector": "Technology",
@@ -838,7 +1075,9 @@
    "g_lt": null,
    "g_1y": 37.55,
    "g_hist": 20.478678306052124,
-   "pe_5y_avg": 38.265086497358084,
+   "perf_3m": -20.718323630408708,
+   "perf_3y": 94.03763066662374,
+   "pe_5y_avg": 38.265086471440554,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -858,25 +1097,39 @@
      "eps": 14.13
     }
    ],
+   "gm_hist": [
+    52.82958799778371,
+    51.275700653506895,
+    51.29488179690477,
+    50.53557765876052
+   ],
+   "debt_q": [
+    1963000000.0,
+    1984400000.0,
+    2705600000.0,
+    4390900000.0,
+    2704700000.0
+   ],
    "inventory_growth": 4.9377955286232345,
    "lt_debt": 2709000000.0,
    "share_change": -2.000096774918625,
    "insider_buys": null,
    "insider_sells": null,
+   "tier": "core",
    "g_fmp": null
   },
   "V": {
    "yahoo": "V",
-   "fetched": "2026-12-20T14:34:28Z",
+   "fetched": "2026-12-20T20:12:26Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
    "price": 428.21,
    "mcap": 798311514112.0,
-   "pe_ttm": 34.757305,
-   "pe_fwd": 24.9939,
-   "eps_ttm": 12.32,
-   "eps_fwd": 17.13258,
+   "pe_ttm": 34.39438,
+   "pe_fwd": 24.967566,
+   "eps_ttm": 12.45,
+   "eps_fwd": 17.15065,
    "sales_growth": 13.200000000000001,
    "payout": 21.75,
    "de": 63.568,
@@ -892,7 +1145,9 @@
    "g_lt": null,
    "g_1y": 14.109999,
    "g_hist": 14.163372646989902,
-   "pe_5y_avg": 29.28588320684566,
+   "perf_3m": 19.3895992178865,
+   "perf_3y": 68.2221259520096,
+   "pe_5y_avg": 29.285886905183077,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -912,16 +1167,30 @@
      "eps": 8.28
     }
    ],
+   "gm_hist": [
+    80.39343833736358,
+    80.3625,
+    80.3985971162946,
+    79.88852479098398
+   ],
+   "debt_q": [
+    22071000000.0,
+    23858000000.0,
+    23976000000.0,
+    21177000000.0,
+    25171000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 19355000000.0,
    "share_change": -2.9188653350427973,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 20,
+   "tier": "core",
    "g_fmp": 13.542356494595476
   },
   "XOM": {
    "yahoo": "XOM",
-   "fetched": "2026-12-20T14:34:30Z",
+   "fetched": "2026-12-20T20:12:29Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Energy",
@@ -946,7 +1215,9 @@
    "g_lt": null,
    "g_1y": -9.71,
    "g_hist": -20.351593235352716,
-   "pe_5y_avg": 11.979894429969683,
+   "perf_3m": -4.587406287883589,
+   "perf_3y": 69.84802313176344,
+   "pe_5y_avg": 11.979894458704045,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -966,16 +1237,30 @@
      "eps": 13.26
     }
    ],
+   "gm_hist": [
+    21.994103209274325,
+    22.621275943486605,
+    25.139753269374985,
+    25.852386028720137
+   ],
+   "debt_q": [
+    34250000000.0,
+    42368000000.0,
+    47661000000.0,
+    43537000000.0,
+    42036000000.0
+   ],
    "inventory_growth": 11.809216119707532,
    "lt_debt": 27928000000.0,
    "share_change": -3.9993281689667426,
-   "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "core",
    "g_fmp": -6.890925109697699
   },
   "JNJ": {
    "yahoo": "JNJ",
-   "fetched": "2026-12-20T14:34:32Z",
+   "fetched": "2026-12-20T20:12:31Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -1000,7 +1285,9 @@
    "g_lt": null,
    "g_1y": 6.2,
    "g_hist": 17.90172233284293,
-   "pe_5y_avg": 19.023319558635357,
+   "perf_3m": -3.536597854900525,
+   "perf_3y": 76.02033983793956,
+   "pe_5y_avg": 19.023321073078165,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1020,16 +1307,30 @@
      "eps": 6.73
     }
    ],
+   "gm_hist": [
+    67.8787171021201,
+    69.07150336069174,
+    68.81950234267664,
+    69.25115639454931
+   ],
+   "debt_q": [
+    44651000000.0,
+    49036000000.0,
+    54987000000.0,
+    47933000000.0,
+    45795000000.0
+   ],
    "inventory_growth": 14.038894246223087,
    "lt_debt": 39438000000.0,
    "share_change": 0.04225313491670324,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 6,
+   "tier": "core",
    "g_fmp": 17.113587851510758
   },
   "MA": {
    "yahoo": "MA",
-   "fetched": "2026-12-20T14:34:34Z",
+   "fetched": "2026-12-20T20:12:34Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -1054,7 +1355,9 @@
    "g_lt": null,
    "g_1y": 15.609999,
    "g_hist": 17.359895932136805,
-   "pe_5y_avg": 35.1050879840126,
+   "perf_3m": 18.917193032550305,
+   "perf_3y": 56.298692448567955,
+   "pe_5y_avg": 35.10508613895157,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1074,16 +1377,30 @@
      "eps": 10.22
     }
    ],
+   "gm_hist": [
+    77.88722515324326,
+    76.30915610466148,
+    76.00605625946291,
+    76.33223906102442
+   ],
+   "debt_q": [
+    23938000000.0,
+    24643000000.0,
+    18960000000.0,
+    19000000000.0,
+    18983000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 18251000000.0,
    "share_change": -2.119808955550695,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 16,
+   "tier": "core",
    "g_fmp": null
   },
   "INTC": {
    "yahoo": "INTC",
-   "fetched": "2026-12-20T14:34:36Z",
+   "fetched": "2026-12-20T20:12:37Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -1108,6 +1425,8 @@
    "g_lt": null,
    "g_1y": 20.75,
    "g_hist": null,
+   "perf_3m": -51.09373900415051,
+   "perf_3y": 18.582087812677738,
    "pe_5y_avg": null,
    "pe_avg_years": 2,
    "eps_history": [
@@ -1128,25 +1447,39 @@
      "eps": 1.94
     }
    ],
+   "gm_hist": [
+    34.76623843490436,
+    32.664168283083185,
+    40.0365125027661,
+    42.6079233672725
+   ],
+   "debt_q": [
+    50134000000.0,
+    50537000000.0,
+    45031000000.0,
+    46585000000.0,
+    46553000000.0
+   ],
    "inventory_growth": -4.754877848827677,
    "lt_debt": 44086000000.0,
    "share_change": 15.334872979214786,
-   "insider_buys": 0,
+   "insider_buys": 2,
    "insider_sells": 0,
+   "tier": "core",
    "g_fmp": 60.72902795310342
   },
   "ABBV": {
    "yahoo": "ABBV",
-   "fetched": "2026-12-20T14:34:37Z",
+   "fetched": "2026-12-20T20:12:40Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
    "price": 285.17,
    "mcap": 504071159808.0,
    "pe_ttm": 48.998283,
-   "pe_fwd": 17.57746,
+   "pe_fwd": 17.58382,
    "eps_ttm": 5.82,
-   "eps_fwd": 16.22362,
+   "eps_fwd": 16.21775,
    "sales_growth": 10.299999999999999,
    "payout": 117.35,
    "de": null,
@@ -1162,7 +1495,9 @@
    "g_lt": null,
    "g_1y": 16.07,
    "g_hist": -29.02943338974997,
-   "pe_5y_avg": 59.03226389779545,
+   "perf_3m": 9.683477962831022,
+   "perf_3y": 103.32075259861146,
+   "pe_5y_avg": 59.03226426604989,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1182,16 +1517,30 @@
      "eps": 6.63
     }
    ],
+   "gm_hist": [
+    70.23544800523219,
+    69.993254517698,
+    62.41577377664862,
+    70.00378957522307
+   ],
+   "debt_q": [
+    80903000000.0,
+    70822000000.0,
+    72858000000.0,
+    67496000000.0,
+    68743000000.0
+   ],
    "inventory_growth": 18.416646735230803,
    "lt_debt": 58941000000.0,
    "share_change": 0.14836644300355584,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 2,
+   "tier": "core",
    "g_fmp": 10.135772479557303
   },
   "CSCO": {
    "yahoo": "CSCO",
-   "fetched": "2026-12-20T14:34:39Z",
+   "fetched": "2026-12-20T20:12:43Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -1216,7 +1565,9 @@
    "g_lt": null,
    "g_1y": 10.479999,
    "g_hist": 2.746874400366228,
-   "pe_5y_avg": 23.61800574296949,
+   "perf_3m": 22.157141483751186,
+   "perf_3y": 179.66884172395524,
+   "pe_5y_avg": 23.618006180306246,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1236,16 +1587,30 @@
      "eps": 3.07
     }
    ],
+   "gm_hist": [
+    64.5242795104619,
+    64.93804497475907,
+    64.73244986339051,
+    62.726762342538336
+   ],
+   "debt_q": [
+    29799000000.0,
+    29533000000.0,
+    31303000000.0,
+    30086000000.0,
+    28089000000.0
+   ],
    "inventory_growth": 79.96207332490519,
    "lt_debt": 19372000000.0,
    "share_change": -0.3534895564017648,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 21,
+   "tier": "core",
    "g_fmp": 8.864729454178178
   },
   "BAC": {
    "yahoo": "BAC",
-   "fetched": "2026-12-20T14:34:41Z",
+   "fetched": "2026-12-20T20:12:45Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -1270,7 +1635,9 @@
    "g_lt": null,
    "g_1y": 16.610001,
    "g_hist": 6.09903426261329,
-   "pe_5y_avg": 11.735851694351402,
+   "perf_3m": -13.878626929487293,
+   "perf_3y": 48.413189332764595,
+   "pe_5y_avg": 11.735850627416314,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1290,16 +1657,30 @@
      "eps": 3.19
     }
    ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    380917000000.0,
+    383594000000.0,
+    365904000000.0,
+    365684000000.0,
+    361309000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 317816000000.0,
    "share_change": -5.234596944740344,
-   "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "core",
    "g_fmp": 10.2640440677777
   },
   "AMAT": {
    "yahoo": "AMAT",
-   "fetched": "2026-12-20T14:34:43Z",
+   "fetched": "2026-12-20T20:12:48Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -1324,7 +1705,9 @@
    "g_lt": null,
    "g_1y": 27.93,
    "g_hist": 15.881159896875797,
-   "pe_5y_avg": 23.558993207174996,
+   "perf_3m": -35.71227199928567,
+   "perf_3y": 107.2135043323176,
+   "pe_5y_avg": 23.558991437515967,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1344,24 +1727,38 @@
      "eps": 8.11
     }
    ],
+   "gm_hist": [
+    null,
+    48.67456288776086,
+    47.457315278186634,
+    46.70211562393936
+   ],
+   "debt_q": [
+    7346000000.0,
+    7268000000.0,
+    7190000000.0,
+    7050000000.0,
+    6763000000.0
+   ],
    "inventory_growth": 9.112709832134303,
    "lt_debt": 6455000000.0,
    "share_change": -3.0562347188264005,
-   "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_buys": 1,
+   "insider_sells": 4,
+   "tier": "core",
    "g_fmp": null
   },
   "COST": {
    "yahoo": "COST",
-   "fetched": "2026-12-20T14:34:45Z",
+   "fetched": "2026-12-20T20:12:51Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
    "price": 1041.02,
    "mcap": 461976829952.0,
-   "pe_ttm": 46.51564,
+   "pe_ttm": 47.49179,
    "pe_fwd": 41.533993,
-   "eps_ttm": 22.38,
+   "eps_ttm": 21.92,
    "eps_fwd": 25.06429,
    "sales_growth": 12.6,
    "payout": 26.049998000000002,
@@ -1378,7 +1775,9 @@
    "g_lt": null,
    "g_1y": 9.15,
    "g_hist": 11.490584815226379,
-   "pe_5y_avg": 43.70140257476474,
+   "perf_3m": 17.74132555352894,
+   "perf_3y": 64.90650471039288,
+   "pe_5y_avg": 43.70140348506451,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1398,16 +1797,30 @@
      "eps": 13.14
     }
    ],
+   "gm_hist": [
+    null,
+    12.843206714262356,
+    12.61333134213391,
+    12.259688802674482
+   ],
+   "debt_q": [
+    8576000000.0,
+    8136000000.0,
+    8165000000.0,
+    8102000000.0,
+    8248000000.0
+   ],
    "inventory_growth": 6.66813866195628,
    "lt_debt": 3914000000.0,
    "share_change": 0.006542775084206198,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 9,
+   "tier": "core",
    "g_fmp": 9.675018898201593
   },
   "CAT": {
    "yahoo": "CAT",
-   "fetched": "2026-12-20T14:34:47Z",
+   "fetched": "2026-12-20T20:12:53Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Industrials",
@@ -1432,7 +1845,9 @@
    "g_lt": null,
    "g_1y": 18.98,
    "g_hist": 14.168748532167829,
-   "pe_5y_avg": 19.56313483594172,
+   "perf_3m": -29.3937693855445,
+   "perf_3y": 100.9137139981139,
+   "pe_5y_avg": 19.563134620153427,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1452,25 +1867,39 @@
      "eps": 12.64
     }
    ],
+   "gm_hist": [
+    31.77736022133779,
+    35.9888287120616,
+    34.689830002982404,
+    29.46808689652851
+   ],
+   "debt_q": [
+    45201000000.0,
+    45146000000.0,
+    43066000000.0,
+    43330000000.0,
+    41534000000.0
+   ],
    "inventory_growth": 7.773221608129788,
    "lt_debt": 30690000000.0,
    "share_change": -2.6457092986093778,
-   "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_buys": 1,
+   "insider_sells": 1,
+   "tier": "core",
    "g_fmp": null
   },
   "CVX": {
    "yahoo": "CVX",
-   "fetched": "2026-12-20T14:34:49Z",
+   "fetched": "2026-12-20T20:12:56Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Energy",
    "price": 200.57,
    "mcap": 391362969600.0,
    "pe_ttm": 14.726139,
-   "pe_fwd": 12.340568,
+   "pe_fwd": 12.157939,
    "eps_ttm": 13.62,
-   "eps_fwd": 16.2529,
+   "eps_fwd": 16.49704,
    "sales_growth": 34.8,
    "payout": 51.76,
    "de": 16.769,
@@ -1486,7 +1915,9 @@
    "g_lt": null,
    "g_1y": -11.03,
    "g_hist": -28.68529133996226,
-   "pe_5y_avg": 13.969542947178784,
+   "perf_3m": -0.9668583004479925,
+   "perf_3y": 52.11226206269575,
+   "pe_5y_avg": 13.969545131090388,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1506,16 +1937,30 @@
      "eps": 18.28
     }
    ],
+   "gm_hist": [
+    30.410124056562854,
+    29.432202425884373,
+    30.668874071290368,
+    31.385941616429868
+   ],
+   "debt_q": [
+    33534000000.0,
+    37075000000.0,
+    45428000000.0,
+    40758000000.0,
+    41544000000.0
+   ],
    "inventory_growth": 7.020057306590255,
    "lt_debt": 39122000000.0,
    "share_change": 11.940892163645888,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 11,
+   "tier": "core",
    "g_fmp": -8.061657790937794
   },
   "UNH": {
    "yahoo": "UNH",
-   "fetched": "2026-12-20T14:34:51Z",
+   "fetched": "2026-12-20T20:12:59Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -1540,7 +1985,9 @@
    "g_lt": null,
    "g_1y": 14.2,
    "g_hist": -14.517352798270888,
-   "pe_5y_avg": 24.768106891044635,
+   "perf_3m": -4.78395792567613,
+   "perf_3y": -29.54488269317209,
+   "pe_5y_avg": 24.76810639914299,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1560,25 +2007,39 @@
      "eps": 21.18
     }
    ],
+   "gm_hist": [
+    18.52616479767275,
+    22.33422771174034,
+    24.47594598812772,
+    24.560867714291
+   ],
+   "debt_q": [
+    74331000000.0,
+    73328000000.0,
+    77917000000.0,
+    78389000000.0,
+    80136000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 72320000000.0,
    "share_change": -1.001243715847,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 2,
+   "tier": "core",
    "g_fmp": 14.988871189478314
   },
   "LRCX": {
    "yahoo": "LRCX",
-   "fetched": "2026-12-20T14:34:53Z",
+   "fetched": "2026-12-20T20:13:02Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
    "price": 197.18,
    "mcap": 246311518208.0,
    "pe_ttm": 29.38599,
-   "pe_fwd": 16.066946,
+   "pe_fwd": 16.094881,
    "eps_ttm": 6.71,
-   "eps_fwd": 12.2724,
+   "eps_fwd": 12.2511,
    "sales_growth": 54.400000000000006,
    "payout": 16.540001,
    "de": 26.857,
@@ -1594,7 +2055,9 @@
    "g_lt": null,
    "g_1y": 25.979999999999997,
    "g_hist": 20.160427998514162,
-   "pe_5y_avg": 38.27384930174695,
+   "perf_3m": -39.88170421923603,
+   "perf_3y": 157.8047948416649,
+   "pe_5y_avg": 38.27384893129182,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1614,16 +2077,30 @@
      "eps": 3.32
     }
    ],
+   "gm_hist": [
+    50.46900724797688,
+    48.705023885591736,
+    47.31706377815375,
+    44.62184273176213
+   ],
+   "debt_q": [
+    3735444000.0,
+    3734563000.0,
+    3734479000.0,
+    4483748000.0,
+    4483943000.0
+   ],
    "inventory_growth": -0.7400201161051667,
    "lt_debt": 3721914000.0,
    "share_change": -1.376326118826554,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 10,
+   "tier": "core",
    "g_fmp": null
   },
   "GE": {
    "yahoo": "GE",
-   "fetched": "2026-12-20T14:34:55Z",
+   "fetched": "2026-12-20T20:13:05Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Industrials",
@@ -1648,7 +2125,9 @@
    "g_lt": null,
    "g_1y": 14.29,
    "g_hist": 446.0320482827598,
-   "pe_5y_avg": 275.28378184779774,
+   "perf_3m": 8.859121463375574,
+   "perf_3y": 238.78038974408958,
+   "pe_5y_avg": 275.2838199947704,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1668,16 +2147,30 @@
      "eps": 0.05
     }
    ],
+   "gm_hist": [
+    31.48620652055392,
+    30.91571495013178,
+    26.9407038587756,
+    25.94461031607124
+   ],
+   "debt_q": [
+    19325000000.0,
+    19157000000.0,
+    20277000000.0,
+    20495000000.0,
+    20838000000.0
+   ],
    "inventory_growth": 21.560995595616106,
    "lt_debt": 18809000000.0,
    "share_change": -2.3214736397126234,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 5,
+   "tier": "core",
    "g_fmp": 13.58700259992931
   },
   "HSBC": {
    "yahoo": "HSBC",
-   "fetched": "2026-12-20T14:34:57Z",
+   "fetched": "2026-12-20T20:13:07Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
@@ -1702,7 +2195,9 @@
    "g_lt": null,
    "g_1y": 10.15,
    "g_hist": 18.56311014966876,
-   "pe_5y_avg": 8.068793810666495,
+   "perf_3m": -23.04508310842155,
+   "perf_3y": 127.88589599007385,
+   "pe_5y_avg": 8.06879348490423,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1722,16 +2217,30 @@
      "eps": 3.6
     }
    ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    132899000000.0,
+    101742000000.0,
+    256139000000.0,
+    98240000000.0,
+    129698000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 256139000000.0,
    "share_change": -4.437128996356909,
    "insider_buys": null,
    "insider_sells": null,
+   "tier": "core",
    "g_fmp": null
   },
   "KO": {
    "yahoo": "KO",
-   "fetched": "2026-12-20T14:34:59Z",
+   "fetched": "2026-12-20T20:13:10Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
@@ -1756,7 +2265,9 @@
    "g_lt": null,
    "g_1y": 5.35,
    "g_hist": 11.551776147388226,
-   "pe_5y_avg": 23.560924620385517,
+   "perf_3m": 9.083086453014966,
+   "perf_3y": 72.33411252917057,
+   "pe_5y_avg": 23.56092239762207,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1776,16 +2287,30 @@
      "eps": 2.19
     }
    ],
+   "gm_hist": [
+    61.62574831563797,
+    61.06330082233696,
+    59.52266468505486,
+    58.143428518277375
+   ],
+   "debt_q": [
+    41619000000.0,
+    43543000000.0,
+    43890000000.0,
+    45492000000.0,
+    47416000000.0
+   ],
    "inventory_growth": -6.408629441624369,
    "lt_debt": 42119000000.0,
    "share_change": -0.009092398884236186,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 11,
+   "tier": "core",
    "g_fmp": 6.564410502481066
   },
   "PG": {
    "yahoo": "PG",
-   "fetched": "2026-12-20T14:35:01Z",
+   "fetched": "2026-12-20T20:13:13Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
@@ -1810,7 +2335,9 @@
    "g_lt": null,
    "g_1y": 6.329999999999999,
    "g_hist": 3.9127071473470387,
-   "pe_5y_avg": 23.59817741773678,
+   "perf_3m": 20.755599090972044,
+   "perf_3y": 28.742605954732745,
+   "pe_5y_avg": 23.59817869796628,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1830,25 +2357,39 @@
      "eps": 5.9
     }
    ],
+   "gm_hist": [
+    50.176946410515676,
+    51.16036258364577,
+    51.39399564487916,
+    47.85747384337731
+   ],
+   "debt_q": [
+    38925000000.0,
+    35026000000.0,
+    37026000000.0,
+    36639000000.0,
+    35946000000.0
+   ],
    "inventory_growth": 8.19758972321547,
    "lt_debt": 22842000000.0,
    "share_change": -0.7722284990589023,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 25,
+   "tier": "core",
    "g_fmp": null
   },
   "MS": {
    "yahoo": "MS",
-   "fetched": "2026-12-20T14:35:03Z",
+   "fetched": "2026-12-20T20:13:16Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
    "price": 168.21,
    "mcap": 262919618560.0,
    "pe_ttm": 13.339414,
-   "pe_fwd": 12.347492,
+   "pe_fwd": 12.333812,
    "eps_ttm": 12.61,
-   "eps_fwd": 13.62301,
+   "eps_fwd": 13.63812,
    "sales_growth": 10.8,
    "payout": 32.910000000000004,
    "de": 489.762,
@@ -1864,7 +2405,9 @@
    "g_lt": null,
    "g_1y": 5.74,
    "g_hist": 18.408680655257537,
-   "pe_5y_avg": 15.19510430400423,
+   "perf_3m": -10.020033618998504,
+   "perf_3y": 96.54873124584684,
+   "pe_5y_avg": 15.1951052168647,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1884,25 +2427,39 @@
      "eps": 6.15
     }
    ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    416503000000.0,
+    422375000000.0,
+    394234000000.0,
+    370538000000.0,
+    353120000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 349392000000.0,
    "share_change": -1.4825577478859708,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 4,
+   "tier": "core",
    "g_fmp": null
   },
   "HD": {
    "yahoo": "HD",
-   "fetched": "2026-12-20T14:35:05Z",
+   "fetched": "2026-12-20T20:13:19Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Cyclical",
    "price": 332.2,
    "mcap": 331486527488.0,
-   "pe_ttm": 23.069447,
-   "pe_fwd": 21.20654,
-   "eps_ttm": 14.4,
-   "eps_fwd": 15.66498,
+   "pe_ttm": 23.31228,
+   "pe_fwd": 21.180296,
+   "eps_ttm": 14.25,
+   "eps_fwd": 15.68439,
    "sales_growth": 4.9,
    "payout": 64.51,
    "de": 341.739,
@@ -1918,7 +2475,9 @@
    "g_lt": null,
    "g_1y": 4.61,
    "g_hist": -5.176454930934304,
-   "pe_5y_avg": 22.73499794871035,
+   "perf_3m": 17.538935508656973,
+   "perf_3y": 3.517729198823205,
+   "pe_5y_avg": 22.734998422408815,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1938,16 +2497,30 @@
      "eps": 16.69
     }
    ],
+   "gm_hist": [
+    33.31552133492831,
+    33.419010243614984,
+    33.37940249821509,
+    33.530491794946734
+   ],
+   "debt_q": [
+    61971000000.0,
+    62567000000.0,
+    63157000000.0,
+    65350000000.0,
+    65417000000.0
+   ],
    "inventory_growth": 10.089121999061867,
    "lt_debt": 46341000000.0,
    "share_change": 0.15206086519115036,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 7,
+   "tier": "core",
    "g_fmp": null
   },
   "ORCL": {
    "yahoo": "ORCL",
-   "fetched": "2026-12-20T14:35:06Z",
+   "fetched": "2026-12-20T20:13:22Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -1972,7 +2545,9 @@
    "g_lt": null,
    "g_1y": 32.349998,
    "g_hist": 23.834995611269672,
-   "pe_5y_avg": 34.93071259481009,
+   "perf_3m": -11.940626235368557,
+   "perf_3y": 18.36624797118236,
+   "pe_5y_avg": 34.93071310892024,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -1992,25 +2567,39 @@
      "eps": 3.07
     }
    ],
+   "gm_hist": [
+    65.8224089552682,
+    70.509939197547,
+    71.40726194747077,
+    72.84701925771711
+   ],
+   "debt_q": [
+    155931000000.0,
+    156189000000.0,
+    153117000000.0,
+    124386000000.0,
+    105409000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 122342000000.0,
    "share_change": 2.6006412540078294,
-   "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_buys": 1,
+   "insider_sells": 4,
+   "tier": "core",
    "g_fmp": null
   },
   "GS": {
    "yahoo": "GS",
-   "fetched": "2026-12-20T14:35:08Z",
+   "fetched": "2026-12-20T20:13:24Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Financial Services",
    "price": 822.92,
    "mcap": 237358596096.0,
    "pe_ttm": 11.832063,
-   "pe_fwd": 11.093513,
+   "pe_fwd": 11.067225,
    "eps_ttm": 69.55,
-   "eps_fwd": 74.18029,
+   "eps_fwd": 74.35648,
    "sales_growth": 23.3,
    "payout": 25.88,
    "de": 756.014,
@@ -2026,7 +2615,9 @@
    "g_lt": null,
    "g_1y": 4.32,
    "g_hist": 19.517798624784866,
-   "pe_5y_avg": 14.134127085821806,
+   "perf_3m": -8.059558290784796,
+   "perf_3y": 127.54877240019135,
+   "pe_5y_avg": 14.134126498417757,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2046,25 +2637,39 @@
      "eps": 30.06
     }
    ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    480188000000.0,
+    475019000000.0,
+    434737000000.0,
+    386150000000.0,
+    376267000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 296212000000.0,
    "share_change": -4.563591431524127,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 7,
+   "tier": "core",
    "g_fmp": 4.755321092123488
   },
   "MRK": {
    "yahoo": "MRK",
-   "fetched": "2026-12-20T14:35:10Z",
+   "fetched": "2026-12-20T20:13:27Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
    "price": 136.02,
    "mcap": 335322742784.0,
-   "pe_ttm": 137.39394,
-   "pe_fwd": 15.264246,
-   "eps_ttm": 0.99,
-   "eps_fwd": 8.91102,
+   "pe_ttm": 136.02,
+   "pe_fwd": 15.172389,
+   "eps_ttm": 1.0,
+   "eps_fwd": 8.96497,
    "sales_growth": 4.7,
    "payout": 343.43,
    "de": 119.928,
@@ -2080,7 +2685,9 @@
    "g_lt": null,
    "g_1y": 217.87,
    "g_hist": 8.433903046142621,
-   "pe_5y_avg": 189.11086224662048,
+   "perf_3m": -5.796787020083604,
+   "perf_3y": 36.59990145237077,
+   "pe_5y_avg": 189.11087592158643,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2100,16 +2707,30 @@
      "eps": 5.71
     }
    ],
+   "gm_hist": [
+    74.80118749134762,
+    76.32308939035033,
+    73.1747483989021,
+    70.63070357438052
+   ],
+   "debt_q": [
+    53777000000.0,
+    53906000000.0,
+    49117000000.0,
+    49339000000.0,
+    41374000000.0
+   ],
    "inventory_growth": 8.986740874120148,
    "lt_debt": 46750000000.0,
    "share_change": -2.0972379330676416,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 8,
+   "tier": "core",
    "g_fmp": null
   },
   "PM": {
    "yahoo": "PM",
-   "fetched": "2026-12-20T14:35:12Z",
+   "fetched": "2026-12-20T20:13:30Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Consumer Defensive",
@@ -2134,7 +2755,9 @@
    "g_lt": null,
    "g_1y": 7.9,
    "g_hist": 7.709372585660357,
-   "pe_5y_avg": 19.54736855565078,
+   "perf_3m": -4.364521343706862,
+   "perf_3y": 114.5418271731094,
+   "pe_5y_avg": 19.547366243419074,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2154,16 +2777,30 @@
      "eps": 5.81
     }
    ],
+   "gm_hist": [
+    67.11769336744734,
+    64.81070806272771,
+    63.34508443736851,
+    64.10175681632138
+   ],
+   "debt_q": [
+    47562000000.0,
+    49113000000.0,
+    51948000000.0,
+    48835000000.0,
+    50082000000.0
+   ],
    "inventory_growth": 21.421770866391633,
    "lt_debt": 45134000000.0,
    "share_change": 0.1164803116142199,
-   "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "core",
    "g_fmp": null
   },
   "NVS": {
    "yahoo": "NVS",
-   "fetched": "2026-12-20T14:35:14Z",
+   "fetched": "2026-12-20T20:13:33Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Healthcare",
@@ -2188,7 +2825,9 @@
    "g_lt": null,
    "g_1y": 9.25,
    "g_hist": 31.14415118326348,
-   "pe_5y_avg": 17.942858276545692,
+   "perf_3m": 4.383811235828072,
+   "perf_3y": 63.483739951531845,
+   "pe_5y_avg": 17.942858878232958,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2208,25 +2847,39 @@
      "eps": 3.17
     }
    ],
+   "gm_hist": [
+    78.80693904496442,
+    77.29991851660472,
+    75.23767605633803,
+    75.53191489361703
+   ],
+   "debt_q": [
+    48310000000.0,
+    49014000000.0,
+    46998000000.0,
+    35376000000.0,
+    32022000000.0
+   ],
    "inventory_growth": 9.540450812510915,
    "lt_debt": 27935000000.0,
    "share_change": -3.3890908508454443,
    "insider_buys": null,
    "insider_sells": null,
+   "tier": "core",
    "g_fmp": null
   },
   "PLTR": {
    "yahoo": "PLTR",
-   "fetched": "2026-12-20T14:35:16Z",
+   "fetched": "2026-12-20T20:13:36Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
    "price": 204.26,
    "mcap": 492163956736.0,
-   "pe_ttm": 134.38158,
-   "pe_fwd": 79.59784,
-   "eps_ttm": 1.52,
-   "eps_fwd": 2.56615,
+   "pe_ttm": 137.08725,
+   "pe_fwd": 80.26248,
+   "eps_ttm": 1.49,
+   "eps_fwd": 2.5449,
    "sales_growth": 95.89999999999999,
    "payout": 0.0,
    "de": 1.986,
@@ -2242,6 +2895,8 @@
    "g_lt": null,
    "g_1y": 50.339999999999996,
    "g_hist": null,
+   "perf_3m": 9.200743744610374,
+   "perf_3y": 1089.633043676284,
    "pe_5y_avg": 290.3247070696671,
    "pe_avg_years": 3,
    "eps_history": [
@@ -2262,16 +2917,30 @@
      "eps": -0.180268
     }
    ],
+   "gm_hist": [
+    82.36651721415028,
+    80.24817248745161,
+    80.62459887856784,
+    78.56365934525475
+   ],
+   "debt_q": [
+    225267000.0,
+    211400000.0,
+    211977000.0,
+    229338000.0,
+    235436000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 183474000.0,
    "share_change": 2.2403334085871807,
-   "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_buys": 1,
+   "insider_sells": 27,
+   "tier": "core",
    "g_fmp": 58.450017413565035
   },
   "NFLX": {
    "yahoo": "NFLX",
-   "fetched": "2026-12-20T14:35:18Z",
+   "fetched": "2026-12-20T20:13:39Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Communication Services",
@@ -2294,8 +2963,10 @@
    "ev_fcf": 10.283052687843481,
    "fcf_negative": false,
    "g_lt": null,
-   "g_1y": 4.8,
+   "g_1y": 4.79,
    "g_hist": 36.48946982486683,
+   "perf_3m": -11.56942058050502,
+   "perf_3y": 26.37610730857547,
    "pe_5y_avg": 38.071241948092116,
    "pe_avg_years": 4,
    "eps_history": [
@@ -2316,25 +2987,39 @@
      "eps": 0.995
     }
    ],
+   "gm_hist": [
+    48.486575802475954,
+    46.05655665041732,
+    41.53783955346952,
+    39.370705238403254
+   ],
+   "debt_q": [
+    15132394000.0,
+    14309306000.0,
+    14360516000.0,
+    14462836000.0,
+    14463020000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 13463971000.0,
    "share_change": -1.2953344316201876,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 12,
+   "tier": "core",
    "g_fmp": 19.14577788569931
   },
   "RY": {
    "yahoo": "RY",
-   "fetched": "2026-12-20T14:35:19Z",
+   "fetched": "2026-12-20T20:13:42Z",
    "currency": "USD",
    "fin_currency": "CAD",
    "sector": "Financial Services",
    "price": 178.78,
    "mcap": 245981020160.0,
    "pe_ttm": 15.627623,
-   "pe_fwd": 14.033224,
+   "pe_fwd": 12.833291,
    "eps_ttm": 11.44,
-   "eps_fwd": 12.739766,
+   "eps_fwd": 13.930955,
    "sales_growth": 7.000000000000001,
    "payout": 42.029998,
    "de": null,
@@ -2350,7 +3035,9 @@
    "g_lt": null,
    "g_1y": 10.27,
    "g_hist": 16.171502589867526,
-   "pe_5y_avg": 10.038611920388266,
+   "perf_3m": -8.487647402395238,
+   "perf_3y": 92.12900073135614,
+   "pe_5y_avg": 10.038611735567663,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2370,24 +3057,38 @@
      "eps": 10.32
     }
    ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    595325000000.0,
+    573671000000.0,
+    554696000000.0,
+    545439000000.0,
+    523379000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 353809000000.0,
    "share_change": -1.017338654267319,
-   "insider_buys": 0,
+   "insider_buys": 57,
    "insider_sells": 0,
+   "tier": "core",
    "g_fmp": null
   },
   "RTX": {
    "yahoo": "RTX",
-   "fetched": "2026-12-20T14:35:21Z",
+   "fetched": "2026-12-20T20:13:44Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Industrials",
    "price": 201.7,
    "mcap": 272182149120.0,
-   "pe_ttm": 32.796745,
+   "pe_ttm": 31.965134,
    "pe_fwd": 24.917322,
-   "eps_ttm": 6.15,
+   "eps_ttm": 6.31,
    "eps_fwd": 8.09477,
    "sales_growth": 11.1,
    "payout": 45.85,
@@ -2404,7 +3105,9 @@
    "g_lt": null,
    "g_1y": 4.81,
    "g_hist": 12.323650810265118,
-   "pe_5y_avg": 32.55141244673229,
+   "perf_3m": 9.056861804084093,
+   "perf_3y": 153.59044197382005,
+   "pe_5y_avg": 32.551410822326815,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2424,16 +3127,30 @@
      "eps": 3.5
     }
    ],
+   "gm_hist": [
+    20.077198288996986,
+    19.086427704426665,
+    17.540626813697042,
+    20.377493514625638
+   ],
+   "debt_q": [
+    38874000000.0,
+    38856000000.0,
+    38935000000.0,
+    39506000000.0,
+    40709000000.0
+   ],
    "inventory_growth": 4.667919799498743,
    "lt_debt": 34288000000.0,
    "share_change": 0.7630616577154914,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 5,
+   "tier": "core",
    "g_fmp": null
   },
   "DELL": {
    "yahoo": "DELL",
-   "fetched": "2026-12-20T14:35:23Z",
+   "fetched": "2026-12-20T20:13:47Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -2458,7 +3175,9 @@
    "g_lt": null,
    "g_1y": 8.01,
    "g_hist": 38.8859258627138,
-   "pe_5y_avg": 14.504364242364106,
+   "perf_3m": -34.05693817962931,
+   "perf_3y": 383.83666017831166,
+   "pe_5y_avg": 14.504365175703205,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2478,16 +3197,30 @@
      "eps": 3.24
     }
    ],
+   "gm_hist": [
+    19.999471542567246,
+    22.235708979040883,
+    23.826972010178118,
+    22.17573630756298
+   ],
+   "debt_q": [
+    34466000000.0,
+    31161000000.0,
+    31503000000.0,
+    31243000000.0,
+    28689000000.0
+   ],
    "inventory_growth": 55.40500297796307,
    "lt_debt": 23513000000.0,
    "share_change": -6.372177098113607,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 76,
+   "tier": "core",
    "g_fmp": null
   },
   "ARM": {
    "yahoo": "ARM",
-   "fetched": "2026-12-20T14:35:25Z",
+   "fetched": "2026-12-20T20:13:50Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
@@ -2512,6 +3245,8 @@
    "g_lt": null,
    "g_1y": 36.66,
    "g_hist": 18.509379279561156,
+   "perf_3m": -32.593386200546824,
+   "perf_3y": 159.8310050201002,
    "pe_5y_avg": 250.45437655772392,
    "pe_avg_years": 3,
    "eps_history": [
@@ -2532,25 +3267,39 @@
      "eps": 0.510694
     }
    ],
+   "gm_hist": [
+    97.54065040650407,
+    96.98028450212128,
+    95.23662233219919,
+    96.04329973870847
+   ],
+   "debt_q": [
+    500000000.0,
+    464000000.0,
+    457000000.0,
+    461000000.0,
+    410000000.0
+   ],
    "inventory_growth": null,
    "lt_debt": 393000000.0,
    "share_change": 0.7136758121360165,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 4,
+   "tier": "core",
    "g_fmp": null
   },
   "KLAC": {
    "yahoo": "KLAC",
-   "fetched": "2026-12-20T14:35:27Z",
+   "fetched": "2026-12-20T20:13:53Z",
    "currency": "USD",
    "fin_currency": "USD",
    "sector": "Technology",
    "price": 152.82,
    "mcap": 199118733312.0,
-   "pe_ttm": 37.920597,
-   "pe_fwd": 21.680717,
-   "eps_ttm": 4.03,
-   "eps_fwd": 7.04866,
+   "pe_ttm": 38.396988,
+   "pe_fwd": 21.49322,
+   "eps_ttm": 3.98,
+   "eps_fwd": 7.11015,
    "sales_growth": 28.9,
    "payout": 21.030001000000002,
    "de": 91.864,
@@ -2566,7 +3315,9 @@
    "g_lt": null,
    "g_1y": 22.16,
    "g_hist": 14.86507049039818,
-   "pe_5y_avg": 42.70581665555771,
+   "perf_3m": -21.484061719512038,
+   "perf_3y": 168.89638760855553,
+   "pe_5y_avg": 42.705816967721006,
    "pe_avg_years": 4,
    "eps_history": [
     {
@@ -2586,12 +3337,4771 @@
      "eps": 2.415
     }
    ],
+   "gm_hist": [
+    61.301452279896516,
+    60.90980853989936,
+    59.967650630890155,
+    59.81055169675161
+   ],
+   "debt_q": [
+    5992644000.0,
+    6151713000.0,
+    6145360000.0,
+    6109478000.0,
+    6088119000.0
+   ],
    "inventory_growth": 13.585577754954702,
    "lt_debt": 5887415000.0,
    "share_change": -1.0033857736909457,
    "insider_buys": 0,
-   "insider_sells": 0,
+   "insider_sells": 19,
+   "tier": "core",
    "g_fmp": null
+  },
+  "AM": {
+   "yahoo": "AM",
+   "fetched": "2026-12-20T20:13:56Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 20.94,
+   "mcap": 9890925568.0,
+   "pe_ttm": 14.74648,
+   "pe_fwd": 12.959445,
+   "eps_ttm": 1.42,
+   "eps_fwd": 1.61581,
+   "sales_growth": 12.0,
+   "payout": 63.38,
+   "de": 144.677,
+   "inst_pct": 61.873999999999995,
+   "analysts": 7.0,
+   "cash": null,
+   "total_debt": 3204377088.0,
+   "shares": 472346000.0,
+   "pb": 4.482021,
+   "div_yield": 4.297994269340974,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 81.43,
+   "g_hist": 8.142526799205418,
+   "perf_3m": 4.988602780011275,
+   "perf_3y": 96.42385764778186,
+   "pe_5y_avg": 15.65465072038393,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.86
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.83
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.77
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.68
+    }
+   ],
+   "gm_hist": [
+    69.18445069360651,
+    67.63892015226999,
+    66.4778535781856,
+    66.08466442387648
+   ],
+   "debt_q": [
+    3204377000.0,
+    3609545000.0,
+    3712528000.0,
+    3222530000.0,
+    3008694000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 3222530000.0,
+   "share_change": -1.118430109590296,
+   "insider_buys": 0,
+   "insider_sells": 4,
+   "tier": "ext"
+  },
+  "HMY": {
+   "yahoo": "HMY",
+   "fetched": "2026-12-20T20:13:59Z",
+   "currency": "USD",
+   "fin_currency": "ZAR",
+   "sector": "Basic Materials",
+   "price": 14.26,
+   "mcap": 8941498368.0,
+   "pe_ttm": 5.2814813,
+   "pe_fwd": 3.9909992,
+   "eps_ttm": 2.7,
+   "eps_fwd": 3.57304,
+   "sales_growth": 49.2,
+   "payout": 15.28,
+   "de": 12.572,
+   "inst_pct": 15.100999000000002,
+   "analysts": 3.0,
+   "cash": 8624000000.0,
+   "total_debt": 9475999744.0,
+   "shares": 627033514.0,
+   "pb": 1.9438218,
+   "div_yield": 5.469845722300141,
+   "ev_fcf": 1.0198906686861997,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 33.42,
+   "g_hist": 81.32144746106604,
+   "perf_3m": -17.26094880332747,
+   "perf_3y": 148.2536386264202,
+   "pe_5y_avg": 0.5165283874457897,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2026-06-30",
+     "eps": 46.32
+    },
+    {
+     "fy_end": "2025-06-30",
+     "eps": 22.88
+    },
+    {
+     "fy_end": "2024-06-30",
+     "eps": 13.02
+    },
+    {
+     "fy_end": "2023-06-30",
+     "eps": 7.77
+    }
+   ],
+   "gm_hist": [
+    44.92432334388037,
+    32.654000216520515,
+    22.76022743935222,
+    19.766615930999492
+   ],
+   "debt_q": [
+    10142000000.0,
+    12894000000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": null,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "AMKR": {
+   "yahoo": "AMKR",
+   "fetched": "2026-12-20T20:14:02Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Technology",
+   "price": 33.15,
+   "mcap": 8214908416.0,
+   "pe_ttm": 13.530613,
+   "pe_fwd": 11.990365,
+   "eps_ttm": 2.45,
+   "eps_fwd": 2.76472,
+   "sales_growth": 0.2,
+   "payout": 13.469999999999999,
+   "de": 56.083,
+   "inst_pct": 46.45,
+   "analysts": 10.0,
+   "cash": 2376196096.0,
+   "total_debt": 2712275968.0,
+   "shares": 247810189.0,
+   "pb": 1.7114979,
+   "div_yield": 1.0256410256410258,
+   "ev_fcf": null,
+   "fcf_negative": true,
+   "g_lt": null,
+   "g_1y": 10.42,
+   "g_hist": -21.576969027019544,
+   "perf_3m": -36.54364270563336,
+   "perf_3y": 4.445104949610168,
+   "pe_5y_avg": 18.178293013232242,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.5
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.43
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.46
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 3.11
+    }
+   ],
+   "gm_hist": [
+    13.992272786699903,
+    14.771407026490055,
+    14.503207333772613,
+    18.754439240310873
+   ],
+   "debt_q": [
+    2594576000.0,
+    2586539000.0,
+    1522883000.0,
+    1560981000.0,
+    1965788000.0
+   ],
+   "inventory_growth": 40.81148885529575,
+   "lt_debt": 1282816000.0,
+   "share_change": 0.25092831314557085,
+   "insider_buys": 0,
+   "insider_sells": 13,
+   "tier": "ext"
+  },
+  "CBC": {
+   "yahoo": "CBC",
+   "fetched": "2026-12-20T20:14:05Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 33.59,
+   "mcap": 8040849920.0,
+   "pe_ttm": 16.964647,
+   "pe_fwd": 16.32167,
+   "eps_ttm": 1.98,
+   "eps_fwd": 2.058,
+   "sales_growth": 11.5,
+   "payout": 21.959999,
+   "de": null,
+   "inst_pct": 38.364,
+   "analysts": 5.0,
+   "cash": 752472000.0,
+   "total_debt": 932323008.0,
+   "shares": 239382261.0,
+   "pb": 2.0946622,
+   "div_yield": 1.6671628460851444,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 8.09,
+   "g_hist": 14.369128179627966,
+   "perf_3m": 7.894051955785741,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.75
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.39
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.147835
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.1698
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": 5370.12100428909,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "PACS": {
+   "yahoo": "PACS",
+   "fetched": "2026-12-20T20:14:08Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Healthcare",
+   "price": 50.3,
+   "mcap": 7983793664.0,
+   "pe_ttm": 27.790056,
+   "pe_fwd": 17.626547,
+   "eps_ttm": 1.81,
+   "eps_fwd": 2.85365,
+   "sales_growth": 11.5,
+   "payout": 0.0,
+   "de": 282.39,
+   "inst_pct": 33.286,
+   "analysts": 6.0,
+   "cash": 115281000.0,
+   "total_debt": 3441523968.0,
+   "shares": 158723533.0,
+   "pb": 6.5751634,
+   "div_yield": 0.0,
+   "ev_fcf": 33.980587144783364,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 9.49,
+   "g_hist": 6.7714973699894765,
+   "perf_3m": 21.058965488970284,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 2,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.22
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.38
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.751732
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.002291
+    }
+   ],
+   "gm_hist": [
+    14.75398057679698,
+    12.41376578525645,
+    14.368283768687176,
+    16.543269719082705
+   ],
+   "debt_q": [
+    3407376000.0,
+    3251069000.0,
+    3365367000.0,
+    3471121000.0,
+    3467027000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 344803000.0,
+   "share_change": 0.9264441675443491,
+   "insider_buys": 0,
+   "insider_sells": 29,
+   "tier": "ext"
+  },
+  "ELPC": {
+   "yahoo": "ELPC",
+   "fetched": "2026-12-20T20:14:11Z",
+   "currency": "USD",
+   "fin_currency": "BRL",
+   "sector": "Utilities",
+   "price": 10.41,
+   "mcap": 7728411136.0,
+   "pe_ttm": 11.566667,
+   "pe_fwd": 14.338842,
+   "eps_ttm": 0.9,
+   "eps_fwd": 0.726,
+   "sales_growth": 2.1,
+   "payout": 92.34,
+   "de": 103.301,
+   "inst_pct": 3.0480001,
+   "analysts": 3.0,
+   "cash": 5056880128.0,
+   "total_debt": 25673994240.0,
+   "shares": 742402648.0,
+   "pb": 6.2575645,
+   "div_yield": 9.702209414024976,
+   "ev_fcf": 17.872116314242565,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -13.05,
+   "g_hist": 32.515444427556275,
+   "perf_3m": -14.703722211564651,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 2,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 3.61516
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 3.56204
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 3.14296
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.55356
+    }
+   ],
+   "gm_hist": [
+    21.677567161989177,
+    21.59390855235054,
+    22.80335807199694,
+    24.006209587656713
+   ],
+   "debt_q": [
+    25673995000.0,
+    23569670000.0,
+    23617048000.0,
+    20308305000.0,
+    21235462000.0
+   ],
+   "inventory_growth": 27.195504826736293,
+   "lt_debt": 17946978000.0,
+   "share_change": -0.23653344417631228,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "GAP": {
+   "yahoo": "GAP",
+   "fetched": "2026-12-20T20:14:14Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Consumer Cyclical",
+   "price": 20.1,
+   "mcap": 7078582272.0,
+   "pe_ttm": 5.5833335,
+   "pe_fwd": 8.034023,
+   "eps_ttm": 3.6,
+   "eps_fwd": 2.50186,
+   "sales_growth": 1.7999999999999998,
+   "payout": 19.33,
+   "de": 136.574,
+   "inst_pct": 64.980006,
+   "analysts": 18.0,
+   "cash": 2972000000.0,
+   "total_debt": 5773000192.0,
+   "shares": 352168241.0,
+   "pb": 1.6737448,
+   "div_yield": 3.482587064676616,
+   "ev_fcf": 17.845258555364722,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 7.6,
+   "g_hist": null,
+   "perf_3m": -11.344339124619706,
+   "perf_3y": 4.97663818594698,
+   "pe_5y_avg": 12.018109179572718,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2026-01-31",
+     "eps": 2.13
+    },
+    {
+     "fy_end": "2025-01-31",
+     "eps": 2.2
+    },
+    {
+     "fy_end": "2024-01-31",
+     "eps": 1.34
+    },
+    {
+     "fy_end": "2023-01-31",
+     "eps": -0.55
+    }
+   ],
+   "gm_hist": [
+    40.79135754262658,
+    41.276680365902166,
+    38.787023977433,
+    34.31736680327869
+   ],
+   "debt_q": [
+    5720000000.0,
+    5642000000.0,
+    5611000000.0,
+    5516000000.0,
+    5592000000.0
+   ],
+   "inventory_growth": 6.773101112723756,
+   "lt_debt": 1492000000.0,
+   "share_change": -0.5556844919786141,
+   "insider_buys": 0,
+   "insider_sells": 3,
+   "tier": "ext"
+  },
+  "SSL": {
+   "yahoo": "SSL",
+   "fetched": "2026-12-20T20:14:17Z",
+   "currency": "USD",
+   "fin_currency": "ZAR",
+   "sector": "Basic Materials",
+   "price": 10.99,
+   "mcap": 7045004288.0,
+   "pe_ttm": 9.900901,
+   "pe_fwd": 4.010554,
+   "eps_ttm": 1.11,
+   "eps_fwd": 2.74027,
+   "sales_growth": 17.9,
+   "payout": 0.0,
+   "de": 65.33,
+   "inst_pct": 5.428999999999999,
+   "analysts": 1.0,
+   "cash": 47135997952.0,
+   "total_debt": 111084003328.0,
+   "shares": 634706335.0,
+   "pb": 0.7220688,
+   "div_yield": 0.0,
+   "ev_fcf": 13.986478249442186,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -19.16,
+   "g_hist": 12.886566608959038,
+   "perf_3m": -20.47756864108997,
+   "perf_3y": 12.055539975877206,
+   "pe_5y_avg": 0.6142258349751218,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2026-06-30",
+     "eps": 18.73
+    },
+    {
+     "fy_end": "2025-06-30",
+     "eps": 10.54
+    },
+    {
+     "fy_end": "2024-06-30",
+     "eps": -69.94
+    },
+    {
+     "fy_end": "2023-06-30",
+     "eps": 13.02
+    }
+   ],
+   "gm_hist": [
+    44.27638009980964,
+    42.535006583807046,
+    44.167626885148174,
+    41.73616480724622
+   ],
+   "debt_q": [
+    111084000000.0,
+    110427000000.0,
+    120672000000.0
+   ],
+   "inventory_growth": 20.405331036297937,
+   "lt_debt": 67874000000.0,
+   "share_change": 0.7414374391376155,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "EDU": {
+   "yahoo": "EDU",
+   "fetched": "2026-12-20T20:14:20Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Consumer Defensive",
+   "price": 45.2,
+   "mcap": 7007337472.0,
+   "pe_ttm": 14.125,
+   "pe_fwd": 9.1143,
+   "eps_ttm": 3.2,
+   "eps_fwd": 4.95924,
+   "sales_growth": 23.1,
+   "payout": 37.5,
+   "de": 18.763,
+   "inst_pct": 34.285,
+   "analysts": 20.0,
+   "cash": 5157590016.0,
+   "total_debt": 864038016.0,
+   "shares": 155029580.0,
+   "pb": 1.6499361,
+   "div_yield": 3.5398230088495577,
+   "ev_fcf": 4.341869514791858,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 17.24,
+   "g_hist": 44.22495703074083,
+   "perf_3m": -16.99115604696646,
+   "perf_3y": -35.77318855584236,
+   "pe_5y_avg": 28.443172417977006,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2026-05-31",
+     "eps": 3.0
+    },
+    {
+     "fy_end": "2025-05-31",
+     "eps": 2.3
+    },
+    {
+     "fy_end": "2024-05-31",
+     "eps": 1.8
+    },
+    {
+     "fy_end": "2023-05-31",
+     "eps": 1.0
+    }
+   ],
+   "gm_hist": [
+    54.63639584872293,
+    55.44542312227387,
+    52.453480700280465,
+    52.98362777540564
+   ],
+   "debt_q": [
+    864038000.0,
+    848841000.0,
+    806970000.0,
+    779854000.0,
+    784046000.0
+   ],
+   "inventory_growth": 30.808318085159,
+   "lt_debt": null,
+   "share_change": -1.9755777358119841,
+   "insider_buys": 0,
+   "insider_sells": 3,
+   "tier": "ext"
+  },
+  "SUPN": {
+   "yahoo": "SUPN",
+   "fetched": "2026-12-20T20:14:23Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Healthcare",
+   "price": 31.91,
+   "mcap": 6628475904.0,
+   "pe_ttm": null,
+   "pe_fwd": 8.542935,
+   "eps_ttm": -0.76,
+   "eps_fwd": 3.73525,
+   "sales_growth": 13.4,
+   "payout": 0.0,
+   "de": null,
+   "inst_pct": 61.873999999999995,
+   "analysts": 8.0,
+   "cash": 305000000.0,
+   "total_debt": 501000000.0,
+   "shares": 207724098.0,
+   "pb": -62.814957,
+   "div_yield": 0.0,
+   "ev_fcf": 17.446364828050275,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -1.8499999999999999,
+   "g_hist": null,
+   "perf_3m": 14.71666850775275,
+   "perf_3y": 169.3249783176073,
+   "pe_5y_avg": 205.31347542653828,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": -0.68
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.32
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.02
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.04
+    }
+   ],
+   "gm_hist": [
+    89.62907120364085,
+    88.22846799039614,
+    86.20969480890372,
+    86.92805265887135
+   ],
+   "debt_q": [
+    36197000.0,
+    40170000.0,
+    40903000.0,
+    40977000.0,
+    42212000.0
+   ],
+   "inventory_growth": 51.74147680179766,
+   "lt_debt": null,
+   "share_change": 3.075478675879051,
+   "insider_buys": 2,
+   "insider_sells": 1,
+   "tier": "ext"
+  },
+  "UGP": {
+   "yahoo": "UGP",
+   "fetched": "2026-12-20T20:14:26Z",
+   "currency": "USD",
+   "fin_currency": "BRL",
+   "sector": "Energy",
+   "price": 5.53,
+   "mcap": 5887032320.0,
+   "pe_ttm": 5.882979,
+   "pe_fwd": 9.643891,
+   "eps_ttm": 0.94,
+   "eps_fwd": 0.57342,
+   "sales_growth": 20.0,
+   "payout": 40.37,
+   "de": 93.024,
+   "inst_pct": 6.6589996,
+   "analysts": 8.0,
+   "cash": 6328391168.0,
+   "total_debt": 19957856256.0,
+   "shares": 1064562759.0,
+   "pb": 1.5305593,
+   "div_yield": 6.690777576853526,
+   "ev_fcf": 5.549262108980828,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -25.85,
+   "g_hist": 10.983756722037064,
+   "perf_3m": -21.77142965840818,
+   "perf_3y": 14.544336844916517,
+   "pe_5y_avg": 1.546704578043903,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 2.2407
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 2.1141
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 2.2081
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.6391
+    }
+   ],
+   "gm_hist": [
+    6.573625931501921,
+    7.256253839310286,
+    7.392564878554361,
+    5.123031266231279
+   ],
+   "debt_q": [
+    19957857000.0,
+    19563366000.0,
+    21122044000.0,
+    21832894000.0,
+    18493316000.0
+   ],
+   "inventory_growth": 8.3503102824658,
+   "lt_debt": 15842130000.0,
+   "share_change": -1.235200954766258,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "SGHC": {
+   "yahoo": "SGHC",
+   "fetched": "2026-12-20T20:14:29Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Consumer Cyclical",
+   "price": 11.19,
+   "mcap": 5686757888.0,
+   "pe_ttm": 13.481928,
+   "pe_fwd": 12.589441,
+   "eps_ttm": 0.83,
+   "eps_fwd": 0.88884,
+   "sales_growth": 9.700000000000001,
+   "payout": 17.27,
+   "de": 8.185,
+   "inst_pct": 26.195,
+   "analysts": 11.0,
+   "cash": 618000000.0,
+   "total_debt": 78000000.0,
+   "shares": 508200000.0,
+   "pb": 5.9648185,
+   "div_yield": 5.361930294906166,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 11.1999996,
+   "g_hist": 3.2305423587787763,
+   "perf_3m": -0.06406561845594405,
+   "perf_3y": 289.11292378514395,
+   "pe_5y_avg": 19.557662489313316,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.4283
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.2438
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": -0.0205
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.389335
+    }
+   ],
+   "gm_hist": [
+    52.8014343343792,
+    49.536784741144416,
+    46.366559485530544,
+    51.75338735471035
+   ],
+   "debt_q": [
+    78000000.0,
+    107000000.0,
+    104000000.0,
+    81000000.0,
+    72000000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 17000000.0,
+   "share_change": 0.48849622175983765,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "CMBT": {
+   "yahoo": "CMBT",
+   "fetched": "2026-12-20T20:14:33Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 19.51,
+   "mcap": 5661212160.0,
+   "pe_ttm": 4.485058,
+   "pe_fwd": 9.032407,
+   "eps_ttm": 4.35,
+   "eps_fwd": 2.16,
+   "sales_growth": 76.8,
+   "payout": 35.650003000000005,
+   "de": 141.858,
+   "inst_pct": 17.76,
+   "analysts": 4.0,
+   "cash": 68211000.0,
+   "total_debt": 4957962240.0,
+   "shares": 290169769.0,
+   "pb": 1.6197592,
+   "div_yield": 13.326499231163504,
+   "ev_fcf": null,
+   "fcf_negative": true,
+   "g_lt": null,
+   "g_1y": -50.68,
+   "g_hist": -11.503609926017033,
+   "perf_3m": 6.608438556204388,
+   "perf_3y": 66.70804681775392,
+   "pe_5y_avg": 6.645533582312696,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.7
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 4.44
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 4.25
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.01
+    }
+   ],
+   "gm_hist": [
+    28.939726783827908,
+    42.157903357206514,
+    51.530247496816116,
+    27.49859887277999
+   ],
+   "debt_q": [
+    5452661000.0,
+    5244392000.0,
+    5549789000.0,
+    5615610000.0,
+    5395848000.0
+   ],
+   "inventory_growth": 191.22641509433964,
+   "lt_debt": 4716385000.0,
+   "share_change": 49.405054922247096,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "AG": {
+   "yahoo": "AG",
+   "fetched": "2026-12-20T20:14:36Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Basic Materials",
+   "price": 11.38,
+   "mcap": 5610931712.0,
+   "pe_ttm": 14.405063,
+   "pe_fwd": 15.241003,
+   "eps_ttm": 0.79,
+   "eps_fwd": 0.74667,
+   "sales_growth": 38.3,
+   "payout": 5.8000002,
+   "de": 9.72,
+   "inst_pct": 54.053,
+   "analysts": 2.0,
+   "cash": 1248564992.0,
+   "total_debt": 335388000.0,
+   "shares": 493052012.0,
+   "pb": 1.8405305,
+   "div_yield": 0.5272407732864675,
+   "ev_fcf": 6.571106468035691,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 5.45,
+   "g_hist": null,
+   "perf_3m": -35.603827161653086,
+   "perf_3y": 86.55348820993905,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.34
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": -0.34
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": -0.48
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -0.43
+    }
+   ],
+   "gm_hist": [
+    35.79863135630633,
+    16.39303322844646,
+    4.468796673411165,
+    2.6836649199562337
+   ],
+   "debt_q": [
+    335388000.0,
+    331146000.0,
+    314041000.0,
+    308740000.0,
+    237173000.0
+   ],
+   "inventory_growth": 35.55274774486597,
+   "lt_debt": 291729000.0,
+   "share_change": 62.76321265724978,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "VIST": {
+   "yahoo": "VIST",
+   "fetched": "2026-12-20T20:14:39Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 50.38,
+   "mcap": 5529578496.0,
+   "pe_ttm": 7.105783,
+   "pe_fwd": 4.335825,
+   "eps_ttm": 7.09,
+   "eps_fwd": 11.6194725,
+   "sales_growth": 83.39999999999999,
+   "payout": 0.0,
+   "de": 99.126,
+   "inst_pct": 63.772,
+   "analysts": 12.0,
+   "cash": 785043968.0,
+   "total_debt": 3725351936.0,
+   "shares": 109757402.0,
+   "pb": 1.5639648,
+   "div_yield": 0.0,
+   "ev_fcf": 11.2656411764589,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 12.379999999999999,
+   "g_hist": 34.52476262414519,
+   "perf_3m": -22.907418141614876,
+   "perf_3y": 70.72179151936315,
+   "pe_5y_avg": 7.999018685679763,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 6.707
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 4.633
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 4.0
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 2.755
+    }
+   ],
+   "gm_hist": [
+    47.491367906435904,
+    49.627314039355056,
+    50.58711093847057,
+    53.06535540474546
+   ],
+   "debt_q": [
+    3725352000.0,
+    3754569000.0,
+    3770741000.0,
+    3297980000.0,
+    2990783000.0
+   ],
+   "inventory_growth": 46.189519245633015,
+   "lt_debt": 2803982000.0,
+   "share_change": 9.460260424012468,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "ACT": {
+   "yahoo": "ACT",
+   "fetched": "2026-12-20T20:14:42Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 41.05,
+   "mcap": 5518835712.0,
+   "pe_ttm": 8.516597,
+   "pe_fwd": 8.149563,
+   "eps_ttm": 4.82,
+   "eps_fwd": 5.03708,
+   "sales_growth": 0.4,
+   "payout": 18.790000000000003,
+   "de": 14.347,
+   "inst_pct": 22.622,
+   "analysts": 6.0,
+   "cash": 549702016.0,
+   "total_debt": 745616000.0,
+   "shares": 134441790.0,
+   "pb": 1.0718015,
+   "div_yield": 2.338611449451888,
+   "ev_fcf": 10.790842601641618,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 4.6899999999999995,
+   "g_hist": 1.598443576447206,
+   "perf_3m": -4.600069823351172,
+   "perf_3y": 51.790344191764845,
+   "pe_5y_avg": 6.81342820629127,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 4.52
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 4.37
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 4.11
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 4.31
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    745616000.0,
+    745232000.0,
+    744853000.0,
+    744481000.0,
+    744114000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 744481000.0,
+   "share_change": -6.636773066873247,
+   "insider_buys": 0,
+   "insider_sells": 6,
+   "tier": "ext"
+  },
+  "BVN": {
+   "yahoo": "BVN",
+   "fetched": "2026-12-20T20:14:45Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Basic Materials",
+   "price": 20.71,
+   "mcap": 5260067840.0,
+   "pe_ttm": 4.387712,
+   "pe_fwd": 5.956592,
+   "eps_ttm": 4.72,
+   "eps_fwd": 3.47682,
+   "sales_growth": 26.5,
+   "payout": 24.049999,
+   "de": 14.412,
+   "inst_pct": 60.131,
+   "analysts": 7.0,
+   "cash": 1000617024.0,
+   "total_debt": 693348992.0,
+   "shares": 253715190.0,
+   "pb": 1.1511312,
+   "div_yield": 7.436021245774987,
+   "ev_fcf": 12.758899669634264,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -28.810000000000002,
+   "g_hist": 9.096799609250073,
+   "perf_3m": -32.67313177155478,
+   "perf_3y": 48.03911977973292,
+   "pe_5y_avg": 48.24006089444761,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 3.08
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.59
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.08
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 2.372
+    }
+   ],
+   "gm_hist": [
+    45.18210781808448,
+    31.117741565297223,
+    11.075869854159459,
+    7.435602726472536
+   ],
+   "debt_q": [
+    693349000.0,
+    692357000.0,
+    8916000.0,
+    8929000.0
+   ],
+   "inventory_growth": -4.932532602960027,
+   "lt_debt": 700738000.0,
+   "share_change": 0.0,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "BILI": {
+   "yahoo": "BILI",
+   "fetched": "2026-12-20T20:14:48Z",
+   "currency": "USD",
+   "fin_currency": "CNY",
+   "sector": "Communication Services",
+   "price": 12.68,
+   "mcap": 5008978432.0,
+   "pe_ttm": 23.92453,
+   "pe_fwd": 10.439908,
+   "eps_ttm": 0.53,
+   "eps_fwd": 1.2145702,
+   "sales_growth": 8.200000000000001,
+   "payout": 0.0,
+   "de": 97.115,
+   "inst_pct": 10.735,
+   "analysts": 31.0,
+   "cash": 25710542848.0,
+   "total_debt": 14115282944.0,
+   "shares": 319197139.0,
+   "pb": 2.4137604,
+   "div_yield": 0.0,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 24.75,
+   "g_hist": null,
+   "perf_3m": -15.579228237495624,
+   "perf_3y": 4.190634557803086,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 2.85
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": -3.23
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": -11.67
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -18.99
+    }
+   ],
+   "gm_hist": [
+    36.62250460215095,
+    32.70020246706067,
+    24.15601979883955,
+    17.577358079419188
+   ],
+   "debt_q": [
+    9514290000.0,
+    9566476000.0,
+    9786021000.0,
+    9692407000.0,
+    10042281000.0
+   ],
+   "inventory_growth": -16.7349178047299,
+   "lt_debt": 4775871000.0,
+   "share_change": -0.44068090750873923,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "REYN": {
+   "yahoo": "REYN",
+   "fetched": "2026-12-20T20:14:51Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Consumer Cyclical",
+   "price": 23.64,
+   "mcap": 4985180160.0,
+   "pe_ttm": 15.153847,
+   "pe_fwd": 13.870715,
+   "eps_ttm": 1.56,
+   "eps_fwd": 1.70431,
+   "sales_growth": 1.4000000000000001,
+   "payout": 60.129999999999995,
+   "de": 70.326,
+   "inst_pct": 32.381,
+   "analysts": 7.0,
+   "cash": 35000000.0,
+   "total_debt": 1640000000.0,
+   "shares": 210879018.0,
+   "pb": 2.138012,
+   "div_yield": 3.8917089678511,
+   "ev_fcf": 29.870504607202434,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 5.7600003,
+   "g_hist": 5.150249780814264,
+   "perf_3m": 10.366756565882596,
+   "perf_3y": -1.7425361133302064,
+   "pe_5y_avg": 17.114562891553827,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.43
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.67
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.42
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.23
+    }
+   ],
+   "gm_hist": [
+    24.563289438323032,
+    26.468200270635993,
+    25.079872204472842,
+    20.33010217448258
+   ],
+   "debt_q": [
+    1640000000.0,
+    1648000000.0,
+    1633000000.0,
+    1684000000.0,
+    1738000000.0
+   ],
+   "inventory_growth": 2.998236331569659,
+   "lt_debt": 1580000000.0,
+   "share_change": 0.06166412940056265,
+   "insider_buys": 0,
+   "insider_sells": 1,
+   "tier": "ext"
+  },
+  "HAFN": {
+   "yahoo": "HAFN",
+   "fetched": "2026-12-20T20:14:54Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Industrials",
+   "price": 8.34,
+   "mcap": 4464662016.0,
+   "pe_ttm": 5.7916665,
+   "pe_fwd": 11.746479,
+   "eps_ttm": 1.44,
+   "eps_fwd": 0.71,
+   "sales_growth": 17.8,
+   "payout": 76.629996,
+   "de": 31.72,
+   "inst_pct": 39.470002,
+   "analysts": 1.0,
+   "cash": 299480992.0,
+   "total_debt": 974336000.0,
+   "shares": 535331154.0,
+   "pb": 1.357201,
+   "div_yield": 13.309352517985612,
+   "ev_fcf": 12.95288898953776,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": -24.22638146391167,
+   "perf_3m": -16.096574399791997,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 2,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.67
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.5
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.56
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.54
+    }
+   ],
+   "gm_hist": [
+    19.203526520996235,
+    29.617830287239943,
+    31.894976468219184,
+    43.62303411640803
+   ],
+   "debt_q": [
+    974336000.0,
+    885363000.0,
+    1025529000.0,
+    1122976000.0,
+    894524000.0
+   ],
+   "inventory_growth": -26.687908236418668,
+   "lt_debt": 863352000.0,
+   "share_change": -0.9812276465939962,
+   "insider_buys": 0,
+   "insider_sells": 1,
+   "tier": "ext"
+  },
+  "PEGA": {
+   "yahoo": "PEGA",
+   "fetched": "2026-12-20T20:14:57Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Technology",
+   "price": 27.01,
+   "mcap": 4420552704.0,
+   "pe_ttm": 16.271086,
+   "pe_fwd": 11.377614,
+   "eps_ttm": 1.66,
+   "eps_fwd": 2.37396,
+   "sales_growth": 3.1,
+   "payout": 7.4099995000000005,
+   "de": 12.571,
+   "inst_pct": 56.855999999999995,
+   "analysts": 7.0,
+   "cash": 309711008.0,
+   "total_debt": 69025000.0,
+   "shares": 163663545.0,
+   "pb": 8.045874,
+   "div_yield": 0.5923731951129211,
+   "ev_fcf": 8.392050589958334,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 12.61,
+   "g_hist": null,
+   "perf_3m": -18.76691660486666,
+   "perf_3y": 11.546860882873977,
+   "pe_5y_avg": 59.138402985229675,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 2.13
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.55
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.37
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -2.11
+    }
+   ],
+   "gm_hist": [
+    75.86326591866708,
+    73.90661109552626,
+    73.58098750816687,
+    72.02743873520787
+   ],
+   "debt_q": [
+    69025000.0,
+    72016000.0,
+    72127000.0,
+    75967000.0,
+    76826000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": -1.089859717577113,
+   "insider_buys": 0,
+   "insider_sells": 14,
+   "tier": "ext"
+  },
+  "TRMD": {
+   "yahoo": "TRMD",
+   "fetched": "2026-12-20T20:15:00Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 37.03,
+   "mcap": 3809495296.0,
+   "pe_ttm": 4.990566,
+   "pe_fwd": 4.8723683,
+   "eps_ttm": 7.42,
+   "eps_fwd": 7.6,
+   "sales_growth": 45.800000000000004,
+   "payout": 61.3,
+   "de": 45.095,
+   "inst_pct": 40.97,
+   "analysts": 2.0,
+   "cash": 465600000.0,
+   "total_debt": 1137799936.0,
+   "shares": 102875921.0,
+   "pb": 1.5072451,
+   "div_yield": 13.907642452065893,
+   "ev_fcf": 44.44624087612699,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -30.969997999999997,
+   "g_hist": -25.163755979530656,
+   "perf_3m": 1.0379947180666926,
+   "perf_3y": 88.22533891088773,
+   "pe_5y_avg": 3.2666587370310998,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 2.85
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 6.36
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 7.48
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 6.8
+    }
+   ],
+   "gm_hist": [
+    52.512131392310565,
+    60.84530528476142,
+    61.87845303867403,
+    58.53540252182348
+   ],
+   "debt_q": [
+    1137800000.0,
+    1076200000.0,
+    1081800000.0,
+    1003100000.0,
+    899400000.0
+   ],
+   "inventory_growth": -2.777777777777779,
+   "lt_debt": 714300000.0,
+   "share_change": 4.122481470536377,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "BMA": {
+   "yahoo": "BMA",
+   "fetched": "2026-12-20T20:15:03Z",
+   "currency": "USD",
+   "fin_currency": "ARS",
+   "sector": "Financial Services",
+   "price": 60.51,
+   "mcap": 3806287104.0,
+   "pe_ttm": 9.807131,
+   "pe_fwd": 6.738239,
+   "eps_ttm": 6.17,
+   "eps_fwd": 8.980091,
+   "sales_growth": 8.6,
+   "payout": 69.15,
+   "de": null,
+   "inst_pct": 11.265001,
+   "analysts": 8.0,
+   "cash": 3431147503616.0,
+   "total_debt": 1858649587712.0,
+   "shares": 61779873.0,
+   "pb": 0.8774552,
+   "div_yield": 6.412163278796894,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 36.57,
+   "g_hist": 1.548796635459726,
+   "perf_3m": -9.592114080934966,
+   "perf_3y": 147.0014487011324,
+   "pe_5y_avg": 0.009220374005562916,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 4527.535
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 6696.673
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 26075.88878
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 4323.52
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    1638618166000.0,
+    1480768611000.0,
+    1305533699000.0,
+    982949845000.0,
+    474257379000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 568902621000.0,
+   "share_change": -1.7571839844809811,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "DLO": {
+   "yahoo": "DLO",
+   "fetched": "2026-12-20T20:15:06Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Technology",
+   "price": 12.855,
+   "mcap": 3682571008.0,
+   "pe_ttm": 17.609589,
+   "pe_fwd": 11.5422945,
+   "eps_ttm": 0.73,
+   "eps_fwd": 1.11373,
+   "sales_growth": 40.9,
+   "payout": 26.200000000000003,
+   "de": 28.981,
+   "inst_pct": 63.305,
+   "analysts": 10.0,
+   "cash": 1101698944.0,
+   "total_debt": 167268992.0,
+   "shares": 177506876.0,
+   "pb": 6.4082747,
+   "div_yield": 1.4780241151302993,
+   "ev_fcf": 6.504621851495367,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 32.630002000000005,
+   "g_hist": 22.91789212788069,
+   "perf_3m": -6.577039764475712,
+   "perf_3y": -22.496136721534153,
+   "pe_5y_avg": 31.006028987798686,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.65
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.39
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.49
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.35
+    }
+   ],
+   "gm_hist": [
+    36.82889427178633,
+    39.50177888237392,
+    42.57070412746348,
+    48.25851882795249
+   ],
+   "debt_q": [
+    167269000.0,
+    2739000.0,
+    2764000.0,
+    90283000.0,
+    3713000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 2309000.0,
+   "share_change": 3.3126597757361154,
+   "insider_buys": 0,
+   "insider_sells": 3,
+   "tier": "ext"
+  },
+  "BWLP": {
+   "yahoo": "BWLP",
+   "fetched": "2026-12-20T20:15:09Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 23.25,
+   "mcap": 3530679808.0,
+   "pe_ttm": 5.0764194,
+   "pe_fwd": null,
+   "eps_ttm": 4.58,
+   "eps_fwd": null,
+   "sales_growth": 19.7,
+   "payout": 56.55,
+   "de": 38.965,
+   "inst_pct": 36.705002,
+   "analysts": null,
+   "cash": 393636000.0,
+   "total_debt": 886377024.0,
+   "shares": 151857200.0,
+   "pb": 1.664638,
+   "div_yield": 15.010752688172044,
+   "ev_fcf": 8.815419238851607,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": -1.6131853193802947,
+   "perf_3m": -1.7652000788154432,
+   "perf_3y": 138.6108392117268,
+   "pe_5y_avg": 3.8448660681173243,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.6
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 2.64
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 3.53
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.68
+    }
+   ],
+   "gm_hist": [
+    9.34544974385416,
+    12.350119130230064,
+    17.46978631579662,
+    16.873560769232743
+   ],
+   "debt_q": [
+    932632000.0,
+    897831000.0,
+    990242000.0,
+    1092497000.0,
+    1133812000.0
+   ],
+   "inventory_growth": 61.506270695903844,
+   "lt_debt": 730394000.0,
+   "share_change": -0.1292015386485157,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "COLM": {
+   "yahoo": "COLM",
+   "fetched": "2026-12-20T20:15:13Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Consumer Cyclical",
+   "price": 67.15,
+   "mcap": 3382243584.0,
+   "pe_ttm": 14.8234,
+   "pe_fwd": 15.411273,
+   "eps_ttm": 4.53,
+   "eps_fwd": 4.3572,
+   "sales_growth": 2.0,
+   "payout": 26.490000000000002,
+   "de": 28.076,
+   "inst_pct": 53.446996,
+   "analysts": 7.0,
+   "cash": 229579008.0,
+   "total_debt": 458135008.0,
+   "shares": 50368480.0,
+   "pb": 2.072723,
+   "div_yield": 1.7870439314966493,
+   "ev_fcf": 19.826184923891333,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -10.0,
+   "g_hist": -13.17463778567598,
+   "perf_3m": 17.42703408011441,
+   "perf_3y": -10.933163784086608,
+   "pe_5y_avg": 18.191705620627665,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 3.24
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 3.82
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 4.09
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 4.95
+    }
+   ],
+   "gm_hist": [
+    50.531193273818346,
+    50.201687238131655,
+    49.60800962834684,
+    49.393848768760726
+   ],
+   "debt_q": [
+    458135000.0,
+    461244000.0,
+    472568000.0,
+    477689000.0,
+    480311000.0
+   ],
+   "inventory_growth": -0.1533637936902199,
+   "lt_debt": 389188000.0,
+   "share_change": -4.889323495421816,
+   "insider_buys": 0,
+   "insider_sells": 7,
+   "tier": "ext"
+  },
+  "WOR": {
+   "yahoo": "WOR",
+   "fetched": "2026-12-20T20:15:16Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Industrials",
+   "price": 66.87,
+   "mcap": 3293997056.0,
+   "pe_ttm": 18.220709,
+   "pe_fwd": 15.337156,
+   "eps_ttm": 3.67,
+   "eps_fwd": 4.36,
+   "sales_growth": 16.400000000000002,
+   "payout": 22.96,
+   "de": 31.394,
+   "inst_pct": 55.698,
+   "analysts": 5.0,
+   "cash": 75755000.0,
+   "total_debt": 338504000.0,
+   "shares": 49259710.0,
+   "pb": 3.0178716,
+   "div_yield": 1.1963511290563782,
+   "ev_fcf": 64.60803674275479,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 11.3900006,
+   "g_hist": -15.422645492080955,
+   "perf_3m": 12.719306480831083,
+   "perf_3y": 21.127797244921087,
+   "pe_5y_avg": 19.7732581930144,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2026-05-31",
+     "eps": 3.14
+    },
+    {
+     "fy_end": "2025-05-31",
+     "eps": 1.92
+    },
+    {
+     "fy_end": "2024-05-31",
+     "eps": 2.2
+    },
+    {
+     "fy_end": "2023-05-31",
+     "eps": 5.19
+    }
+   ],
+   "gm_hist": [
+    27.38559261908416,
+    27.651716731873645,
+    22.880172882300194,
+    22.812048817902905
+   ],
+   "debt_q": [
+    347550000.0,
+    349761000.0,
+    357679000.0,
+    345669000.0,
+    346260000.0
+   ],
+   "inventory_growth": 22.37577703919289,
+   "lt_debt": 305896000.0,
+   "share_change": -1.1206088400079417,
+   "insider_buys": 0,
+   "insider_sells": 3,
+   "tier": "ext"
+  },
+  "SBLK": {
+   "yahoo": "SBLK",
+   "fetched": "2026-12-20T20:15:19Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Industrials",
+   "price": 27.79,
+   "mcap": 3225623808.0,
+   "pe_ttm": 7.5928965,
+   "pe_fwd": 7.2049327,
+   "eps_ttm": 3.66,
+   "eps_fwd": 3.85708,
+   "sales_growth": 39.1,
+   "payout": 51.370000000000005,
+   "de": 39.917,
+   "inst_pct": 39.518002,
+   "analysts": 5.0,
+   "cash": 614838016.0,
+   "total_debt": 1069115008.0,
+   "shares": 116071386.0,
+   "pb": 1.2043337,
+   "div_yield": 6.765023389708529,
+   "ev_fcf": 21.272441457589935,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -13.600000000000001,
+   "g_hist": -49.05190763708474,
+   "perf_3m": -1.8155938651643777,
+   "perf_3y": 65.21372721955609,
+   "pe_5y_avg": 10.175217390486425,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.73
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 2.8
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.75
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 5.52
+    }
+   ],
+   "gm_hist": [
+    20.258724468800448,
+    33.22907595510875,
+    27.30901356728177,
+    47.139211052940674
+   ],
+   "debt_q": [
+    933428000.0,
+    1179002000.0,
+    1096167000.0,
+    1229286000.0,
+    1230670000.0
+   ],
+   "inventory_growth": -34.49846670653653,
+   "lt_debt": 833533000.0,
+   "share_change": -3.5752792618271023,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "AD": {
+   "yahoo": "AD",
+   "fetched": "2026-12-20T20:15:22Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Communication Services",
+   "price": 36.94,
+   "mcap": 3194532352.0,
+   "pe_ttm": 5.1809254,
+   "pe_fwd": 39.29787,
+   "eps_ttm": 7.13,
+   "eps_fwd": 0.94,
+   "sales_growth": 14.299999999999999,
+   "payout": 0.0,
+   "de": 88.906,
+   "inst_pct": 36.604,
+   "analysts": 5.0,
+   "cash": 233568000.0,
+   "total_debt": 1189096960.0,
+   "shares": 53473077.0,
+   "pb": 2.3934171,
+   "div_yield": 0.0,
+   "ev_fcf": 3.2497460826614626,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -87.33,
+   "g_hist": 16.96070952851465,
+   "perf_3m": 9.5492209058073,
+   "perf_3y": 94.51451964182857,
+   "pe_5y_avg": 40.04964677114335,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.56
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": -0.46
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.63
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.35
+    }
+   ],
+   "gm_hist": [
+    51.224526113610004,
+    29.082995735089817,
+    32.42691775572565,
+    52.72247541376829
+   ],
+   "debt_q": [
+    1189097000.0,
+    1197585000.0,
+    1201872000.0,
+    1199491000.0,
+    1202954000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 670258000.0,
+   "share_change": 1.5110454175377486,
+   "insider_buys": 0,
+   "insider_sells": 1,
+   "tier": "ext"
+  },
+  "LIF": {
+   "yahoo": "LIF",
+   "fetched": "2026-12-20T20:15:25Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Technology",
+   "price": 38.87,
+   "mcap": 3177829120.0,
+   "pe_ttm": 20.786097,
+   "pe_fwd": 21.573471,
+   "eps_ttm": 1.87,
+   "eps_fwd": 1.80175,
+   "sales_growth": 39.900000000000006,
+   "payout": 0.0,
+   "de": 49.493,
+   "inst_pct": 58.281000000000006,
+   "analysts": 9.0,
+   "cash": 462385984.0,
+   "total_debt": 312086016.0,
+   "shares": 81755320.0,
+   "pb": 5.024732,
+   "div_yield": 0.0,
+   "ev_fcf": 37.42087467832519,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 21.63,
+   "g_hist": null,
+   "perf_3m": -3.488522757947876,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.77
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": -0.06
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": -0.42
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -1.5
+    }
+   ],
+   "gm_hist": [
+    77.8052672115976,
+    75.14643968515468,
+    73.11127749426963,
+    65.08749260857186
+   ],
+   "debt_q": [
+    312019000.0,
+    311475000.0,
+    310930000.0,
+    310386000.0,
+    309909000.0
+   ],
+   "inventory_growth": 22.464937321583722,
+   "lt_debt": 310386000.0,
+   "share_change": 5.24447080403001,
+   "insider_buys": 1,
+   "insider_sells": 26,
+   "tier": "ext"
+  },
+  "AYA": {
+   "yahoo": "AYA",
+   "fetched": "2026-12-20T20:15:28Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Basic Materials",
+   "price": 21.85,
+   "mcap": 3150668544.0,
+   "pe_ttm": 25.114943,
+   "pe_fwd": 9.5,
+   "eps_ttm": 0.87,
+   "eps_fwd": 2.3,
+   "sales_growth": 90.10000000000001,
+   "payout": 0.0,
+   "de": 13.732,
+   "inst_pct": 52.99700000000001,
+   "analysts": null,
+   "cash": 184251008.0,
+   "total_debt": 73060000.0,
+   "shares": 144195352.0,
+   "pb": 6.0509553,
+   "div_yield": 0.0,
+   "ev_fcf": 33.772464760846944,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": 217.48021039363988,
+   "perf_3m": -18.773231630761124,
+   "perf_3y": 198.49726597083622,
+   "pe_5y_avg": 296.96875512599945,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.32
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": -0.17
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.04
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.01
+    }
+   ],
+   "gm_hist": [
+    41.15100295890194,
+    13.758723828514457,
+    36.890009101729326,
+    26.889789514969276
+   ],
+   "debt_q": [
+    73060000.0,
+    86344000.0,
+    100244000.0,
+    113543000.0,
+    113191000.0
+   ],
+   "inventory_growth": 26.309832414472957,
+   "lt_debt": 83606000.0,
+   "share_change": 8.59826370185841,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "CRK": {
+   "yahoo": "CRK",
+   "fetched": "2026-12-20T20:15:31Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 10.66,
+   "mcap": 3129921536.0,
+   "pe_ttm": 7.3517237,
+   "pe_fwd": 29.3139,
+   "eps_ttm": 1.45,
+   "eps_fwd": 0.36365,
+   "sales_growth": -14.6,
+   "payout": 0.0,
+   "de": 108.029,
+   "inst_pct": 31.339002,
+   "analysts": 15.0,
+   "cash": 18633000.0,
+   "total_debt": 3452972032.0,
+   "shares": 293613651.0,
+   "pb": 1.1997749,
+   "div_yield": 0.0,
+   "ev_fcf": null,
+   "fcf_negative": true,
+   "g_lt": null,
+   "g_1y": 39.75,
+   "g_hist": -29.666093698426167,
+   "perf_3m": -13.474025069249763,
+   "perf_3y": 20.45197048502041,
+   "pe_5y_avg": 10.346113411943454,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.43
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": -0.76
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.76
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 4.11
+    }
+   ],
+   "gm_hist": [
+    19.895653223521805,
+    -10.367450406750342,
+    17.009533398840045,
+    64.18352236538615
+   ],
+   "debt_q": [
+    3456034000.0,
+    3172829000.0,
+    3034315000.0,
+    2907439000.0,
+    3206199000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 2809066000.0,
+   "share_change": 0.2717303932590731,
+   "insider_buys": 1,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "SLDE": {
+   "yahoo": "SLDE",
+   "fetched": "2026-12-20T20:15:35Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 26.67,
+   "mcap": 3127021568.0,
+   "pe_ttm": 6.0339365,
+   "pe_fwd": 7.061534,
+   "eps_ttm": 4.42,
+   "eps_fwd": 3.7768,
+   "sales_growth": 35.9,
+   "payout": 1.5800001000000001,
+   "de": 2.769,
+   "inst_pct": 58.312,
+   "analysts": 5.0,
+   "cash": 700574976.0,
+   "total_debt": 36076000.0,
+   "shares": 117248652.0,
+   "pb": 2.4020536,
+   "div_yield": 1.0498687664041995,
+   "ev_fcf": 6.563755628918493,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -5.7600003,
+   "g_hist": null,
+   "perf_3m": 27.159786737488623,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 3.36
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.609849
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    36076000.0,
+    38650000.0,
+    41680000.0,
+    43336000.0,
+    44958000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 33687000.0,
+   "share_change": -0.836152119735778,
+   "insider_buys": 0,
+   "insider_sells": 16,
+   "tier": "ext"
+  },
+  "HTGC": {
+   "yahoo": "HTGC",
+   "fetched": "2026-12-20T20:15:38Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 15.45,
+   "mcap": 2928528896.0,
+   "pe_ttm": 8.131579,
+   "pe_fwd": 7.935652,
+   "eps_ttm": 1.9,
+   "eps_fwd": 1.94691,
+   "sales_growth": 1.5,
+   "payout": 100.53,
+   "de": 110.335,
+   "inst_pct": 32.763999999999996,
+   "analysts": 9.0,
+   "cash": 48331000.0,
+   "total_debt": 2564973056.0,
+   "shares": 189548796.0,
+   "pb": 1.2437611,
+   "div_yield": 12.168284789644012,
+   "ev_fcf": 19.56264786689629,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 1.35,
+   "g_hist": 32.79494570377468,
+   "perf_3m": -5.37359224190157,
+   "perf_3y": 27.076182413339268,
+   "pe_5y_avg": 8.773418429671993,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.85
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.61
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 2.31
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.79
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    2564973000.0,
+    2350081000.0,
+    2554234000.0,
+    2302711000.0,
+    2167725000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 2302711000.0,
+   "share_change": 7.1053788656016525,
+   "insider_buys": 1,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "ARLP": {
+   "yahoo": "ARLP",
+   "fetched": "2026-12-20T20:15:41Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 22.37,
+   "mcap": 2878097408.0,
+   "pe_ttm": 9.205761,
+   "pe_fwd": 7.3505015,
+   "eps_ttm": 2.43,
+   "eps_fwd": 3.04333,
+   "sales_growth": 5.5,
+   "payout": 100.0,
+   "de": 33.594,
+   "inst_pct": 16.514,
+   "analysts": 3.0,
+   "cash": 84808000.0,
+   "total_debt": 679603008.0,
+   "shares": 128658801.0,
+   "pb": 1.5549841,
+   "div_yield": 10.728654447921322,
+   "ev_fcf": 13.149965602445546,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 20.77,
+   "g_hist": -18.232213655395512,
+   "perf_3m": -5.6068912154210615,
+   "perf_3y": 44.83477213232456,
+   "pe_5y_avg": 5.689047308677146,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 2.4
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 2.77
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 4.81
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 4.39
+    }
+   ],
+   "gm_hist": [
+    83.69481472436578,
+    82.28343273269006,
+    82.6072066828197,
+    83.8559368784781
+   ],
+   "debt_q": [
+    679603000.0,
+    590868000.0,
+    507790000.0,
+    465374000.0,
+    471546000.0
+   ],
+   "inventory_growth": 18.1980921755994,
+   "lt_debt": 427137000.0,
+   "share_change": 0.2858326859710214,
+   "insider_buys": 2,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "AB": {
+   "yahoo": "AB",
+   "fetched": "2026-12-20T20:15:44Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 30.78,
+   "mcap": 2826571776.0,
+   "pe_ttm": 9.133532,
+   "pe_fwd": 8.416413,
+   "eps_ttm": 3.37,
+   "eps_fwd": 3.65714,
+   "sales_growth": null,
+   "payout": 102.97,
+   "de": null,
+   "inst_pct": 13.703000000000001,
+   "analysts": 7.0,
+   "cash": null,
+   "total_debt": 0.0,
+   "shares": 91831441.0,
+   "pb": 2.3455002,
+   "div_yield": 11.33853151397011,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 6.0700003,
+   "g_hist": 3.3557691160464698,
+   "perf_3m": -9.471926936614583,
+   "perf_3y": 29.737921533471233,
+   "pe_5y_avg": 9.827976100734682,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 2.97
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 3.71
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 2.34
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 2.69
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": -16.507651940491375,
+   "insider_buys": 0,
+   "insider_sells": 1,
+   "tier": "ext"
+  },
+  "MCHB": {
+   "yahoo": "MCHB",
+   "fetched": "2026-12-20T20:15:47Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 12.52,
+   "mcap": 2772864000.0,
+   "pe_ttm": 10.178862,
+   "pe_fwd": 11.459955,
+   "eps_ttm": 1.23,
+   "eps_fwd": 1.0925,
+   "sales_growth": 27.0,
+   "payout": 133.32999999999998,
+   "de": null,
+   "inst_pct": 12.2480005,
+   "analysts": 4.0,
+   "cash": 651635968.0,
+   "total_debt": 219936992.0,
+   "shares": 220360304.0,
+   "pb": 1.128945,
+   "div_yield": 14.217252396166135,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 8.17,
+   "g_hist": 5.800266099887574,
+   "perf_3m": -12.709428468348472,
+   "perf_3y": 39.09597910027654,
+   "pe_5y_avg": 27.51001294304659,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.27
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.143558
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.999659
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.072367
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    210281000.0,
+    288594000.0,
+    211218000.0,
+    278808000.0,
+    280919000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 192014000.0,
+   "share_change": null,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "KYIV": {
+   "yahoo": "KYIV",
+   "fetched": "2026-12-20T20:15:50Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Communication Services",
+   "price": 11.88,
+   "mcap": 2742897408.0,
+   "pe_ttm": 7.714286,
+   "pe_fwd": 0.18965456,
+   "eps_ttm": 1.54,
+   "eps_fwd": 62.6402,
+   "sales_growth": 17.5,
+   "payout": 0.0,
+   "de": 36.64,
+   "inst_pct": 12.145001,
+   "analysts": 9.0,
+   "cash": 571000000.0,
+   "total_debt": 543000000.0,
+   "shares": 230883624.0,
+   "pb": 1.8510439,
+   "div_yield": 0.0,
+   "ev_fcf": 8.508803563767616,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 14.63,
+   "g_hist": null,
+   "perf_3m": -3.727715011822774,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.57
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.225832
+    }
+   ],
+   "gm_hist": [
+    64.39066551426103,
+    64.20021762785638,
+    66.77595628415301
+   ],
+   "debt_q": [
+    543000000.0,
+    544000000.0,
+    526000000.0,
+    516000000.0,
+    502000000.0
+   ],
+   "inventory_growth": 0.0,
+   "lt_debt": 287000000.0,
+   "share_change": 4.33156343904173e-05,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "CHA": {
+   "yahoo": "CHA",
+   "fetched": "2026-12-20T20:15:53Z",
+   "currency": "USD",
+   "fin_currency": "CNY",
+   "sector": "Consumer Cyclical",
+   "price": 13.84,
+   "mcap": 2640164608.0,
+   "pe_ttm": 12.814815,
+   "pe_fwd": 8.50412,
+   "eps_ttm": 1.08,
+   "eps_fwd": 1.6274465,
+   "sales_growth": 25.1,
+   "payout": 0.0,
+   "de": 24.543,
+   "inst_pct": 8.595,
+   "analysts": 12.0,
+   "cash": 8386686976.0,
+   "total_debt": 2083186048.0,
+   "shares": 125489219.0,
+   "pb": 2.1151142,
+   "div_yield": 0.0,
+   "ev_fcf": -3.4532843514626643,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 8.430000399999999,
+   "g_hist": null,
+   "perf_3m": 38.9226892410218,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 6.18
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 12.989335
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 3.95256
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -0.791703
+    }
+   ],
+   "gm_hist": [
+    45.83868006951358,
+    45.79807702693836,
+    42.48847725654939,
+    27.065633688800837
+   ],
+   "debt_q": [
+    1592307000.0,
+    1350822000.0,
+    1274299000.0,
+    1001229000.0,
+    749442000.0
+   ],
+   "inventory_growth": 72.64384526270358,
+   "lt_debt": 849936000.0,
+   "share_change": 3.9299581827048957,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "NAD": {
+   "yahoo": "NAD",
+   "fetched": "2026-12-20T20:15:56Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 9.63,
+   "mcap": 2248260864.0,
+   "pe_ttm": 12.189874,
+   "pe_fwd": null,
+   "eps_ttm": 0.79,
+   "eps_fwd": null,
+   "sales_growth": -0.6,
+   "payout": 109.62,
+   "de": 71.749,
+   "inst_pct": 20.934999,
+   "analysts": null,
+   "cash": 4870932.0,
+   "total_debt": 2004193664.0,
+   "shares": 233464265.0,
+   "pb": 0.8056555,
+   "div_yield": 8.826583592938732,
+   "ev_fcf": 52.70049301430789,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": null,
+   "perf_3m": -2.8690124740634704,
+   "perf_3y": 4.546913440411449,
+   "pe_5y_avg": 28.887522890485226,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-10-31",
+     "eps": 0.28
+    },
+    {
+     "fy_end": "2024-10-31",
+     "eps": 1.998063
+    },
+    {
+     "fy_end": "2023-10-31",
+     "eps": 0.185093
+    },
+    {
+     "fy_end": "2022-10-31",
+     "eps": -3.58
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": 0.0,
+   "insider_buys": 0,
+   "insider_sells": 1,
+   "tier": "ext"
+  },
+  "CRCT": {
+   "yahoo": "CRCT",
+   "fetched": "2026-12-20T20:15:59Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Technology",
+   "price": 10.51,
+   "mcap": 2189193728.0,
+   "pe_ttm": 23.355556,
+   "pe_fwd": 34.309406,
+   "eps_ttm": 0.45,
+   "eps_fwd": 0.30633,
+   "sales_growth": 10.7,
+   "payout": 45.450002,
+   "de": 2.363,
+   "inst_pct": 56.995,
+   "analysts": 3.0,
+   "cash": 272702016.0,
+   "total_debt": 9439000.0,
+   "shares": 55276866.0,
+   "pb": 5.4796667,
+   "div_yield": 1.9029495718363467,
+   "ev_fcf": 27.79416683657412,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -32.33,
+   "g_hist": 7.7217345015941685,
+   "perf_3m": 64.73354295233946,
+   "perf_3y": 111.04721167383067,
+   "pe_5y_avg": 18.22116535627979,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.35
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.29
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.24
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.28
+    }
+   ],
+   "gm_hist": [
+    55.084934676486355,
+    49.5114646517098,
+    44.86628059706174,
+    39.47812017655501
+   ],
+   "debt_q": [
+    9439000.0,
+    10381000.0,
+    10695000.0,
+    11624000.0,
+    12514000.0
+   ],
+   "inventory_growth": -10.924471823348226,
+   "lt_debt": 8018000.0,
+   "share_change": -0.9187414281647599,
+   "insider_buys": 0,
+   "insider_sells": 15,
+   "tier": "ext"
+  },
+  "NVG": {
+   "yahoo": "NVG",
+   "fetched": "2026-12-20T20:16:02Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 10.12,
+   "mcap": 2184112896.0,
+   "pe_ttm": 11.370787,
+   "pe_fwd": null,
+   "eps_ttm": 0.89,
+   "eps_fwd": null,
+   "sales_growth": -2.3,
+   "payout": 107.0,
+   "de": 71.118,
+   "inst_pct": 15.322,
+   "analysts": null,
+   "cash": 2707459.0,
+   "total_debt": 1932176640.0,
+   "shares": 215821433.0,
+   "pb": 0.8010131,
+   "div_yield": 9.387351778656127,
+   "ev_fcf": 37.52414417211265,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": null,
+   "perf_3m": -2.523044198674773,
+   "perf_3y": 6.892409911804309,
+   "pe_5y_avg": 36.43661150684527,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-10-31",
+     "eps": 0.266002
+    },
+    {
+     "fy_end": "2024-10-31",
+     "eps": 2.6
+    },
+    {
+     "fy_end": "2023-10-31",
+     "eps": 0.128347
+    },
+    {
+     "fy_end": "2022-10-31",
+     "eps": -4.28
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": 0.0,
+   "insider_buys": 0,
+   "insider_sells": 1,
+   "tier": "ext"
+  },
+  "BKE": {
+   "yahoo": "BKE",
+   "fetched": "2026-12-20T20:16:06Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Consumer Cyclical",
+   "price": 39.63,
+   "mcap": 2041434240.0,
+   "pe_ttm": 9.006818,
+   "pe_fwd": 9.869453,
+   "eps_ttm": 4.4,
+   "eps_fwd": 4.01542,
+   "sales_growth": 2.6,
+   "payout": 32.41,
+   "de": 83.086,
+   "inst_pct": 64.668,
+   "analysts": 1.0,
+   "cash": 304400000.0,
+   "total_debt": 434200000.0,
+   "shares": 51512344.0,
+   "pb": 3.8382568,
+   "div_yield": 3.5326772646984606,
+   "ev_fcf": 16.620539310000844,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -6.72,
+   "g_hist": -6.8975752171025135,
+   "perf_3m": -7.001088905694541,
+   "perf_3y": 8.146388252263526,
+   "pe_5y_avg": 8.88230766465162,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2026-01-31",
+     "eps": 4.14
+    },
+    {
+     "fy_end": "2025-01-31",
+     "eps": 3.89
+    },
+    {
+     "fy_end": "2024-01-31",
+     "eps": 4.4
+    },
+    {
+     "fy_end": "2023-01-31",
+     "eps": 5.13
+    }
+   ],
+   "gm_hist": [
+    48.99374727912254,
+    48.68131353736463,
+    49.0892092788688,
+    50.25345918448513
+   ],
+   "debt_q": [
+    421381000.0,
+    410869000.0,
+    383814000.0,
+    374900000.0,
+    375782000.0
+   ],
+   "inventory_growth": 15.493960542764661,
+   "lt_debt": 297937000.0,
+   "share_change": 0.7544675421197633,
+   "insider_buys": 0,
+   "insider_sells": 4,
+   "tier": "ext"
+  },
+  "GAB": {
+   "yahoo": "GAB",
+   "fetched": "2026-12-20T20:16:09Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 5.19,
+   "mcap": 1782139264.0,
+   "pe_ttm": 4.185484,
+   "pe_fwd": null,
+   "eps_ttm": 1.24,
+   "eps_fwd": null,
+   "sales_growth": 36.6,
+   "payout": 48.509997,
+   "de": 4.775,
+   "inst_pct": 14.581000999999999,
+   "analysts": null,
+   "cash": 200273.0,
+   "total_debt": 109089216.0,
+   "shares": 343379420.0,
+   "pb": 0.8737374,
+   "div_yield": 11.560693641618496,
+   "ev_fcf": 503.94066323308374,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": null,
+   "perf_3m": 1.9819460732118932,
+   "perf_3y": 42.28379856894191,
+   "pe_5y_avg": 5.6709202187696475,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.972449
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.651385
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.76345
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -0.671124
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    3745.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": 1.286282425444174,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "UPST": {
+   "yahoo": "UPST",
+   "fetched": "2026-12-20T20:16:12Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 17.97,
+   "mcap": 1777388544.0,
+   "pe_ttm": 29.459015,
+   "pe_fwd": 6.1827574,
+   "eps_ttm": 0.61,
+   "eps_fwd": 2.90647,
+   "sales_growth": 34.1,
+   "payout": 0.0,
+   "de": 238.198,
+   "inst_pct": 59.82300000000001,
+   "analysts": 14.0,
+   "cash": 463191008.0,
+   "total_debt": 2113817984.0,
+   "shares": 98908658.0,
+   "pb": 2.0028977,
+   "div_yield": 0.0,
+   "ev_fcf": 29.737106576749284,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 57.29,
+   "g_hist": null,
+   "perf_3m": -21.835582895786665,
+   "perf_3y": -56.02056034036883,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.45
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": -1.44
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": -2.87
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -1.31
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    2088313000.0,
+    2025481000.0,
+    1939213000.0,
+    1850294000.0,
+    1896305000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 1731812000.0,
+   "share_change": 4.88247953580605,
+   "insider_buys": 6,
+   "insider_sells": 15,
+   "tier": "ext"
+  },
+  "CEPU": {
+   "yahoo": "CEPU",
+   "fetched": "2026-12-20T20:16:15Z",
+   "currency": "USD",
+   "fin_currency": "ARS",
+   "sector": "Utilities",
+   "price": 11.71,
+   "mcap": 1751107968.0,
+   "pe_ttm": 5.3715596,
+   "pe_fwd": 6.964807,
+   "eps_ttm": 2.18,
+   "eps_fwd": 1.68131,
+   "sales_growth": 149.9,
+   "payout": 49.3,
+   "de": 34.346,
+   "inst_pct": 5.998,
+   "analysts": 5.0,
+   "cash": 512430473216.0,
+   "total_debt": 1063694630912.0,
+   "shares": 149539538.0,
+   "pb": 0.8966971,
+   "div_yield": 9.222886421861656,
+   "ev_fcf": 2.3223892919554783,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -8.1199996,
+   "g_hist": 39.04236814283355,
+   "perf_3m": -3.303052269780371,
+   "perf_3y": 33.03857989612029,
+   "pe_5y_avg": 0.012517078483509827,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 2306.1
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 434.2
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 2822.4
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 857.9
+    }
+   ],
+   "gm_hist": [
+    35.80600197267744,
+    39.50879637649655,
+    32.975834891025656,
+    47.40953971008119
+   ],
+   "debt_q": [
+    1063694611000.0,
+    1024854870000.0,
+    745110828000.0,
+    493025054000.0,
+    617801222000.0
+   ],
+   "inventory_growth": -44.50306559214493,
+   "lt_debt": 348936328000.0,
+   "share_change": -0.1834131696276664,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "RQI": {
+   "yahoo": "RQI",
+   "fetched": "2026-12-20T20:16:18Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 11.55,
+   "mcap": 1699215104.0,
+   "pe_ttm": 7.08589,
+   "pe_fwd": null,
+   "eps_ttm": 1.63,
+   "eps_fwd": null,
+   "sales_growth": 4.3,
+   "payout": 67.86,
+   "de": 39.433,
+   "inst_pct": 22.971000999999998,
+   "analysts": null,
+   "cash": 330982.0,
+   "total_debt": 710000000.0,
+   "shares": 147118193.0,
+   "pb": 0.8629707,
+   "div_yield": 9.35064935064935,
+   "ev_fcf": 79.1425302290844,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": null,
+   "perf_3m": 8.462928248025548,
+   "perf_3y": 21.745224378251127,
+   "pe_5y_avg": 16.606101941035607,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.345071
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.729611
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.740856
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -4.784867
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    710000000.0,
+    710000000.0,
+    710000000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 710000000.0,
+   "share_change": 0.0,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "EFC": {
+   "yahoo": "EFC",
+   "fetched": "2026-12-20T20:16:21Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Real Estate",
+   "price": 11.23,
+   "mcap": 1502643200.0,
+   "pe_ttm": 6.88957,
+   "pe_fwd": 5.852189,
+   "eps_ttm": 1.63,
+   "eps_fwd": 1.91894,
+   "sales_growth": 41.199999999999996,
+   "payout": 96.30000600000001,
+   "de": 951.702,
+   "inst_pct": 55.63,
+   "analysts": 7.0,
+   "cash": 1277876992.0,
+   "total_debt": 19348154368.0,
+   "shares": 129794640.0,
+   "pb": 0.82549244,
+   "div_yield": 13.891362422083706,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -6.0,
+   "g_hist": null,
+   "perf_3m": -2.9244729747621157,
+   "perf_3y": 26.878835562210067,
+   "pe_5y_avg": 9.071267841257951,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.19
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.36
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.89
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -1.43
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    19148587000.0,
+    18485312000.0,
+    17689060000.0,
+    16963584000.0,
+    15573737000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 16963584000.0,
+   "share_change": 24.76923414209402,
+   "insider_buys": 2,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "NAT": {
+   "yahoo": "NAT",
+   "fetched": "2026-12-20T20:16:24Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 6.8,
+   "mcap": 1439904512.0,
+   "pe_ttm": 9.315068,
+   "pe_fwd": 7.683616,
+   "eps_ttm": 0.73,
+   "eps_fwd": 0.885,
+   "sales_growth": 34.9,
+   "payout": 108.22,
+   "de": 87.065,
+   "inst_pct": 59.519999999999996,
+   "analysts": 2.0,
+   "cash": 119466000.0,
+   "total_debt": 389721984.0,
+   "shares": 211750663.0,
+   "pb": 3.216651,
+   "div_yield": 18.823529411764707,
+   "ev_fcf": 18.722403599619017,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -4.32,
+   "g_hist": -5.008574840700353,
+   "perf_3m": -9.9321249363995,
+   "perf_3y": 121.81772790816593,
+   "pe_5y_avg": 23.2307346160102,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.06
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.22
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.47
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.07
+    }
+   ],
+   "gm_hist": [
+    19.58826151050773,
+    30.346941459704585,
+    38.4950228115817,
+    16.200271114516415
+   ],
+   "debt_q": [
+    406566000.0,
+    415394000.0,
+    424144000.0,
+    433051000.0,
+    442301000.0
+   ],
+   "inventory_growth": -9.124070949797092,
+   "lt_debt": 388740000.0,
+   "share_change": 0.0,
+   "insider_buys": 1,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "BDJ": {
+   "yahoo": "BDJ",
+   "fetched": "2026-12-20T20:16:27Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 8.01,
+   "mcap": 1417326976.0,
+   "pe_ttm": 4.7678576,
+   "pe_fwd": null,
+   "eps_ttm": 1.68,
+   "eps_fwd": null,
+   "sales_growth": -19.8,
+   "payout": 44.75,
+   "de": null,
+   "inst_pct": 18.117,
+   "analysts": null,
+   "cash": 869638.0,
+   "total_debt": 0.0,
+   "shares": 176944689.0,
+   "pb": 0.78498626,
+   "div_yield": 9.238451935081148,
+   "ev_fcf": 226.275912527229,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": null,
+   "perf_3m": -0.29508715149374476,
+   "perf_3y": 54.612093019146066,
+   "pe_5y_avg": 6.045967064532583,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.57
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.88
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.81
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -0.4
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": 0.0,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "AGRO": {
+   "yahoo": "AGRO",
+   "fetched": "2026-12-20T20:16:30Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Consumer Defensive",
+   "price": 8.38,
+   "mcap": 1209087104.0,
+   "pe_ttm": 14.4482765,
+   "pe_fwd": 9.42717,
+   "eps_ttm": 0.58,
+   "eps_fwd": 0.88892,
+   "sales_growth": 96.7,
+   "payout": 51.5,
+   "de": 142.084,
+   "inst_pct": 10.639,
+   "analysts": 9.0,
+   "cash": 651891968.0,
+   "total_debt": 2782500096.0,
+   "shares": 144282466.0,
+   "pb": 0.66407794,
+   "div_yield": 2.863961813842482,
+   "ev_fcf": 49.939679036055765,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -18.65,
+   "g_hist": null,
+   "perf_3m": -16.259208129017967,
+   "perf_3y": -18.873093354504157,
+   "pe_5y_avg": 7.539762137622503,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": -0.082
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.896
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 2.105
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.979
+    }
+   ],
+   "gm_hist": [
+    24.603742713978935,
+    28.628217527472057,
+    31.98062009237253,
+    34.54898777494502
+   ],
+   "debt_q": [
+    2782500000.0,
+    2334686000.0,
+    2205968000.0,
+    1949611000.0,
+    1605046000.0
+   ],
+   "inventory_growth": 7.466988528131724,
+   "lt_debt": 1379921000.0,
+   "share_change": 42.500153692348874,
+   "insider_buys": 1,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "TK": {
+   "yahoo": "TK",
+   "fetched": "2026-12-20T20:16:33Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 13.37,
+   "mcap": 1172433536.0,
+   "pe_ttm": 6.247663,
+   "pe_fwd": 31.093023,
+   "eps_ttm": 2.14,
+   "eps_fwd": 0.43,
+   "sales_growth": 43.5,
+   "payout": 0.0,
+   "de": 1.542,
+   "inst_pct": 55.332,
+   "analysts": 1.0,
+   "cash": 1267991040.0,
+   "total_debt": 37496000.0,
+   "shares": 87691370.0,
+   "pb": 1.541388,
+   "div_yield": 0.0,
+   "ev_fcf": 11.752981741588265,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": 14.135729001614505,
+   "perf_3m": -6.175439399585391,
+   "perf_3y": 164.43535881881505,
+   "pe_5y_avg": 4.717180679095233,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.13
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.42
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.54
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.76
+    }
+   ],
+   "gm_hist": [
+    27.53012048192771,
+    32.27346698635009,
+    39.634259970306665,
+    24.620898953439134
+   ],
+   "debt_q": [
+    46377000.0,
+    53018000.0
+   ],
+   "inventory_growth": -36.05348988910633,
+   "lt_debt": null,
+   "share_change": 2.3755093269622662,
+   "insider_buys": 0,
+   "insider_sells": 5,
+   "tier": "ext"
+  },
+  "NVGS": {
+   "yahoo": "NVGS",
+   "fetched": "2026-12-20T20:16:36Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 19.6,
+   "mcap": 1170858752.0,
+   "pe_ttm": 6.644068,
+   "pe_fwd": 10.74367,
+   "eps_ttm": 2.95,
+   "eps_fwd": 1.82433,
+   "sales_growth": 1.3,
+   "payout": 9.62,
+   "de": 57.693,
+   "inst_pct": 46.153,
+   "analysts": 6.0,
+   "cash": 221084000.0,
+   "total_debt": 768038016.0,
+   "shares": 59737689.0,
+   "pb": 0.91777486,
+   "div_yield": 1.6326530612244896,
+   "ev_fcf": 12.842937254597617,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -4.79,
+   "g_hist": 28.6735890232801,
+   "perf_3m": -15.120691883926652,
+   "perf_3y": 40.23547884761223,
+   "pe_5y_avg": 13.350187716107811,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.47
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.19
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.1
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.69
+    }
+   ],
+   "gm_hist": [
+    31.33172391351384,
+    32.95975322890031,
+    30.96087606243997,
+    18.76688504660273
+   ],
+   "debt_q": [
+    768038000.0,
+    926056000.0,
+    902966000.0,
+    903048000.0,
+    936384000.0
+   ],
+   "inventory_growth": 12.070971495055272,
+   "lt_debt": 732143000.0,
+   "share_change": -5.976000800488224,
+   "insider_buys": 0,
+   "insider_sells": 2,
+   "tier": "ext"
+  },
+  "LOMA": {
+   "yahoo": "LOMA",
+   "fetched": "2026-12-20T20:16:39Z",
+   "currency": "USD",
+   "fin_currency": "ARS",
+   "sector": "Basic Materials",
+   "price": 9.72,
+   "mcap": 1137337344.0,
+   "pe_ttm": 20.680851,
+   "pe_fwd": 12.4196615,
+   "eps_ttm": 0.47,
+   "eps_fwd": 0.78263,
+   "sales_growth": -3.2,
+   "payout": 0.0,
+   "de": 21.299,
+   "inst_pct": 19.774,
+   "analysts": 4.0,
+   "cash": 71611252736.0,
+   "total_debt": 295216349184.0,
+   "shares": 117010005.0,
+   "pb": 1.24679,
+   "div_yield": 0.0,
+   "ev_fcf": 7.5362781653028685,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 35.63,
+   "g_hist": 21.63461169593579,
+   "perf_3m": 5.652179005916813,
+   "perf_3y": 37.09450011056703,
+   "pe_5y_avg": 0.03778817595981816,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 202.102
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1733.857
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 252.9475
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 112.305
+    }
+   ],
+   "gm_hist": [
+    21.814601032581788,
+    26.74294442579014,
+    25.086942514941363,
+    27.00472719567427
+   ],
+   "debt_q": [
+    295217000000.0,
+    305889000000.0,
+    308965624000.0,
+    303400246000.0,
+    400304000000.0
+   ],
+   "inventory_growth": 10.837929335040176,
+   "lt_debt": 163635149000.0,
+   "share_change": 0.0,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "BKV": {
+   "yahoo": "BKV",
+   "fetched": "2026-12-20T20:16:43Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 10.66,
+   "mcap": 1130080640.0,
+   "pe_ttm": 4.8235292,
+   "pe_fwd": 4.5054946,
+   "eps_ttm": 2.21,
+   "eps_fwd": 2.366,
+   "sales_growth": 37.5,
+   "payout": 0.0,
+   "de": 83.416,
+   "inst_pct": 49.863997,
+   "analysts": 11.0,
+   "cash": 619558016.0,
+   "total_debt": 2019616000.0,
+   "shares": 106011321.0,
+   "pb": 0.51156545,
+   "div_yield": 0.0,
+   "ev_fcf": null,
+   "fcf_negative": true,
+   "g_lt": null,
+   "g_1y": 106.92999999999999,
+   "g_hist": -35.44454250707864,
+   "perf_3m": -50.04686142835206,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 2.05
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": -1.94
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.468709
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 7.62
+    }
+   ],
+   "gm_hist": [
+    37.38880914471488,
+    23.3321866559515,
+    44.20824697811073,
+    122.94876529865837
+   ],
+   "debt_q": [
+    2006454000.0,
+    1249841000.0,
+    1266300000.0,
+    1138111000.0,
+    486559000.0
+   ],
+   "inventory_growth": -0.4520615996025823,
+   "lt_debt": 937724000.0,
+   "share_change": 14.795085243987227,
+   "insider_buys": 2,
+   "insider_sells": 7,
+   "tier": "ext"
+  },
+  "FLNG": {
+   "yahoo": "FLNG",
+   "fetched": "2026-12-20T20:16:46Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 20.89,
+   "mcap": 1129989760.0,
+   "pe_ttm": 8.92735,
+   "pe_fwd": 10.839278,
+   "eps_ttm": 2.34,
+   "eps_fwd": 1.92725,
+   "sales_growth": 13.700000000000001,
+   "payout": 126.05001,
+   "de": 250.619,
+   "inst_pct": 32.618,
+   "analysts": 4.0,
+   "cash": 370775008.0,
+   "total_debt": 1766224000.0,
+   "shares": 54092376.0,
+   "pb": 1.6033463,
+   "div_yield": 14.360938247965532,
+   "ev_fcf": 17.554547134939416,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -15.52,
+   "g_hist": -26.741617865655243,
+   "perf_3m": -29.920616964054446,
+   "perf_3y": 4.08808256129245,
+   "pe_5y_avg": 9.79764119781642,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 1.38
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 2.18
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 2.22
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 3.51
+    }
+   ],
+   "gm_hist": [
+    52.86261243768644,
+    58.25216290771126,
+    61.35053986017002,
+    60.290816487840495
+   ],
+   "debt_q": [
+    1766224000.0,
+    1793668000.0,
+    1820952000.0,
+    1848207000.0,
+    1874554000.0
+   ],
+   "inventory_growth": 86.65008291873963,
+   "lt_debt": 1738578000.0,
+   "share_change": 0.008519486328228965,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "GOLD": {
+   "yahoo": "GOLD",
+   "fetched": "2026-12-20T20:16:49Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 37.71,
+   "mcap": 1099523584.0,
+   "pe_ttm": 12.654362,
+   "pe_fwd": 10.10992,
+   "eps_ttm": 2.98,
+   "eps_fwd": 3.73,
+   "sales_growth": -11.3,
+   "payout": 26.939999999999998,
+   "de": 126.026,
+   "inst_pct": 61.709,
+   "analysts": 5.0,
+   "cash": 126819000.0,
+   "total_debt": 1145127936.0,
+   "shares": 29157347.0,
+   "pb": 1.3063359,
+   "div_yield": 2.1214531954388756,
+   "ev_fcf": null,
+   "fcf_negative": true,
+   "g_lt": null,
+   "g_1y": 27.57,
+   "g_hist": -21.9021229799764,
+   "perf_3m": -10.937141872791777,
+   "perf_3y": 38.21464449274319,
+   "pe_5y_avg": 14.60535077339612,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2026-06-30",
+     "eps": 3.02
+    },
+    {
+     "fy_end": "2025-06-30",
+     "eps": 0.71
+    },
+    {
+     "fy_end": "2024-06-30",
+     "eps": 2.84
+    },
+    {
+     "fy_end": "2023-06-30",
+     "eps": 6.34
+    }
+   ],
+   "gm_hist": [
+    1.776101343415143,
+    1.9211532530426882,
+    1.7863109943160347,
+    3.1730691264505775
+   ],
+   "debt_q": [
+    315095000.0,
+    93455000.0,
+    715049000.0,
+    811921000.0,
+    674561000.0
+   ],
+   "inventory_growth": 84.46963569081196,
+   "lt_debt": 206000.0,
+   "share_change": 18.190010903680797,
+   "insider_buys": 4,
+   "insider_sells": 7,
+   "tier": "ext"
+  },
+  "AFYA": {
+   "yahoo": "AFYA",
+   "fetched": "2026-12-20T20:16:52Z",
+   "currency": "USD",
+   "fin_currency": "BRL",
+   "sector": "Consumer Defensive",
+   "price": 11.72,
+   "mcap": 1036140864.0,
+   "pe_ttm": 6.894118,
+   "pe_fwd": 5.9038515,
+   "eps_ttm": 1.7,
+   "eps_fwd": 1.9851449,
+   "sales_growth": 6.1,
+   "payout": 40.42,
+   "de": 63.11,
+   "inst_pct": 21.3,
+   "analysts": 8.0,
+   "cash": 1288877056.0,
+   "total_debt": 3216928000.0,
+   "shares": 49833785.0,
+   "pb": 1.0911769,
+   "div_yield": 5.631399317406143,
+   "ev_fcf": 7.81754458504022,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 9.58,
+   "g_hist": 25.99210498948732,
+   "perf_3m": -2.657804782708395,
+   "perf_3y": -43.4680240621675,
+   "pe_5y_avg": 3.0991208739436056,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 8.24
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 6.93
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 4.27
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 4.12
+    }
+   ],
+   "gm_hist": [
+    64.46295968225076,
+    63.21180487778305,
+    61.41006351722045,
+    63.09441975872638
+   ],
+   "debt_q": [
+    3216928000.0,
+    3118187000.0,
+    3201587000.0,
+    3120013000.0,
+    2974572000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 1993599000.0,
+   "share_change": -0.442698553062848,
+   "insider_buys": 0,
+   "insider_sells": 4,
+   "tier": "ext"
+  },
+  "OCSL": {
+   "yahoo": "OCSL",
+   "fetched": "2026-12-20T20:16:54Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 11.01,
+   "mcap": 969821568.0,
+   "pe_ttm": 23.934782,
+   "pe_fwd": 8.001453,
+   "eps_ttm": 0.46,
+   "eps_fwd": 1.376,
+   "sales_growth": -11.799999999999999,
+   "payout": 319.57002,
+   "de": 102.152,
+   "inst_pct": 52.434999999999995,
+   "analysts": 5.0,
+   "cash": 45137000.0,
+   "total_debt": 1406240000.0,
+   "shares": 88085523.0,
+   "pb": 0.7045047,
+   "div_yield": 11.625794732061763,
+   "ev_fcf": 26.747924358139198,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 4.5100003,
+   "g_hist": -34.40711358886111,
+   "perf_3m": -4.856599501834824,
+   "perf_3y": -22.376625678382943,
+   "pe_5y_avg": 19.88123804909366,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2026-09-30",
+     "eps": 0.46
+    },
+    {
+     "fy_end": "2025-09-30",
+     "eps": 0.39
+    },
+    {
+     "fy_end": "2024-09-30",
+     "eps": 0.72
+    },
+    {
+     "fy_end": "2023-09-30",
+     "eps": 1.63
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    1384588000.0,
+    1438842000.0,
+    1481650000.0,
+    1610022000.0,
+    1486880000.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 1384588000.0,
+   "share_change": 0.0,
+   "insider_buys": 1,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "SWBI": {
+   "yahoo": "SWBI",
+   "fetched": "2026-12-20T20:16:57Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Industrials",
+   "price": 17.49,
+   "mcap": 944264640.0,
+   "pe_ttm": 28.67213,
+   "pe_fwd": 26.104477,
+   "eps_ttm": 0.61,
+   "eps_fwd": 0.67,
+   "sales_growth": 21.8,
+   "payout": 89.66,
+   "de": 28.177,
+   "inst_pct": 58.224,
+   "analysts": 2.0,
+   "cash": 29131000.0,
+   "total_debt": 143070000.0,
+   "shares": 53988830.0,
+   "pb": 1.8596492,
+   "div_yield": 2.9731275014293885,
+   "ev_fcf": null,
+   "fcf_negative": true,
+   "g_lt": null,
+   "g_1y": -2.9000001,
+   "g_hist": -19.973966805842235,
+   "perf_3m": 25.383912983552335,
+   "perf_3y": 46.63954921013185,
+   "pe_5y_avg": 24.013462546068403,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2026-04-30",
+     "eps": 0.41
+    },
+    {
+     "fy_end": "2025-04-30",
+     "eps": 0.3
+    },
+    {
+     "fy_end": "2024-04-30",
+     "eps": 0.89
+    },
+    {
+     "fy_end": "2023-04-30",
+     "eps": 0.8
+    }
+   ],
+   "gm_hist": [
+    26.936021151294753,
+    26.794491226369978,
+    29.504155212538237,
+    32.246130347507105
+   ],
+   "debt_q": [
+    72757000.0,
+    53142000.0,
+    108520000.0,
+    123575000.0,
+    129362000.0
+   ],
+   "inventory_growth": -17.693847450484622,
+   "lt_debt": 19121000.0,
+   "share_change": 1.1210963971472143,
+   "insider_buys": 0,
+   "insider_sells": 1,
+   "tier": "ext"
+  },
+  "SB": {
+   "yahoo": "SB",
+   "fetched": "2026-12-20T20:17:00Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Industrials",
+   "price": 8.21,
+   "mcap": 934615680.0,
+   "pe_ttm": 8.128713,
+   "pe_fwd": 9.224719,
+   "eps_ttm": 1.01,
+   "eps_fwd": 0.89,
+   "sales_growth": 24.6,
+   "payout": 23.979999,
+   "de": 56.647,
+   "inst_pct": 40.296,
+   "analysts": 3.0,
+   "cash": 309511008.0,
+   "total_debt": 559233984.0,
+   "shares": 113838699.0,
+   "pb": 0.94672513,
+   "div_yield": 4.38489646772229,
+   "ev_fcf": 196.30858194173953,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": -18.35,
+   "g_hist": -39.578136497325,
+   "perf_3m": -2.7287072947065782,
+   "perf_3y": 135.71691574726748,
+   "pe_5y_avg": 6.733598957820966,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.3
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.83
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.61
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 1.36
+    }
+   ],
+   "gm_hist": [
+    35.925900405096165,
+    45.56370740460224,
+    41.98473282442748,
+    60.05410073259026
+   ],
+   "debt_q": [
+    559234000.0,
+    511448000.0,
+    543998000.0,
+    540143000.0,
+    516276000.0
+   ],
+   "inventory_growth": 27.696029026405977,
+   "lt_debt": 497772000.0,
+   "share_change": -2.8774080056761075,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "NXP": {
+   "yahoo": "NXP",
+   "fetched": "2026-12-20T20:17:03Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 12.67,
+   "mcap": 810197440.0,
+   "pe_ttm": 22.625,
+   "pe_fwd": null,
+   "eps_ttm": 0.56,
+   "eps_fwd": null,
+   "sales_growth": 16.0,
+   "payout": 113.78999999999999,
+   "de": null,
+   "inst_pct": 21.343,
+   "analysts": null,
+   "cash": 5878060.0,
+   "total_debt": 0.0,
+   "shares": 63946129.0,
+   "pb": 0.94885045,
+   "div_yield": 5.05130228887135,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": null,
+   "perf_3m": -4.481644391921346,
+   "perf_3y": -2.1463785207031183,
+   "pe_5y_avg": 36.87286619949846,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2026-03-31",
+     "eps": 0.55761
+    },
+    {
+     "fy_end": "2025-03-31",
+     "eps": 0.199977
+    },
+    {
+     "fy_end": "2024-03-31",
+     "eps": 0.656923
+    },
+    {
+     "fy_end": "2023-03-31",
+     "eps": -0.006395
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": 23.026456834811793,
+   "insider_buys": 1,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "GPRK": {
+   "yahoo": "GPRK",
+   "fetched": "2026-12-20T20:17:07Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Energy",
+   "price": 7.55,
+   "mcap": 808290368.0,
+   "pe_ttm": 5.9920635,
+   "pe_fwd": 4.934641,
+   "eps_ttm": 1.26,
+   "eps_fwd": 1.53,
+   "sales_growth": null,
+   "payout": 8.42,
+   "de": null,
+   "inst_pct": 26.938000000000002,
+   "analysts": 3.0,
+   "cash": null,
+   "total_debt": null,
+   "shares": 107058329.0,
+   "pb": 1.5881363,
+   "div_yield": 1.1920529801324502,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": -36.72520027980447,
+   "perf_3m": -27.75119302833946,
+   "perf_3y": -1.5183718780197308,
+   "pe_5y_avg": 5.014339850556822,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.95
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 1.81
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 1.94
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 3.75
+    }
+   ],
+   "gm_hist": [
+    47.56557120754977,
+    55.406166110302365,
+    53.311217578060464,
+    56.50913366216359
+   ],
+   "debt_q": [
+    640000000.0,
+    660135000.0,
+    633308000.0,
+    579542000.0,
+    596870000.0
+   ],
+   "inventory_growth": 17.147724046560043,
+   "lt_debt": 535080000.0,
+   "share_change": 0.897434824208343,
+   "insider_buys": 1,
+   "insider_sells": 2,
+   "tier": "ext"
+  },
+  "HSHP": {
+   "yahoo": "HSHP",
+   "fetched": "2026-12-20T20:17:10Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Industrials",
+   "price": 16.48,
+   "mcap": 777361600.0,
+   "pe_ttm": 10.110429,
+   "pe_fwd": null,
+   "eps_ttm": 1.63,
+   "eps_fwd": null,
+   "sales_growth": 65.2,
+   "payout": 100.61,
+   "de": 409.013,
+   "inst_pct": 57.172999999999995,
+   "analysts": 1.0,
+   "cash": 39700000.0,
+   "total_debt": 671600000.0,
+   "shares": 47170000.0,
+   "pb": 4.742446,
+   "div_yield": 14.563106796116504,
+   "ev_fcf": 16.9775561577838,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": null,
+   "perf_3m": -0.9266058454254988,
+   "perf_3y": 206.37720113185873,
+   "pe_5y_avg": 54.62708701515755,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.38
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.48
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.04
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -0.06
+    }
+   ],
+   "gm_hist": [
+    55.420773313116,
+    58.009708737864074,
+    50.13623978201635,
+    null
+   ],
+   "debt_q": [
+    671600000.0,
+    677500000.0,
+    683200000.0,
+    689200000.0,
+    695400000.0
+   ],
+   "inventory_growth": 13.33333333333333,
+   "lt_debt": 665600000.0,
+   "share_change": 6.264236902050113,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "AEBI": {
+   "yahoo": "AEBI",
+   "fetched": "2026-12-20T20:17:13Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Industrials",
+   "price": 8.77,
+   "mcap": 680331904.0,
+   "pe_ttm": 20.39535,
+   "pe_fwd": 7.474454,
+   "eps_ttm": 0.43,
+   "eps_fwd": 1.17333,
+   "sales_growth": 4.6,
+   "payout": 23.26,
+   "de": 90.051,
+   "inst_pct": 41.107,
+   "analysts": 4.0,
+   "cash": 86969000.0,
+   "total_debt": 754323008.0,
+   "shares": 77574895.0,
+   "pb": 0.8088914,
+   "div_yield": 1.1402508551881414,
+   "ev_fcf": 31.99581537229597,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 103.47,
+   "g_hist": null,
+   "perf_3m": -16.9135314576199,
+   "perf_3y": null,
+   "pe_5y_avg": null,
+   "pe_avg_years": 1,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.17
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.39539
+    }
+   ],
+   "gm_hist": [
+    19.91674445263244,
+    21.0171111589951,
+    20.348335716226913
+   ],
+   "debt_q": [
+    754323000.0,
+    786573000.0,
+    792026000.0,
+    758215000.0,
+    813825000.0
+   ],
+   "inventory_growth": 49.70807998305957,
+   "lt_debt": 548050000.0,
+   "share_change": -0.7740138761926252,
+   "insider_buys": 1,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "MG": {
+   "yahoo": "MG",
+   "fetched": "2026-12-20T20:17:16Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Industrials",
+   "price": 20.3,
+   "mcap": 646901568.0,
+   "pe_ttm": 32.22222,
+   "pe_fwd": 17.20339,
+   "eps_ttm": 0.63,
+   "eps_fwd": 1.18,
+   "sales_growth": 4.6,
+   "payout": 0.0,
+   "de": 99.848,
+   "inst_pct": 61.33,
+   "analysts": 1.0,
+   "cash": 18987000.0,
+   "total_debt": 248024992.0,
+   "shares": 31867074.0,
+   "pb": 2.6059048,
+   "div_yield": 0.0,
+   "ev_fcf": 22.722804361709677,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 20.41,
+   "g_hist": 36.15038015101197,
+   "perf_3m": -3.6087381203921076,
+   "perf_3y": 177.3223874454251,
+   "pe_5y_avg": 20.8147047222214,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.53
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.6
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": -0.58
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.21
+    }
+   ],
+   "gm_hist": [
+    28.246439344552115,
+    26.33805712406118,
+    26.12445834213358,
+    28.830489414044486
+   ],
+   "debt_q": [
+    214315000.0,
+    210605000.0,
+    216702000.0,
+    213239000.0,
+    234368000.0
+   ],
+   "inventory_growth": -3.33448394891267,
+   "lt_debt": 165143000.0,
+   "share_change": 1.7963633138909252,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "ABX": {
+   "yahoo": "ABX",
+   "fetched": "2026-12-20T20:17:19Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 6.56,
+   "mcap": 641118208.0,
+   "pe_ttm": 18.222221,
+   "pe_fwd": 5.5593224,
+   "eps_ttm": 0.36,
+   "eps_fwd": 1.18,
+   "sales_growth": 22.1,
+   "payout": 74.07000000000001,
+   "de": 91.54,
+   "inst_pct": 32.31,
+   "analysts": 5.0,
+   "cash": 104031616.0,
+   "total_debt": 416871712.0,
+   "shares": 97731434.0,
+   "pb": 1.4233022,
+   "div_yield": 3.353658536585366,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 10.8,
+   "g_hist": -16.973349979294163,
+   "perf_3m": -15.736316669798589,
+   "perf_3y": -27.53305816511421,
+   "pe_5y_avg": 31.551374085405154,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.36
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": -0.34
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.16
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": 0.628999
+    }
+   ],
+   "gm_hist": [
+    87.73239074720169,
+    89.83975309770167,
+    90.22554943867115,
+    86.8391824474155
+   ],
+   "debt_q": [
+    344307506.0,
+    341314896.0,
+    411176419.0,
+    414477837.0,
+    362421458.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 289894591.0,
+   "share_change": 1.8714574154932162,
+   "insider_buys": 0,
+   "insider_sells": 14,
+   "tier": "ext"
+  },
+  "GOOS": {
+   "yahoo": "GOOS",
+   "fetched": "2026-12-20T20:17:22Z",
+   "currency": "USD",
+   "fin_currency": "CAD",
+   "sector": "Consumer Cyclical",
+   "price": 6.66,
+   "mcap": 627604096.0,
+   "pe_ttm": 16.65,
+   "pe_fwd": 8.576284,
+   "eps_ttm": 0.4,
+   "eps_fwd": 0.77656,
+   "sales_growth": 5.8999999999999995,
+   "payout": 0.0,
+   "de": 183.584,
+   "inst_pct": 53.08500000000001,
+   "analysts": 8.0,
+   "cash": 87100000.0,
+   "total_debt": 867800000.0,
+   "shares": 43230772.0,
+   "pb": 1.9665437,
+   "div_yield": 0.0,
+   "ev_fcf": 7.874529658213892,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": 5.21,
+   "g_hist": -30.663872564936522,
+   "perf_3m": -14.395891159286101,
+   "perf_3y": -43.79747145133774,
+   "pe_5y_avg": 26.236993906145802,
+   "pe_avg_years": 4,
+   "eps_history": [
+    {
+     "fy_end": "2026-03-31",
+     "eps": 0.23
+    },
+    {
+     "fy_end": "2025-03-31",
+     "eps": 0.97
+    },
+    {
+     "fy_end": "2024-03-31",
+     "eps": 0.57
+    },
+    {
+     "fy_end": "2023-03-31",
+     "eps": 0.69
+    }
+   ],
+   "gm_hist": [
+    69.7225494045282,
+    69.9421536636013,
+    68.78092667566352,
+    66.98438783894824
+   ],
+   "debt_q": [
+    867800000.0,
+    833400000.0,
+    785200000.0,
+    753500000.0,
+    794100000.0
+   ],
+   "inventory_growth": 0.5989583333333437,
+   "lt_debt": 406400000.0,
+   "share_change": 0.3180427481466852,
+   "insider_buys": 74,
+   "insider_sells": 0,
+   "tier": "ext"
+  },
+  "ETY": {
+   "yahoo": "ETY",
+   "fetched": "2026-12-20T20:17:25Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 13.0,
+   "mcap": null,
+   "pe_ttm": 4.676259,
+   "pe_fwd": null,
+   "eps_ttm": 2.78,
+   "eps_fwd": null,
+   "sales_growth": 2.1,
+   "payout": 42.82,
+   "de": null,
+   "inst_pct": 24.51,
+   "analysts": null,
+   "cash": null,
+   "total_debt": 0.0,
+   "shares": null,
+   "pb": 0.83418894,
+   "div_yield": 10.076923076923078,
+   "ev_fcf": null,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": null,
+   "perf_3m": -5.252003895990431,
+   "perf_3y": 36.27081002003951,
+   "pe_5y_avg": 5.651345149694723,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-10-31",
+     "eps": 1.93
+    },
+    {
+     "fy_end": "2024-10-31",
+     "eps": 4.346019
+    },
+    {
+     "fy_end": "2023-10-31",
+     "eps": 1.266
+    },
+    {
+     "fy_end": "2022-10-31",
+     "eps": -1.889
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [],
+   "inventory_growth": null,
+   "lt_debt": null,
+   "share_change": 1.179537635220096,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
+  },
+  "BHK": {
+   "yahoo": "BHK",
+   "fetched": "2026-12-20T20:17:28Z",
+   "currency": "USD",
+   "fin_currency": "USD",
+   "sector": "Financial Services",
+   "price": 8.16,
+   "mcap": null,
+   "pe_ttm": 19.428572,
+   "pe_fwd": null,
+   "eps_ttm": 0.42,
+   "eps_fwd": null,
+   "sales_growth": 17.299999999999997,
+   "payout": 211.60002000000003,
+   "de": 48.974,
+   "inst_pct": 41.537,
+   "analysts": null,
+   "cash": 407822.0,
+   "total_debt": 352619392.0,
+   "shares": null,
+   "pb": 0.8185375,
+   "div_yield": 11.029411764705882,
+   "ev_fcf": 80.84259171968102,
+   "fcf_negative": false,
+   "g_lt": null,
+   "g_1y": null,
+   "g_hist": null,
+   "perf_3m": 2.284521839005027,
+   "perf_3y": -1.9303144738283873,
+   "pe_5y_avg": 23.4102973688602,
+   "pe_avg_years": 3,
+   "eps_history": [
+    {
+     "fy_end": "2025-12-31",
+     "eps": 0.693054
+    },
+    {
+     "fy_end": "2024-12-31",
+     "eps": 0.175126
+    },
+    {
+     "fy_end": "2023-12-31",
+     "eps": 0.994272
+    },
+    {
+     "fy_end": "2022-12-31",
+     "eps": -3.658182
+    }
+   ],
+   "gm_hist": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "debt_q": [
+    349163482.0,
+    345477248.0,
+    232844045.0
+   ],
+   "inventory_growth": null,
+   "lt_debt": 345477248.0,
+   "share_change": 29.837263488254663,
+   "insider_buys": null,
+   "insider_sells": null,
+   "tier": "ext"
   }
  },
  "errors": {},
@@ -2644,5 +8154,9 @@
   "DELL": "HTTP 402",
   "ARM": "HTTP 402",
   "KLAC": "HTTP 402"
+ },
+ "benchmark": {
+  "symbol": "SPY",
+  "price": 727.39
  }
 }

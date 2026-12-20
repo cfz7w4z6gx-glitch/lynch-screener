@@ -54,13 +54,13 @@
   "cash_pct": 51.74463333333333,
   "invested_pct": 48.25536666666667,
   "return_pct": 2.842170943040401e-14,
-  "bench_return_pct": null,
-  "excess_pct": null,
+  "bench_return_pct": 0.0,
+  "excess_pct": 2.842170943040401e-14,
   "drawdown_pct": 0.0,
   "n_positions": 6,
   "drawdown_alarm": false,
   "target_weight_pct": 8.333333333333334,
-  "n_candidates": 2
+  "n_candidates": 6
  },
  "positions": [
   {
@@ -86,6 +86,7 @@
    "story_status": "offen",
    "story_note": "",
    "flags": [
+    "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Quellen weit auseinander: 23.9 bis 35.9 % p.a.",
     "Free Cashflow negativ"
@@ -116,6 +117,7 @@
    "flags": [
     "1J FY27→FY28 +55 %; Management: >$30 EPS FY28; Bandbreite = Definitionsunterschied (3J inkl. lfd. GJ vs. 2J ab FY27)",
     "Trailing-KGV 42 vs. Forward 13: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
+    "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
     "Quellen weit auseinander: 28.9 bis 44.8 % p.a."
    ]
   },
@@ -196,6 +198,7 @@
    "story_note": "",
    "flags": [
     "Keine 3J-Rate verfügbar: 2J-CAGR FY27e-FY28e (ca. 64 %)",
+    "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Quellen weit auseinander: 24.8 bis 37.2 % p.a."
    ]
@@ -224,6 +227,7 @@
    "story_note": "",
    "flags": [
     "Reihe folgt Managementziel $21 EPS FY2030; FCF negativ",
+    "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
     "Quellen weit auseinander: 26.2 bis 38.0 % p.a.",
     "Free Cashflow negativ"
    ]
@@ -255,6 +259,36 @@
  ],
  "proposals": [
   {
+   "action": "REVIEW",
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "shares": 0,
+   "price": 141.22,
+   "value": 0.0,
+   "rule": "R5",
+   "reason": "Bruttomarge -3.9 PP: Wettbewerb prüfen",
+   "category": "fast_grower",
+   "row_label": "Sehr günstig",
+   "peg": 0.2740201836675442,
+   "growth": 31.004099356080616,
+   "sector": "Technology"
+  },
+  {
+   "action": "REVIEW",
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "shares": 0,
+   "price": 120.46,
+   "value": 0.0,
+   "rule": "R5",
+   "reason": "Bruttomarge -4.7 PP: Wettbewerb prüfen",
+   "category": "fast_grower",
+   "row_label": "Sehr günstig",
+   "peg": 0.3457543302180685,
+   "growth": 32.1,
+   "sector": "Technology"
+  },
+  {
    "action": "STORY",
    "ticker": "UNH",
    "name": "UnitedHealth",
@@ -268,11 +302,29 @@
    "peg": 0.9798350932730356,
    "growth": 14.988871189478314,
    "sector": "Healthcare"
+  },
+  {
+   "action": "BUY",
+   "ticker": "AFYA",
+   "name": "Afya Limited",
+   "shares": 213,
+   "price": 11.72,
+   "value": 2496.36,
+   "rule": "B1",
+   "reason": "Stalwart, Sehr günstig (PEG 0.33), Wachstum 17.8 % (10–26), 8✓ 1✗, Daten B",
+   "category": "stalwart",
+   "row_label": "Sehr günstig",
+   "peg": 0.3319371457913314,
+   "growth": 17.78605249474366,
+   "sector": "Consumer Defensive"
   }
  ],
  "skipped_candidates": [
   "MSFT",
-  "AMD"
+  "AMD",
+  "EDU",
+  "VIST",
+  "DLO"
  ],
  "nav": [
   {
@@ -281,9 +333,9 @@
    "cash": 15523.39,
    "invested": 14476.61,
    "n_positions": 6.0,
-   "bench_price": null,
+   "bench_price": 727.39,
    "port_idx": 100.0,
-   "bench_idx": null,
+   "bench_idx": 100.0,
    "drawdown_pct": 0.0
   }
  ],
