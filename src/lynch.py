@@ -13,6 +13,9 @@ import csv, datetime as dt, json, math, statistics
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from universe import load_universe
 GROWTH_CATS = ("slow_grower", "stalwart", "fast_grower")
 CAT_LABEL = {"slow_grower": "Slow Grower", "stalwart": "Stalwart", "fast_grower": "Fast Grower",
              "cyclical": "Cyclical", "turnaround": "Turnaround", "asset_play": "Asset Play"}
@@ -69,8 +72,14 @@ def growth(r, ref=None):
             parts.append(f"(Konsens-Datei {r.get('ov_asof')} veraltet, ignoriert)")
     if pts:
         kind = "fmp+datei" if ok(r.get("g_fmp")) and len(pts) == 2 else "fmp" if ok(r.get("g_fmp")) else "datei"
+    elif ok(r.get("g_lt")):
+        pts, vals, parts, kind = [r["g_lt"]], [r["g_lt"]], ["Konsens langfristig (+5y)"], "lt"
+    elif ok(r.get("g_hist")) and ok(r.get("g_1y")):
+        # Lynch-nah für Nebenwerte ohne Mehrjahreskonsens: Wachstumsbilanz der Vergangenheit und Konsens fürs nächste GJ
+        pts, vals, kind = [(r["g_hist"] + r["g_1y"]) / 2], [r["g_hist"], r["g_1y"]], "hist+1y"
+        parts = ["EPS-Historie (bis 3 Intervalle) + Konsens nächstes GJ"]
     else:
-        for k, label, kd in (("g_lt", "Konsens langfristig (+5y)", "lt"), ("g_1y", "Konsens nächstes GJ (Ersatz)", "1y"), ("g_hist", "historisch (EPS-CAGR)", "hist")):
+        for k, label, kd in (("g_1y", "Konsens nächstes GJ (Ersatz)", "1y"), ("g_hist", "historisch (EPS-CAGR)", "hist")):
             if ok(r.get(k)):
                 pts, vals, parts, kind = [r[k]], [r[k]], [label], kd
                 break
@@ -93,6 +102,21 @@ def auto_category(g, override=None):
     return "slow_grower" if g < 8 else "stalwart" if g < 18 else "fast_grower"
 
 
+def eps_track(r):
+    """Gewinnhistorie aus den Jahresabschlüssen (yfinance liefert meist 4 Jahre): {status, declines, negatives, n, years} oder None.
+
+    pass = Gewinn steigt jedes Jahr (Rückgang < 3 % zählt nicht), neutral = ein Rückgang, fail = ≥ 2 Rückgänge oder Verlustjahr.
+    """
+    hist = [h["eps"] for h in (r.get("eps_history") or []) if ok(h.get("eps"))]
+    if len(hist) < 3:
+        return None
+    chrono = hist[::-1]                       # alt -> neu
+    declines = sum(1 for a, b in zip(chrono, chrono[1:]) if b < a - 0.03 * abs(a))
+    negatives = sum(1 for e in chrono if e <= 0)
+    status = "fail" if negatives or declines >= 2 else "neutral" if declines == 1 else "pass"
+    return {"status": status, "declines": declines, "negatives": negatives, "n": len(chrono), "years": len(chrono) - 1}
+
+
 def quality(r, gi, ref):
     """Datenqualität A/B/C aus Quellenzahl, Frische, Analystenzahl, Spannenbreite."""
     pts, why = 0, []
@@ -109,6 +133,25 @@ def quality(r, gi, ref):
         pts += 1; why.append(f"{int(an)} Analysten")
     else:
         why.append(f"{int(an)} Analysten" if an else "Analystenzahl unbekannt")
+    if gi["kind"] == "hist+1y":
+        # Nebenwerte: kein Mehrjahres-Analystenkonsens. Zwei Quellen, Mindestabdeckung, stetige Historie, enge Spanne. Maximal B.
+        pts = 1
+        why = ["Historie + Konsens nächstes GJ"]
+        if an >= 3:
+            pts += 1; why.append(f"{int(an)} Analysten")
+        else:
+            why.append("weniger als 3 Analysten")
+        trk = eps_track(r)
+        if trk and trk["status"] == "pass":
+            pts += 1; why.append("stetige EPS-Historie")
+        elif trk:
+            why.append(f"EPS-Historie {trk['status']}")
+        spread = gi["high"] - gi["low"]
+        if spread <= 10:
+            pts += 1; why.append(f"Spanne {spread:.1f} PP")
+        else:
+            why.append(f"Spanne {spread:.1f} PP breit")
+        return ("B" if pts >= 3 else "C"), why + ["kein Mehrjahreskonsens (max. B)"]
     if gi["single"]:
         why.append("Einzelquelle")
     elif gi["low"] is not None:
@@ -174,6 +217,18 @@ def tests(r, cat, g, pe):
         elif cat == "slow_grower":
             st = "pass" if g <= 6 else "neutral"
         add("growth_fit", "Wachstum passt zur Kategorie", round(g, 1), st, "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %")
+    trk = eps_track(r)
+    if trk:
+        add("eps_consistency", "Gewinnhistorie stetig (Jahresabschlüsse)", f"{trk['declines']} Rückgänge, {trk['negatives']} Verlustjahre in {trk['years']} Intervallen",
+            "neutral" if not gc else trk["status"], "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)")
+    gh = r.get("g_hist")
+    if g is not None and g > 0 and ok(gh):
+        ratio = gh / g
+        add("hist_support", "Historie stützt Wachstumsprognose", f"Historie {gh:.1f} % vs. Prognose {g:.1f} %",
+            "neutral" if not gc else "pass" if ratio >= 0.6 else "neutral" if ratio >= 0.3 else "fail", "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)")
+    an_ = r.get("analysts")
+    if ok(an_):
+        add("coverage", "Analystenabdeckung (vernachlässigt = besser)", int(an_), "pass" if an_ <= 10 else "neutral" if an_ <= 20 else "fail", "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)")
     if cat == "cyclical":
         pn, note, _ = normalized_pe(r)
         if pn:
@@ -299,6 +354,8 @@ def evaluate(ticker, meta, r, ref=None):
     pt, pf = r.get("pe_ttm"), r.get("pe_fwd")
     if ok(pt) and ok(pf) and pt > 0 and pf > 0 and pt / pf > 3:
         flags.append(f"Trailing-KGV {pt:.0f} vs. Forward {pf:.0f}: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)")
+    if gi["kind"] == "hist+1y":
+        flags.append("Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ")
     if gi["kind"] == "1y":
         flags.append("Wachstum nur 1-Jahres-Konsens – PEG grob")
     if gi["kind"] == "hist":
@@ -340,6 +397,8 @@ def evaluate(ticker, meta, r, ref=None):
         "peg_high": pe / gi["low"] if pe and gi["low"] and gi["low"] > 0 else None,
         "lynch_ratio": next((t["value"] for t in T if t["id"] == "lynch_ratio"), None),
         "fair_gap_pct": fair, "div_yield": r.get("div_yield"), "ev_fcf": r.get("ev_fcf"),
+        "tier": meta.get("tier") or "core", "analysts": r.get("analysts"), "inst_pct": r.get("inst_pct"), "g_hist_pct": r.get("g_hist"),
+        "neglected": bool(ok(r.get("analysts")) and r["analysts"] <= 12 and ok(r.get("inst_pct")) and r["inst_pct"] < 60),
         "price": r.get("price"), "mcap": r.get("mcap"), "sector": r.get("sector"), "currency": r.get("currency"), "tests": T, "flags": flags, "fetched": r.get("fetched"),
     }
 
@@ -389,7 +448,7 @@ def warnings_for(stocks):
 
 def build(raw=None, tickers=None, overrides=None, ref=None):
     raw = raw or json.loads((ROOT / "data" / "raw.json").read_text(encoding="utf-8"))
-    tickers = tickers or list(csv.DictReader(open(ROOT / "tickers.csv", encoding="utf-8")))
+    tickers = tickers or load_universe()
     ov = overrides if overrides is not None else read_overrides()
     if ref is None:
         try:
@@ -432,7 +491,7 @@ def main():
     res = build()
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "lynch.json").write_text(json.dumps(res, indent=1, ensure_ascii=False), encoding="utf-8")
-    cols = ["ticker", "name", "category_label", "row_label", "range_label", "quality", "pass", "fail", "rated", "peg", "peg_ttm", "peg_fwd", "lynch_ratio", "pe_ttm", "pe_fwd", "growth", "growth_low", "growth_high", "growth_basis", "fair_gap_pct", "ev_fcf", "div_yield", "flags"]
+    cols = ["ticker", "name", "tier", "category_label", "row_label", "range_label", "quality", "pass", "fail", "rated", "peg", "peg_ttm", "peg_fwd", "lynch_ratio", "pe_ttm", "pe_fwd", "growth", "growth_low", "growth_high", "growth_basis", "analysts", "inst_pct", "neglected", "fair_gap_pct", "ev_fcf", "div_yield", "flags"]
     with open(ROOT / "data" / "lynch.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(cols)

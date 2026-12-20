@@ -73,10 +73,17 @@ def test_one_off_flag_when_ttm_pe_far_above_forward():
 
 # ---- Wachstumsquellen, Spanne, Frische
 def test_growth_fallback_chain():
-    s = ev(rec(g_lt=None, g_1y=12, g_hist=30))
+    s = ev(rec(g_lt=None, g_1y=12, g_hist=None))
     assert s["growth"] == 12 and "Ersatz" in s["growth_basis"] and s["quality"] == "C"
     s = ev(rec(g_lt=None, g_1y=None, g_hist=30))
     assert s["growth"] == 30 and s["growth_basis"].startswith("historisch")
+
+
+def test_history_plus_next_year_for_small_caps():
+    s = ev(rec(g_lt=None, g_1y=12, g_hist=30))
+    assert s["growth"] == 21 and s["growth_low"] == 12 and s["growth_high"] == 30 and "Historie" in s["growth_basis"]
+    assert any("Kein Mehrjahres-Analystenkonsens" in f for f in s["flags"])
+    assert s["quality"] in ("B", "C")
 
 
 def test_fmp_and_fresh_file_are_averaged_range_covers_both():
@@ -255,3 +262,48 @@ def test_fmp_error_never_leaks_key(monkeypatch):
     monkeypatch.setattr(fd.urllib.request, "urlopen", lambda *a, **k: R(json.dumps(body).encode()))
     g, st = fd.fmp_growth("X", "SECRETKEY")
     assert g is None and "SECRETKEY" not in st
+
+
+# ---- EPS-Konsistenz, Historie stützt Prognose, Abdeckung, Qualität der Erweiterung
+def eh(*eps_old_to_new):
+    return [{"fy_end": f"20{22 + i}-12-31", "eps": e} for i, e in reversed(list(enumerate(eps_old_to_new)))]
+
+
+def test_eps_track_statuses():
+    assert lynch.eps_track({"eps_history": eh(1, 1.2, 1.5, 2)})["status"] == "pass"
+    assert lynch.eps_track({"eps_history": eh(1, 1.2, 1.1, 2)})["status"] == "neutral"
+    assert lynch.eps_track({"eps_history": eh(1, 1.2, 1.1, 1.0)})["status"] == "fail"
+    assert lynch.eps_track({"eps_history": eh(-0.5, 1.0, 1.5, 2)})["status"] == "fail"
+    assert lynch.eps_track({"eps_history": eh(1, 2)}) is None
+    assert lynch.eps_track({"eps_history": eh(1.00, 0.98, 1.2, 1.5)})["status"] == "pass"      # -2 % liegt unter der Toleranz
+
+
+def test_consistency_and_history_support_tests():
+    s = ev(rec(eps_history=eh(1, 1.2, 1.1, 1.0), g_hist=2.0, g_lt=30))
+    assert status(s, "eps_consistency") == "fail" and status(s, "hist_support") == "fail"
+    s = ev(rec(eps_history=eh(1, 1.2, 1.5, 2.0), g_hist=26.0, g_lt=30))
+    assert status(s, "eps_consistency") == "pass" and status(s, "hist_support") == "pass"
+    s = ev(rec(eps_history=eh(1, 1.2, 1.1, 1.0), g_hist=2.0, g_lt=30), "cyclical")
+    assert status(s, "eps_consistency") == "neutral" and status(s, "hist_support") == "neutral"      # nur Wachstumskategorien zählen
+    assert all(t["id"] not in ("eps_consistency", "hist_support") for t in ev(rec(g_hist=None))["tests"] if t["id"] == "hist_support")
+
+
+def test_coverage_thresholds_and_neglected_flag():
+    assert status(ev(rec(analysts=6)), "coverage") == "pass"
+    assert status(ev(rec(analysts=15)), "coverage") == "neutral"
+    assert status(ev(rec(analysts=45)), "coverage") == "fail"
+    assert ev(rec(analysts=6, inst_pct=40))["neglected"] is True
+    assert ev(rec(analysts=6, inst_pct=80))["neglected"] is False
+    assert ev(rec(analysts=None, inst_pct=40))["neglected"] is False
+
+
+def test_small_cap_quality_is_capped_at_b_and_needs_substance():
+    good = ev(rec(g_lt=None, g_1y=14, g_hist=18, analysts=5, eps_history=eh(1, 1.2, 1.5, 2.0)))
+    assert good["quality"] == "B"
+    thin = ev(rec(g_lt=None, g_1y=-5, g_hist=30, analysts=1, eps_history=eh(1, 2, 1.0, 3.0)))
+    assert thin["quality"] == "C"
+
+
+def test_tier_is_passed_through():
+    s = lynch.evaluate("X", {"name": "X", "category_override": "", "tier": "ext"}, rec(), REF)
+    assert s["tier"] == "ext" and ev(rec())["tier"] == "core"

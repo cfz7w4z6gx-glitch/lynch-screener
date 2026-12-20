@@ -23,6 +23,7 @@
   ],
   "buy_max_fail": 3,
   "buy_max_growth_fast": 50.0,
+  "require_consistent_eps": true,
   "sell_fail": 5,
   "drawdown_alarm_pct": 20.0,
   "start_date": "2026-12-20"

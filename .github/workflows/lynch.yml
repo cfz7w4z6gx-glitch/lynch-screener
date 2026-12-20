@@ -19,6 +19,9 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m pytest -q tests
+      - name: Universum-Erweiterung (monatlich, Yahoo-Screener)
+        continue-on-error: true
+        run: python src/build_universe.py
       - name: Rohdaten laden
         env:
           FMP_API_KEY: ${{ secrets.FMP_API_KEY }}
@@ -33,7 +36,7 @@ jobs:
         run: |
           git config user.name "lynch-screener-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data docs/lynch.json docs/portfolio.json
+          git add data docs/lynch.json docs/portfolio.json universe_ext.csv
           git diff --staged --quiet || git commit -m "Daten aktualisiert $(date -u +%F)"
           git pull --rebase -q
           git push

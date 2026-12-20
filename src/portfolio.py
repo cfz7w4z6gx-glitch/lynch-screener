@@ -32,6 +32,7 @@ PARAMS = {
     "buy_qualities": ["A", "B"],
     "buy_max_fail": 3,               # verfehlte Tests; zusätzlich: erfüllt > verfehlt
     "buy_max_growth_fast": 50.0,     # Lynch warnt vor > 50 % Wachstum
+    "require_consistent_eps": True,  # Wachstumskategorien: stetige EPS-Historie und Historie stützt Prognose (kein „fail“)
     "sell_fail": 5,                  # ab so vielen verfehlten Tests: Fundamentalverschlechterung
     "drawdown_alarm_pct": 20.0,      # nur Alarm im Bericht, kein Zwangsverkauf
 }
@@ -109,6 +110,10 @@ def price_of(stocks, ticker, fallback):
 
 
 # ------------------------------------------------------------------ Regeln
+def test_status(s, tid):
+    return next((t["status"] for t in s.get("tests", []) if t["id"] == tid), None)
+
+
 def eligible(cfg, s):
     """(True, "") oder (False, Grund)."""
     if s.get("currency") != cfg["currency"]:
@@ -129,11 +134,17 @@ def eligible(cfg, s):
         return False, f"Wachstum {s['growth']:.0f} % > {cfg['buy_max_growth_fast']:.0f} %"
     if s["category"] == "cyclical" and any("Peak-Risiko" in f for f in s["flags"]):
         return False, "Zyklus-Peak-Risiko"
+    if cfg.get("require_consistent_eps", True) and s["category"] in ("fast_grower", "stalwart", "slow_grower"):
+        if test_status(s, "eps_consistency") == "fail":
+            return False, "EPS-Historie nicht stetig (Rückgänge oder Verlustjahr)"
+        if test_status(s, "hist_support") == "fail":
+            return False, "Historie stützt die Wachstumsprognose nicht"
     return True, ""
 
 
 def rank_key(s):
-    return (s["row"], 0 if s["stable"] else 1, s["quality"], -(s["pass"] - s["fail"]), s["peg"] if ok(s.get("peg")) else 99)
+    # bei gleicher Bewertung und Stabilität zuerst vernachlässigte Werte (Lynchs Vorteil), dann Datenqualität und Testbilanz
+    return (s["row"], 0 if s["stable"] else 1, 0 if s.get("neglected") else 1, s["quality"], -(s["pass"] - s["fail"]), s["peg"] if ok(s.get("peg")) else 99)
 
 
 def sell_reason(cfg, pos, s):

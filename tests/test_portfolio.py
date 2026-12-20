@@ -191,3 +191,33 @@ def test_set_story_updates_latest_buy_only():
     assert t[1]["story_check"] == "ok: Story" and t[0]["story_check"] == ""
     with pytest.raises(ValueError):
         P.set_story(t, "ZZZ", "x")
+
+
+# ---- Erweiterung: Konsistenz und vernachlässigte Werte
+def tst(tid, status):
+    return {"id": tid, "status": status, "label": tid, "value": None, "rule": ""}
+
+
+def test_eligibility_requires_consistent_eps_for_growth_categories():
+    good, why = P.eligible(CFG, st(tests=[tst("eps_consistency", "fail")]))
+    assert not good and "stetig" in why
+    good, why = P.eligible(CFG, st(tests=[tst("hist_support", "fail")]))
+    assert not good and "Historie" in why
+    assert P.eligible(CFG, st(tests=[tst("eps_consistency", "neutral"), tst("hist_support", "pass")]))[0]
+    # Zykliker sind ausgenommen, Schalter wirkt
+    cyc = st(category="cyclical", category_label="Cyclical", tests=[tst("eps_consistency", "fail")])
+    assert P.eligible(CFG, cyc)[0]
+    assert P.eligible(dict(CFG, require_consistent_eps=False), st(tests=[tst("eps_consistency", "fail")]))[0]
+
+
+def test_rank_prefers_neglected_at_equal_valuation():
+    a, b = st("A", neglected=False), st("B", neglected=True)
+    assert P.rank_key(b) < P.rank_key(a)
+    cheaper = st("C", row=0, row_hi=0, neglected=False)
+    assert P.rank_key(cheaper) < P.rank_key(b)           # Bewertung geht vor
+
+
+def test_held_position_that_fails_new_buy_test_is_kept_not_sold():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
+    res = P.propose(CFG, stocks(st("AAA", tests=[tst("eps_consistency", "fail")])), held)
+    assert res["proposals"] == []

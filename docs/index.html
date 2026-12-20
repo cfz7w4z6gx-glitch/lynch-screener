@@ -42,7 +42,7 @@
   .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
   table.data { width: 100%; border-collapse: collapse; font-size: 12px; }
   table.data th, table.data td { padding: 6px 10px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
-  table.data th:nth-child(-n+5), table.data td:nth-child(-n+5) { text-align: left; }
+  table.data th:nth-child(-n+6), table.data td:nth-child(-n+6) { text-align: left; }
   table.data th:last-child, table.data td:last-child { text-align: left; white-space: normal; min-width: 220px; }
   table.data th { position: sticky; top: 0; background: var(--bg); cursor: pointer; user-select: none; font-weight: 600; }
   table.data th::after { content: '⇅'; margin-left: 4px; opacity: .35; }
@@ -74,6 +74,11 @@
     <span><span class="q A">A</span><span class="q B">B</span><span class="q C">C</span> Datenqualität</span>
     <span id="missing"></span>
   </div>
+  <div class="ctrl">
+    <label>Universum <select id="fTier"><option value="all">Alle</option><option value="core">Kern (Top 50)</option><option value="ext">Erweitert (Mid/Small)</option></select></label>
+    <label><input type="checkbox" id="fNeg"> nur vernachlässigte (≤ 12 Analysten, &lt; 60 % institutionell)</label>
+    <span id="count"></span>
+  </div>
   <div class="matrix-wrap"><table class="matrix" id="matrix"></table></div>
   <details>
     <summary>Methodik</summary>
@@ -81,7 +86,8 @@
       <li>Wachstum einheitlich als EPS-CAGR ab dem nächsten vollen Geschäftsjahr (FY+1 → FY+3). Punktwert = Mittel frischer Quellen (FMP, manuelle Konsens-Datei ≤ 45 Tage), Spanne = Minimum bis Maximum. Einzelquellen erhalten eine angenommene Spanne von ±20 %.</li>
       <li>Matrixzeile = PEG mit <b>Forward-KGV</b> nach Lynch (≤ 0,5 sehr günstig · ≤ 0,9 günstig · ≤ 1,2 fair · ≤ 2 teuer · darüber sehr teuer). Liegt die ganze Wachstumsspanne in derselben Zeile, gilt das Urteil als stabil, sonst unsicher (gestrichelter Chip).</li>
       <li>Zykliker: kein PEG als Urteil, sondern KGV auf normalisierten Gewinn (Mehrjahresschnitt). Die PEG-Sicht steht daneben; weichen beide ab, ist das Urteil unsicher. Turnaround: EV/FCF, Asset Play: KGV ex Nettocash, nicht bewertbare Holdings: P/B.</li>
-      <li>Tests: Lynch-Verhältnis, PEG, Wachstum zur Kategorie, KGV vs. Mehrjahresschnitt, KGV vs. Sektor-Median im Universum, Verschuldung, Nettocash, Lager, Institutionelle, Rückkäufe, Dividende, Insider-Käufe, Kundenkonzentration. Fehlende Werte zählen nicht (Nenner nach dem Schrägstrich).</li>
+      <li>Universum: Kern = 48 größte US-Werte (manuell gepflegt), erweitert = vom Yahoo-Screener vorselektierte Mid-/Small-Caps mit geringem institutionellem Anteil (monatlich neu). Ohne Mehrjahreskonsens stammt das Wachstum dort aus EPS-Historie und Konsens fürs nächste Geschäftsjahr (Datenqualität höchstens B).</li>
+      <li>Tests: Lynch-Verhältnis, PEG, Wachstum zur Kategorie, KGV vs. Mehrjahresschnitt, KGV vs. Sektor-Median im Universum, Verschuldung, Nettocash, Lager, Institutionelle, Rückkäufe, Dividende, Insider-Käufe, Kundenkonzentration, stetige Gewinnhistorie, Historie stützt Prognose, Analystenabdeckung (wenig beachtet = besser). Fehlende Werte zählen nicht (Nenner nach dem Schrägstrich).</li>
       <li>Datenqualität: A ≥ 3 Punkte aus (FMP vorhanden, Datei frisch, ≥ 10 Analysten, Spanne ≤ 5 PP), B = 2, C sonst oder ohne Mehrjahreskonsens. Details: README im Repo.</li>
     </ul>
   </details>
@@ -103,6 +109,7 @@ const VAL_SUB = ['PEG ≤ 0,5','PEG ≤ 0,9','PEG ≤ 1,2','PEG ≤ 2,0','PEG > 
 const BADGE = {pass:'✓', fail:'✗', neutral:'~', unknown:'?'};
 const de = (v, d=1) => v == null || !isFinite(v) ? '–' : Number(v).toLocaleString('de-DE', {minimumFractionDigits:d, maximumFractionDigits:d});
 let rows = [];
+const vis = () => rows.filter(r => (document.getElementById('fTier').value === 'all' || r.tier === document.getElementById('fTier').value) && (!document.getElementById('fNeg').checked || r.neglected));
 
 const chipCls = r => (r.fail === 0 && r.pass >= 2) ? 'hi' : (r.fail >= 2 && r.fail > r.pass) ? 'lo' : 'mid';
 const warn = r => r.flags.some(f => !/Ersatzmaß|Einzelquelle für Wachstum|PEG-Sicht|Zykliker: KGV auf normalisierten/.test(f));
@@ -118,7 +125,7 @@ function renderMatrix() {
   const m = document.getElementById('matrix'); m.innerHTML = '';
   const hr = document.createElement('tr');
   hr.innerHTML = '<th class="rowh">Bewertung ↓<small>Kategorie →</small></th>' +
-    CATS.map(c => '<th>' + c.n + ' (' + rows.filter(r => r.category === c.k).length + ')<small>' + c.d + '</small></th>').join('');
+    CATS.map(c => '<th>' + c.n + ' (' + vis().filter(r => r.category === c.k).length + ')<small>' + c.d + '</small></th>').join('');
   const th = document.createElement('thead'); th.appendChild(hr); m.appendChild(th);
   const tb = document.createElement('tbody');
   VAL.forEach((label, vi) => {
@@ -126,7 +133,7 @@ function renderMatrix() {
     tr.innerHTML = '<th class="rowh">' + label + '<small>' + VAL_SUB[vi] + '</small></th>';
     CATS.forEach(c => {
       const td = document.createElement('td'), cell = document.createElement('div'); cell.className = 'cell';
-      const items = rows.filter(r => r.category === c.k && r.row === vi).sort((a, b) => (b.pass - b.fail) - (a.pass - a.fail) || a.ticker.localeCompare(b.ticker));
+      const items = vis().filter(r => r.category === c.k && r.row === vi).sort((a, b) => (b.pass - b.fail) - (a.pass - a.fail) || a.ticker.localeCompare(b.ticker));
       if (!items.length) cell.innerHTML = '<span class="empty">–</span>';
       items.forEach(r => {
         const chip = document.createElement('span'); chip.className = 'chip ' + chipCls(r) + (r.stable ? '' : ' unsure'); chip.title = tooltip(r);
@@ -142,6 +149,7 @@ function renderMatrix() {
 const COLS = [
   {k:'ticker', h:'Ticker', get:r => r.ticker, show:r => r.ticker},
   {k:'name', h:'Unternehmen', get:r => r.name, show:r => r.name},
+  {k:'tier', h:'Universum', get:r => r.tier, show:r => r.tier === 'ext' ? 'erweitert' : 'Kern'},
   {k:'cat', h:'Kategorie', get:r => r.category_label, show:r => r.category_label},
   {k:'row', h:'Bewertung', get:r => r.row, show:r => r.row_label},
   {k:'rng', h:'Urteil (Spanne)', get:r => r.row_hi - r.row_lo, show:r => r.range_label},
@@ -158,6 +166,8 @@ const COLS = [
   {k:'g', h:'Wachstum (%)', get:r => r.growth, show:r => de(r.growth)},
   {k:'gr', h:'Wachstum Spanne', get:r => r.growth_low, show:r => r.growth_low == null ? '–' : de(r.growth_low) + ' – ' + de(r.growth_high)},
   {k:'gb', h:'Wachstumsbasis', get:r => r.growth_basis, show:r => r.growth_basis},
+  {k:'an', h:'Analysten', get:r => r.analysts, show:r => r.analysts == null ? '–' : de(r.analysts, 0)},
+  {k:'inst', h:'Institut. (%)', get:r => r.inst_pct, show:r => de(r.inst_pct, 0)},
   {k:'div', h:'Div. (%)', get:r => r.div_yield, show:r => de(r.div_yield)},
   {k:'ev', h:'EV/FCF', get:r => r.ev_fcf, show:r => de(r.ev_fcf)},
   {k:'flags', h:'Hinweise', get:r => r.flags.length, show:r => r.flags.join(' · ')}
@@ -174,7 +184,7 @@ function renderTable() {
   });
   thead.appendChild(hr);
   const col = COLS.find(c => c.k === sortKey);
-  const sorted = rows.slice().sort((a, b) => {
+  const sorted = vis().slice().sort((a, b) => {
     const va = col.get(a), vb = col.get(b);
     if (va == null && vb == null) return 0; if (va == null) return 1; if (vb == null) return -1;
     return typeof va === 'string' ? sortDir * va.localeCompare(vb, 'de') : sortDir * (va - vb);
@@ -193,7 +203,9 @@ fetch('lynch.json', {cache:'no-store'}).then(r => r.json()).then(d => {
   document.getElementById('missing').textContent = miss.length ? 'Ohne Daten: ' + [...new Set(miss)].join(', ') : '';
   const w = d.warnings || [];
   document.getElementById('warnings').innerHTML = w.length ? '<h2>Datenwarnungen (' + w.length + ')</h2><ul>' + w.map(x => '<li>' + x.replace(/&/g,'&amp;').replace(/</g,'&lt;') + '</li>').join('') + '</ul>' : '';
-  renderMatrix(); renderTable();
+  const refresh = () => { document.getElementById('count').textContent = vis().length + ' von ' + rows.length + ' Titeln'; renderMatrix(); renderTable(); };
+  document.getElementById('fTier').addEventListener('change', refresh); document.getElementById('fNeg').addEventListener('change', refresh);
+  refresh();
 }).catch(e => { document.getElementById('sub').textContent = 'lynch.json konnte nicht geladen werden (' + e.message + '). Lokal bitte über einen Webserver öffnen, z. B. python3 -m http.server -d docs.'; });
 </script>
 </body>

@@ -9,6 +9,8 @@ import pandas as pd
 import yfinance as yf
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from universe import load_universe
 
 
 def num(x):
@@ -188,7 +190,7 @@ def fetch_benchmark(symbol="SPY"):
 
 
 def main():
-    rows = list(csv.DictReader(open(ROOT / "tickers.csv", encoding="utf-8")))
+    rows = load_universe()
     only = set(sys.argv[1:])
     data, errors, fmp_status = {}, {}, {}
     fmp_key = os.environ.get("FMP_API_KEY", "").strip()
@@ -205,11 +207,12 @@ def main():
         else:
             continue
         errors.pop(r["ticker"], None)
-        if fmp_key:
+        data[r["ticker"]]["tier"] = r["tier"]
+        if fmp_key and r["tier"] == "core":     # FMP-Free-Plan deckt Nebenwerte nicht ab, Aufrufe sparen
             g, status = fmp_growth(r["yahoo"], fmp_key)
             data[r["ticker"]]["g_fmp"] = g
             fmp_status[r["ticker"]] = status
-        time.sleep(1.0)
+        time.sleep(1.0 if r["tier"] == "core" else 1.5)
     (ROOT / "data").mkdir(exist_ok=True)
     (ROOT / "data" / "raw.json").write_text(json.dumps({"as_of": dt.date.today().isoformat(), "stocks": data, "errors": errors, "fmp_status": fmp_status, "benchmark": fetch_benchmark()}, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{len(data)} geladen, {len(errors)} Fehler", errors if errors else "")

@@ -25,9 +25,9 @@
     "58 Analysten",
     "Einzelquelle"
    ],
-   "pass": 7,
-   "fail": 2,
-   "rated": 11,
+   "pass": 9,
+   "fail": 3,
+   "rated": 14,
    "growth": 31.004099356080616,
    "growth_low": 24.803279484864493,
    "growth_high": 37.204919227296735,
@@ -48,6 +48,11 @@
    "fair_gap_pct": 253.11777690230727,
    "div_yield": 0.708114997875655,
    "ev_fcf": 43.33287997366277,
+   "tier": "core",
+   "analysts": 58.0,
+   "inst_pct": 71.946996,
+   "g_hist_pct": 206.60722620765335,
+   "neglected": false,
    "price": 141.22,
    "mcap": 3389279961088.0,
    "sector": "Technology",
@@ -73,6 +78,27 @@
      "value": 31.0,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 206.6 % vs. Prognose 31.0 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 58,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -157,9 +183,9 @@
     "38 Analysten",
     "Einzelquelle"
    ],
-   "pass": 3,
-   "fail": 7,
-   "rated": 12,
+   "pass": 5,
+   "fail": 8,
+   "rated": 15,
    "growth": 10.376440011497978,
    "growth_low": 8.301152009198383,
    "growth_high": 12.451728013797574,
@@ -180,6 +206,11 @@
    "fair_gap_pct": -67.51851199930363,
    "div_yield": 0.3197536712458551,
    "ev_fcf": 46.81263144248947,
+   "tier": "core",
+   "analysts": 38.0,
+   "inst_pct": 66.543996,
+   "g_hist_pct": 13.572177900514792,
+   "neglected": false,
    "price": 337.76,
    "mcap": 4908390023168.0,
    "sector": "Technology",
@@ -205,6 +236,27 @@
      "value": 10.4,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 13.6 % vs. Prognose 10.4 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 38,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -294,9 +346,9 @@
     "55 Analysten",
     "Einzelquelle"
    ],
-   "pass": 6,
-   "fail": 1,
-   "rated": 9,
+   "pass": 8,
+   "fail": 2,
+   "rated": 12,
    "growth": 19.988055233496716,
    "growth_low": 15.990444186797374,
    "growth_high": 23.98566628019606,
@@ -317,6 +369,11 @@
    "fair_gap_pct": 9.016166360657497,
    "div_yield": 0.3115154518744026,
    "ev_fcf": null,
+   "tier": "core",
+   "analysts": 55.0,
+   "inst_pct": 80.869,
+   "g_hist_pct": 33.33790189024399,
+   "neglected": false,
    "price": 282.49,
    "mcap": 3472931946496.0,
    "sector": "Communication Services",
@@ -342,6 +399,27 @@
      "value": 20.0,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 33.3 % vs. Prognose 20.0 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 55,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -413,9 +491,9 @@
     "54 Analysten",
     "Einzelquelle"
    ],
-   "pass": 4,
-   "fail": 2,
-   "rated": 11,
+   "pass": 6,
+   "fail": 3,
+   "rated": 14,
    "growth": 21.41636266552631,
    "growth_low": 17.13309013242105,
    "growth_high": 25.699635198631572,
@@ -436,6 +514,11 @@
    "fair_gap_pct": 14.642607965568777,
    "div_yield": 0.8669689262412915,
    "ev_fcf": 1144.6334724744377,
+   "tier": "core",
+   "analysts": 54.0,
+   "inst_pct": 76.98200299999999,
+   "g_hist_pct": 22.855998285745226,
+   "neglected": false,
    "price": 452.15,
    "mcap": 3357753737216.0,
    "sector": "Technology",
@@ -461,6 +544,27 @@
      "value": 21.4,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 22.9 % vs. Prognose 21.4 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 54,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -545,8 +649,8 @@
     "Einzelquelle"
    ],
    "pass": 4,
-   "fail": 1,
-   "rated": 10,
+   "fail": 3,
+   "rated": 12,
    "growth": 29.908938623060767,
    "growth_low": 23.927150898448616,
    "growth_high": 35.89072634767292,
@@ -567,6 +671,11 @@
    "fair_gap_pct": 23.66482370071359,
    "div_yield": 0.0,
    "ev_fcf": null,
+   "tier": "core",
+   "analysts": 61.0,
+   "inst_pct": 69.128996,
+   "g_hist_pct": null,
+   "neglected": false,
    "price": 264.38,
    "mcap": 2858777575424.0,
    "sector": "Consumer Cyclical",
@@ -592,6 +701,20 @@
      "value": 29.9,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 1 Verlustjahre in 3 Intervallen",
+     "status": "fail",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 61,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -669,9 +792,9 @@
     "20 Analysten",
     "Einzelquelle"
    ],
-   "pass": 6,
+   "pass": 7,
    "fail": 2,
-   "rated": 11,
+   "rated": 14,
    "growth": 13.935432561887339,
    "growth_low": 11.148346049509872,
    "growth_high": 16.722519074264806,
@@ -692,6 +815,11 @@
    "fair_gap_pct": -8.06315794478657,
    "div_yield": 1.135019433335211,
    "ev_fcf": 11.346856597568141,
+   "tier": "core",
+   "analysts": 20.0,
+   "inst_pct": 15.427,
+   "g_hist_pct": 19.578286214432914,
+   "neglected": false,
    "price": 355.06,
    "mcap": 1841509040128.0,
    "sector": "Technology",
@@ -717,6 +845,27 @@
      "value": 13.9,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 19.6 % vs. Prognose 13.9 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 20,
+     "status": "neutral",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -799,9 +948,9 @@
     "47 Analysten",
     "Spanne 15.9 PP breit"
    ],
-   "pass": 5,
-   "fail": 1,
-   "rated": 11,
+   "pass": 6,
+   "fail": 2,
+   "rated": 14,
    "growth": 36.849999999999994,
    "growth_low": 28.9,
    "growth_high": 44.8,
@@ -822,6 +971,11 @@
    "fair_gap_pct": 135.42048767197073,
    "div_yield": 0.7364787111622554,
    "ev_fcf": 57.16192740153903,
+   "tier": "core",
+   "analysts": 47.0,
+   "inst_pct": 79.56199600000001,
+   "g_hist_pct": 41.3008610570784,
+   "neglected": false,
    "price": 391.05,
    "mcap": 1870773878784.0,
    "sector": "Technology",
@@ -847,6 +1001,27 @@
      "value": 36.8,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 41.3 % vs. Prognose 36.8 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 47,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -931,9 +1106,9 @@
     "59 Analysten",
     "Einzelquelle"
    ],
-   "pass": 3,
-   "fail": 2,
-   "rated": 9,
+   "pass": 5,
+   "fail": 3,
+   "rated": 12,
    "growth": 20.21690138600185,
    "growth_low": 16.17352110880148,
    "growth_high": 24.26028166320222,
@@ -954,6 +1129,11 @@
    "fair_gap_pct": 0.9000011878371739,
    "div_yield": 0.2947533896639811,
    "ev_fcf": 110.016479420052,
+   "tier": "core",
+   "analysts": 59.0,
+   "inst_pct": 78.793997,
+   "g_hist_pct": 39.83950890412,
+   "neglected": false,
    "price": 712.46,
    "mcap": 1821219618816.0,
    "sector": "Communication Services",
@@ -979,6 +1159,27 @@
      "value": 20.2,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 39.8 % vs. Prognose 20.2 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 59,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -1049,8 +1250,8 @@
     "Einzelquelle"
    ],
    "pass": 4,
-   "fail": 5,
-   "rated": 10,
+   "fail": 8,
+   "rated": 13,
    "growth": 52.32592481590728,
    "growth_low": 41.86073985272583,
    "growth_high": 62.79110977908873,
@@ -1071,6 +1272,11 @@
    "fair_gap_pct": -83.48722323898117,
    "div_yield": 0.0,
    "ev_fcf": 292.9066167380676,
+   "tier": "core",
+   "analysts": 43.0,
+   "inst_pct": 44.861000000000004,
+   "g_hist_pct": -33.18021688674605,
+   "neglected": false,
    "price": 393.33,
    "mcap": 1554738315264.0,
    "sector": "Consumer Cyclical",
@@ -1096,6 +1302,27 @@
      "value": 52.3,
      "status": "fail",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "2 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "fail",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie -33.2 % vs. Prognose 52.3 %",
+     "status": "fail",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 43,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -1173,9 +1400,9 @@
     "3 Analysten",
     "Spanne 0.6 PP"
    ],
-   "pass": 2,
+   "pass": 3,
    "fail": 3,
-   "rated": 10,
+   "rated": 12,
    "growth": 3.8,
    "growth_low": 3.5,
    "growth_high": 4.1,
@@ -1196,6 +1423,11 @@
    "fair_gap_pct": -84.95181035067549,
    "div_yield": 0.0,
    "ev_fcf": -4.64181862348077,
+   "tier": "core",
+   "analysts": 3.0,
+   "inst_pct": 67.557,
+   "g_hist_pct": null,
+   "neglected": false,
    "price": 576.17,
    "mcap": 1224084291584.0,
    "sector": "Financial Services",
@@ -1221,6 +1453,20 @@
      "value": 3.8,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "2 Rückgänge, 1 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 3,
+     "status": "pass",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -1297,9 +1543,9 @@
     "30 Analysten",
     "Spanne 5.4 PP breit"
    ],
-   "pass": 3,
-   "fail": 6,
-   "rated": 12,
+   "pass": 4,
+   "fail": 7,
+   "rated": 15,
    "growth": 11.600000000000001,
    "growth_low": 8.9,
    "growth_high": 14.3,
@@ -1320,6 +1566,11 @@
    "fair_gap_pct": -54.91834449123738,
    "div_yield": 0.6053231939163498,
    "ev_fcf": 130.13557147643206,
+   "tier": "core",
+   "analysts": 30.0,
+   "inst_pct": 85.747004,
+   "g_hist_pct": 49.27183319275166,
+   "neglected": false,
    "price": 1315.0,
    "mcap": 1171329646592.0,
    "sector": "Healthcare",
@@ -1345,6 +1596,27 @@
      "value": 11.6,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 49.3 % vs. Prognose 11.6 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 30,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -1434,8 +1706,8 @@
     "Spanne 38.9 PP breit"
    ],
    "pass": 5,
-   "fail": 1,
-   "rated": 12,
+   "fail": 2,
+   "rated": 14,
    "growth": 15.3,
    "growth_low": -19.9,
    "growth_high": 19.0,
@@ -1456,6 +1728,11 @@
    "fair_gap_pct": 290.94679648485175,
    "div_yield": 0.07440753004204025,
    "ev_fcf": 17.781222470806235,
+   "tier": "core",
+   "analysts": 45.0,
+   "inst_pct": 79.934996,
+   "g_hist_pct": null,
+   "neglected": false,
    "price": 806.37,
    "mcap": 911726346240.0,
    "sector": "Technology",
@@ -1481,6 +1758,20 @@
      "value": 15.3,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 1 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 45,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -1575,8 +1866,8 @@
     "Einzelquelle"
    ],
    "pass": 2,
-   "fail": 1,
-   "rated": 10,
+   "fail": 2,
+   "rated": 13,
    "growth": 15.102345945236117,
    "growth_low": 12.081876756188894,
    "growth_high": 18.12281513428334,
@@ -1597,6 +1888,11 @@
    "fair_gap_pct": 27.20424780386599,
    "div_yield": 2.169411300660684,
    "ev_fcf": null,
+   "tier": "core",
+   "analysts": 24.0,
+   "inst_pct": 75.6,
+   "g_hist_pct": 18.307585413289562,
+   "neglected": false,
    "price": 304.23,
    "mcap": 807916142592.0,
    "sector": "Financial Services",
@@ -1622,6 +1918,27 @@
      "value": 15.1,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 18.3 % vs. Prognose 15.1 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 24,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -1700,9 +2017,9 @@
     "41 Analysten",
     "Einzelquelle"
    ],
-   "pass": 5,
-   "fail": 4,
-   "rated": 12,
+   "pass": 7,
+   "fail": 5,
+   "rated": 15,
    "growth": 11.204222416166697,
    "growth_low": 8.963377932933358,
    "growth_high": 13.445066899400036,
@@ -1723,6 +2040,11 @@
    "fair_gap_pct": -70.31331675365155,
    "div_yield": 0.8129413696830349,
    "ev_fcf": 226.11937435946078,
+   "tier": "core",
+   "analysts": 41.0,
+   "inst_pct": 37.972,
+   "g_hist_pct": 24.343980975625712,
+   "neglected": false,
    "price": 121.78,
    "mcap": 964311252992.0,
    "sector": "Consumer Defensive",
@@ -1748,6 +2070,27 @@
      "value": 11.2,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 24.3 % vs. Prognose 11.2 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 41,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -1837,9 +2180,9 @@
     "49 Analysten",
     "Einzelquelle"
    ],
-   "pass": 5,
-   "fail": 2,
-   "rated": 11,
+   "pass": 6,
+   "fail": 3,
+   "rated": 14,
    "growth": 38.24080383446209,
    "growth_low": 30.592643067569675,
    "growth_high": 45.88896460135451,
@@ -1860,6 +2203,11 @@
    "fair_gap_pct": 3.193821249313933,
    "div_yield": 0.0,
    "ev_fcf": 113.43253117652564,
+   "tier": "core",
+   "analysts": 49.0,
+   "inst_pct": 75.319,
+   "g_hist_pct": 46.66355102918431,
+   "neglected": false,
    "price": 512.84,
    "mcap": 848783867904.0,
    "sector": "Technology",
@@ -1885,6 +2233,27 @@
      "value": 38.2,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 46.7 % vs. Prognose 38.2 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 49,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -1970,7 +2339,7 @@
    ],
    "pass": 4,
    "fail": 2,
-   "rated": 10,
+   "rated": 13,
    "growth": 24.5,
    "growth_low": 19.0,
    "growth_high": 35.0,
@@ -1991,6 +2360,11 @@
    "fair_gap_pct": 9.336078308552121,
    "div_yield": 0.6490382939564845,
    "ev_fcf": 2941.8078237438212,
+   "tier": "core",
+   "analysts": 16.0,
+   "inst_pct": 20.002002,
+   "g_hist_pct": 20.478678306052124,
+   "neglected": false,
    "price": 1434.43,
    "mcap": 552854749184.0,
    "sector": "Technology",
@@ -2016,6 +2390,27 @@
      "value": 24.5,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 20.5 % vs. Prognose 24.5 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 16,
+     "status": "neutral",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -2095,9 +2490,9 @@
     "38 Analysten",
     "Einzelquelle"
    ],
-   "pass": 3,
-   "fail": 4,
-   "rated": 11,
+   "pass": 5,
+   "fail": 5,
+   "rated": 14,
    "growth": 13.542356494595476,
    "growth_low": 10.83388519567638,
    "growth_high": 16.25082779351457,
@@ -2118,6 +2513,11 @@
    "fair_gap_pct": -45.81735345586133,
    "div_yield": 0.7286144648653698,
    "ev_fcf": 37.8226145394952,
+   "tier": "core",
+   "analysts": 38.0,
+   "inst_pct": 89.855003,
+   "g_hist_pct": 14.163372646989902,
+   "neglected": false,
    "price": 428.21,
    "mcap": 798311514112.0,
    "sector": "Financial Services",
@@ -2143,6 +2543,27 @@
      "value": 13.5,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 14.2 % vs. Prognose 13.5 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 38,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -2227,8 +2648,8 @@
     "Einzelquelle"
    ],
    "pass": 3,
-   "fail": 1,
-   "rated": 10,
+   "fail": 2,
+   "rated": 12,
    "growth": -6.890925109697699,
    "growth_low": -8.26911013163724,
    "growth_high": -5.51274008775816,
@@ -2249,6 +2670,11 @@
    "fair_gap_pct": null,
    "div_yield": 2.773637482988789,
    "ev_fcf": 23.245827757192814,
+   "tier": "core",
+   "analysts": 23.0,
+   "inst_pct": 67.732,
+   "g_hist_pct": -20.351593235352716,
+   "neglected": false,
    "price": 154.31,
    "mcap": 629464825856.0,
    "sector": "Energy",
@@ -2274,6 +2700,20 @@
      "value": -6.9,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "3 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 23,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -2358,9 +2798,9 @@
     "22 Analysten",
     "Einzelquelle"
    ],
-   "pass": 0,
-   "fail": 5,
-   "rated": 12,
+   "pass": 1,
+   "fail": 6,
+   "rated": 15,
    "growth": 17.113587851510758,
    "growth_low": 13.690870281208607,
    "growth_high": 20.53630542181291,
@@ -2381,6 +2821,11 @@
    "fair_gap_pct": -24.22939003716561,
    "div_yield": 2.1093227342489476,
    "ev_fcf": 34.54485556366924,
+   "tier": "core",
+   "analysts": 22.0,
+   "inst_pct": 77.291,
+   "g_hist_pct": 17.90172233284293,
+   "neglected": false,
    "price": 254.11,
    "mcap": 611721609216.0,
    "sector": "Healthcare",
@@ -2406,6 +2851,27 @@
      "value": 17.1,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 17.9 % vs. Prognose 17.1 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 22,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -2496,9 +2962,9 @@
     "40 Analysten",
     "Spanne 2.6 PP"
    ],
-   "pass": 4,
-   "fail": 4,
-   "rated": 11,
+   "pass": 6,
+   "fail": 5,
+   "rated": 14,
    "growth": 15.0,
    "growth_low": 13.7,
    "growth_high": 16.3,
@@ -2519,6 +2985,11 @@
    "fair_gap_pct": -46.882133508145415,
    "div_yield": 0.6108735491753208,
    "ev_fcf": 35.113258029710515,
+   "tier": "core",
+   "analysts": 40.0,
+   "inst_pct": 91.513,
+   "g_hist_pct": 17.359895932136805,
+   "neglected": false,
    "price": 654.8,
    "mcap": 570446118912.0,
    "sector": "Financial Services",
@@ -2544,6 +3015,27 @@
      "value": 15.0,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 17.4 % vs. Prognose 15.0 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 40,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -2627,8 +3119,8 @@
     "Einzelquelle"
    ],
    "pass": 2,
-   "fail": 3,
-   "rated": 10,
+   "fail": 4,
+   "rated": 12,
    "growth": 60.72902795310342,
    "growth_low": 48.583222362482736,
    "growth_high": 72.8748335437241,
@@ -2649,6 +3141,11 @@
    "fair_gap_pct": -8.605103673800652,
    "div_yield": 0.0,
    "ev_fcf": 403.3391543048393,
+   "tier": "core",
+   "analysts": 42.0,
+   "inst_pct": 69.101,
+   "g_hist_pct": null,
+   "neglected": false,
    "price": 58.8,
    "mcap": 312521981952.0,
    "sector": "Technology",
@@ -2674,6 +3171,20 @@
      "value": 60.7,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "2 Rückgänge, 2 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 42,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_peer",
@@ -2754,8 +3265,8 @@
     "Einzelquelle"
    ],
    "pass": 2,
-   "fail": 3,
-   "rated": 11,
+   "fail": 6,
+   "rated": 14,
    "growth": 10.135772479557303,
    "growth_low": 8.108617983645843,
    "growth_high": 12.162926975468764,
@@ -2776,6 +3287,11 @@
    "fair_gap_pct": -42.33653508779253,
    "div_yield": 2.426622716274503,
    "ev_fcf": 32.479235801468676,
+   "tier": "core",
+   "analysts": 28.0,
+   "inst_pct": 77.57599400000001,
+   "g_hist_pct": -29.02943338974997,
+   "neglected": false,
    "price": 285.17,
    "mcap": 504071159808.0,
    "sector": "Healthcare",
@@ -2801,6 +3317,27 @@
      "value": 10.1,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "2 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "fail",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie -29.0 % vs. Prognose 10.1 %",
+     "status": "fail",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 28,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -2885,8 +3422,8 @@
     "Einzelquelle"
    ],
    "pass": 2,
-   "fail": 6,
-   "rated": 12,
+   "fail": 7,
+   "rated": 15,
    "growth": 8.864729454178178,
    "growth_low": 7.091783563342543,
    "growth_high": 10.637675345013813,
@@ -2907,6 +3444,11 @@
    "fair_gap_pct": -59.054859137127316,
    "div_yield": 1.282736504543025,
    "ev_fcf": 51.09871752247139,
+   "tier": "core",
+   "analysts": 24.0,
+   "inst_pct": 82.65400000000001,
+   "g_hist_pct": 2.746874400366228,
+   "neglected": false,
    "price": 130.97,
    "mcap": 516342448128.0,
    "sector": "Technology",
@@ -2932,6 +3474,27 @@
      "value": 8.9,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 2.7 % vs. Prognose 8.9 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 24,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -3023,8 +3586,8 @@
     "Einzelquelle"
    ],
    "pass": 4,
-   "fail": 1,
-   "rated": 10,
+   "fail": 2,
+   "rated": 13,
    "growth": 10.2640440677777,
    "growth_low": 8.21123525422216,
    "growth_high": 12.31685288133324,
@@ -3045,6 +3608,11 @@
    "fair_gap_pct": 13.744383510389934,
    "div_yield": 2.7491408934707904,
    "ev_fcf": null,
+   "tier": "core",
+   "analysts": 23.0,
+   "inst_pct": 71.801,
+   "g_hist_pct": 6.09903426261329,
+   "neglected": false,
    "price": 46.56,
    "mcap": 321273757696.0,
    "sector": "Financial Services",
@@ -3070,6 +3638,27 @@
      "value": 10.3,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 6.1 % vs. Prognose 10.3 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 23,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -3150,8 +3739,8 @@
     "Spanne 9.7 PP breit"
    ],
    "pass": 4,
-   "fail": 2,
-   "rated": 12,
+   "fail": 3,
+   "rated": 15,
    "growth": 24.450000000000003,
    "growth_low": 19.6,
    "growth_high": 29.3,
@@ -3172,6 +3761,11 @@
    "fair_gap_pct": 84.68478914171278,
    "div_yield": 0.6458295253762262,
    "ev_fcf": 107.06923029136794,
+   "tier": "core",
+   "analysts": 35.0,
+   "inst_pct": 85.847,
+   "g_hist_pct": 15.881159896875797,
+   "neglected": false,
    "price": 328.26,
    "mcap": 258382495744.0,
    "sector": "Technology",
@@ -3197,6 +3791,27 @@
      "value": 24.5,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 15.9 % vs. Prognose 24.5 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 35,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -3288,9 +3903,9 @@
     "36 Analysten",
     "Einzelquelle"
    ],
-   "pass": 4,
-   "fail": 5,
-   "rated": 12,
+   "pass": 6,
+   "fail": 6,
+   "rated": 15,
    "growth": 9.675018898201593,
    "growth_low": 7.740015118561274,
    "growth_high": 11.610022677841911,
@@ -3311,6 +3926,11 @@
    "fair_gap_pct": -76.70578194058638,
    "div_yield": 0.5648306468655742,
    "ev_fcf": 22.68038147775639,
+   "tier": "core",
+   "analysts": 36.0,
+   "inst_pct": 74.47399999999999,
+   "g_hist_pct": 11.490584815226379,
+   "neglected": false,
    "price": 1041.02,
    "mcap": 461976829952.0,
    "sector": "Consumer Defensive",
@@ -3336,6 +3956,27 @@
      "value": 9.7,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 11.5 % vs. Prognose 9.7 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 36,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -3426,8 +4067,8 @@
     "Spanne 4.2 PP"
    ],
    "pass": 2,
-   "fail": 3,
-   "rated": 11,
+   "fail": 4,
+   "rated": 14,
    "growth": 18.200000000000003,
    "growth_low": 16.1,
    "growth_high": 20.3,
@@ -3448,6 +4089,11 @@
    "fair_gap_pct": 2.5819077078467423,
    "div_yield": 1.1416364623277477,
    "ev_fcf": 75.36263838786721,
+   "tier": "core",
+   "analysts": 26.0,
+   "inst_pct": 74.544,
+   "g_hist_pct": 14.168748532167829,
+   "neglected": false,
    "price": 571.11,
    "mcap": 261336596480.0,
    "sector": "Industrials",
@@ -3473,6 +4119,27 @@
      "value": 18.2,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 14.2 % vs. Prognose 18.2 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 26,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -3558,8 +4225,8 @@
     "Einzelquelle"
    ],
    "pass": 2,
-   "fail": 2,
-   "rated": 10,
+   "fail": 3,
+   "rated": 12,
    "growth": -8.061657790937794,
    "growth_low": -9.673989349125351,
    "growth_high": -6.449326232750235,
@@ -3580,6 +4247,11 @@
    "fair_gap_pct": null,
    "div_yield": 3.5498828339233186,
    "ev_fcf": 16.037198088864844,
+   "tier": "core",
+   "analysts": 25.0,
+   "inst_pct": 72.185,
+   "g_hist_pct": -28.68529133996226,
+   "neglected": false,
    "price": 200.57,
    "mcap": 391362969600.0,
    "sector": "Energy",
@@ -3605,6 +4277,20 @@
      "value": -8.1,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "3 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 25,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -3689,8 +4375,8 @@
     "Einzelquelle"
    ],
    "pass": 3,
-   "fail": 2,
-   "rated": 10,
+   "fail": 3,
+   "rated": 13,
    "growth": 14.988871189478314,
    "growth_low": 11.991096951582652,
    "growth_high": 17.986645427373976,
@@ -3711,6 +4397,11 @@
    "fair_gap_pct": 2.057989845985775,
    "div_yield": 2.67219534669431,
    "ev_fcf": 13.750360257133215,
+   "tier": "core",
+   "analysts": 26.0,
+   "inst_pct": 89.91799999999999,
+   "g_hist_pct": -14.517352798270888,
+   "neglected": false,
    "price": 347.28,
    "mcap": 311170727936.0,
    "sector": "Healthcare",
@@ -3736,6 +4427,27 @@
      "value": 15.0,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "2 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie -14.5 % vs. Prognose 15.0 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 26,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -3813,8 +4525,8 @@
     "Spanne 6.4 PP breit"
    ],
    "pass": 4,
-   "fail": 2,
-   "rated": 12,
+   "fail": 3,
+   "rated": 15,
    "growth": 23.3,
    "growth_low": 20.1,
    "growth_high": 26.5,
@@ -3835,6 +4547,11 @@
    "fair_gap_pct": 45.01822561674133,
    "div_yield": 0.6694390911857186,
    "ev_fcf": 53.33533236623363,
+   "tier": "core",
+   "analysts": 30.0,
+   "inst_pct": 89.238,
+   "g_hist_pct": 20.160427998514162,
+   "neglected": false,
    "price": 197.18,
    "mcap": 246311518208.0,
    "sector": "Technology",
@@ -3860,6 +4577,27 @@
      "value": 23.3,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 20.2 % vs. Prognose 23.3 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 30,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -3951,9 +4689,9 @@
     "22 Analysten",
     "Einzelquelle"
    ],
-   "pass": 4,
-   "fail": 5,
-   "rated": 11,
+   "pass": 5,
+   "fail": 6,
+   "rated": 14,
    "growth": 13.58700259992931,
    "growth_low": 10.869602079943448,
    "growth_high": 16.30440311991517,
@@ -3974,6 +4712,11 @@
    "fair_gap_pct": -62.66956646280511,
    "div_yield": 0.5538534056092387,
    "ev_fcf": 57.13100860937005,
+   "tier": "core",
+   "analysts": 22.0,
+   "inst_pct": 80.717003,
+   "g_hist_pct": 446.0320482827598,
+   "neglected": false,
    "price": 339.44,
    "mcap": 350760992768.0,
    "sector": "Industrials",
@@ -3999,6 +4742,27 @@
      "value": 13.6,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 446.0 % vs. Prognose 13.6 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 22,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -4080,9 +4844,9 @@
     "17 Analysten",
     "Spanne 1.0 PP"
    ],
-   "pass": 5,
+   "pass": 6,
    "fail": 0,
-   "rated": 9,
+   "rated": 12,
    "growth": 8.7,
    "growth_low": 8.2,
    "growth_high": 9.2,
@@ -4103,6 +4867,11 @@
    "fair_gap_pct": 7.150708703408681,
    "div_yield": 2.6319252533228057,
    "ev_fcf": null,
+   "tier": "core",
+   "analysts": 3.0,
+   "inst_pct": 2.5239998,
+   "g_hist_pct": 18.56311014966876,
+   "neglected": true,
    "price": 75.99,
    "mcap": 259386114048.0,
    "sector": "Financial Services",
@@ -4128,6 +4897,27 @@
      "value": 8.7,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 18.6 % vs. Prognose 8.7 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 3,
+     "status": "pass",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -4200,9 +4990,9 @@
     "25 Analysten",
     "Einzelquelle"
    ],
-   "pass": 1,
-   "fail": 5,
-   "rated": 12,
+   "pass": 3,
+   "fail": 6,
+   "rated": 15,
    "growth": 6.564410502481066,
    "growth_low": 5.251528401984853,
    "growth_high": 7.877292602977279,
@@ -4223,6 +5013,11 @@
    "fair_gap_pct": -75.15928057510213,
    "div_yield": 2.2702934247162134,
    "ev_fcf": 98.81710981722578,
+   "tier": "core",
+   "analysts": 25.0,
+   "inst_pct": 68.324,
+   "g_hist_pct": 11.551776147388226,
+   "neglected": false,
    "price": 93.38,
    "mcap": 401711628288.0,
    "sector": "Consumer Defensive",
@@ -4248,6 +5043,27 @@
      "value": 6.6,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 11.6 % vs. Prognose 6.6 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 25,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -4337,9 +5153,9 @@
     "23 Analysten",
     "Spanne 1.4 PP"
    ],
-   "pass": 4,
-   "fail": 4,
-   "rated": 12,
+   "pass": 6,
+   "fail": 5,
+   "rated": 15,
    "growth": 5.4,
    "growth_low": 4.7,
    "growth_high": 6.1,
@@ -4360,6 +5176,11 @@
    "fair_gap_pct": -76.94970198739243,
    "div_yield": 2.4959834748680283,
    "ev_fcf": 33.86463728038283,
+   "tier": "core",
+   "analysts": 23.0,
+   "inst_pct": 72.19200000000001,
+   "g_hist_pct": 3.9127071473470387,
+   "neglected": false,
    "price": 174.28,
    "mcap": 403943227392.0,
    "sector": "Consumer Defensive",
@@ -4385,6 +5206,27 @@
      "value": 5.4,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 3.9 % vs. Prognose 5.4 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 23,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -4472,8 +5314,8 @@
     "Spanne 9.3 PP breit"
    ],
    "pass": 2,
-   "fail": 1,
-   "rated": 11,
+   "fail": 2,
+   "rated": 14,
    "growth": 4.45,
    "growth_low": -0.2,
    "growth_high": 9.1,
@@ -4494,6 +5336,11 @@
    "fair_gap_pct": -63.96029250312534,
    "div_yield": 2.7346768919802624,
    "ev_fcf": null,
+   "tier": "core",
+   "analysts": 22.0,
+   "inst_pct": 62.934,
+   "g_hist_pct": 18.408680655257537,
+   "neglected": false,
    "price": 168.21,
    "mcap": 262919618560.0,
    "sector": "Financial Services",
@@ -4519,6 +5366,27 @@
      "value": 4.5,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 18.4 % vs. Prognose 4.5 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 22,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -4604,8 +5472,8 @@
     "Spanne 2.2 PP"
    ],
    "pass": 0,
-   "fail": 6,
-   "rated": 11,
+   "fail": 9,
+   "rated": 14,
    "growth": 7.1,
    "growth_low": 6.0,
    "growth_high": 8.2,
@@ -4626,6 +5494,11 @@
    "fair_gap_pct": -66.51976229974339,
    "div_yield": 2.8055388320288985,
    "ev_fcf": 33.81724073085026,
+   "tier": "core",
+   "analysts": 32.0,
+   "inst_pct": 76.472,
+   "g_hist_pct": -5.176454930934304,
+   "neglected": false,
    "price": 332.2,
    "mcap": 331486527488.0,
    "sector": "Consumer Cyclical",
@@ -4651,6 +5524,27 @@
      "value": 7.1,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "2 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "fail",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie -5.2 % vs. Prognose 7.1 %",
+     "status": "fail",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 32,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -4733,9 +5627,9 @@
     "42 Analysten",
     "Spanne 11.8 PP breit"
    ],
-   "pass": 5,
-   "fail": 2,
-   "rated": 10,
+   "pass": 7,
+   "fail": 3,
+   "rated": 13,
    "growth": 32.1,
    "growth_low": 26.2,
    "growth_high": 38.0,
@@ -4756,6 +5650,11 @@
    "fair_gap_pct": 170.30158629188935,
    "div_yield": 1.6603021749958493,
    "ev_fcf": null,
+   "tier": "core",
+   "analysts": 40.0,
+   "inst_pct": 44.169000000000004,
+   "g_hist_pct": 23.834995611269672,
+   "neglected": false,
    "price": 120.46,
    "mcap": 378177781760.0,
    "sector": "Technology",
@@ -4781,6 +5680,27 @@
      "value": 32.1,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 23.8 % vs. Prognose 32.1 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 40,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -4859,8 +5779,8 @@
     "Einzelquelle"
    ],
    "pass": 3,
-   "fail": 2,
-   "rated": 11,
+   "fail": 3,
+   "rated": 14,
    "growth": 4.755321092123488,
    "growth_low": 3.8042568736987903,
    "growth_high": 5.706385310548185,
@@ -4881,6 +5801,11 @@
    "fair_gap_pct": -57.134218059477746,
    "div_yield": 2.4303699022991303,
    "ev_fcf": null,
+   "tier": "core",
+   "analysts": 21.0,
+   "inst_pct": 75.087,
+   "g_hist_pct": 19.517798624784866,
+   "neglected": false,
    "price": 822.92,
    "mcap": 237358596096.0,
    "sector": "Financial Services",
@@ -4906,6 +5831,27 @@
      "value": 4.8,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 19.5 % vs. Prognose 4.8 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 21,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -4991,9 +5937,9 @@
     "26 Analysten",
     "Spanne 7.6 PP breit"
    ],
-   "pass": 4,
-   "fail": 4,
-   "rated": 12,
+   "pass": 5,
+   "fail": 5,
+   "rated": 15,
    "growth": 4.5,
    "growth_low": 0.7,
    "growth_high": 8.3,
@@ -5014,6 +5960,11 @@
    "fair_gap_pct": -70.5193430451789,
    "div_yield": 2.5878547272459933,
    "ev_fcf": 27.069447996894176,
+   "tier": "core",
+   "analysts": 26.0,
+   "inst_pct": 82.38799999999999,
+   "g_hist_pct": 8.433903046142621,
+   "neglected": false,
    "price": 136.02,
    "mcap": 335322742784.0,
    "sector": "Healthcare",
@@ -5039,6 +5990,27 @@
      "value": 4.5,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 8.4 % vs. Prognose 4.5 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 26,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -5129,9 +6101,9 @@
     "16 Analysten",
     "Spanne 1.7 PP"
    ],
-   "pass": 2,
-   "fail": 4,
-   "rated": 11,
+   "pass": 3,
+   "fail": 5,
+   "rated": 14,
    "growth": 10.45,
    "growth_low": 9.6,
    "growth_high": 11.3,
@@ -5152,6 +6124,11 @@
    "fair_gap_pct": -47.995629642292045,
    "div_yield": 3.5370841162816404,
    "ev_fcf": 28.203871966294106,
+   "tier": "core",
+   "analysts": 16.0,
+   "inst_pct": 84.285,
+   "g_hist_pct": 7.709372585660357,
+   "neglected": false,
    "price": 180.94,
    "mcap": 282023165952.0,
    "sector": "Consumer Defensive",
@@ -5177,6 +6154,27 @@
      "value": 10.4,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "2 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "fail",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 7.7 % vs. Prognose 10.4 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 16,
+     "status": "neutral",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -5258,9 +6256,9 @@
     "10 Analysten",
     "Spanne 7.8 PP breit"
    ],
-   "pass": 4,
+   "pass": 6,
    "fail": 2,
-   "rated": 11,
+   "rated": 14,
    "growth": 13.0,
    "growth_low": 9.1,
    "growth_high": 16.9,
@@ -5281,6 +6279,11 @@
    "fair_gap_pct": -13.118301128626687,
    "div_yield": 3.1850557720736465,
    "ev_fcf": 28.478200339481415,
+   "tier": "core",
+   "analysts": 10.0,
+   "inst_pct": 7.249,
+   "g_hist_pct": 31.14415118326348,
+   "neglected": true,
    "price": 148.82,
    "mcap": 281064964096.0,
    "sector": "Healthcare",
@@ -5306,6 +6309,27 @@
      "value": 13.0,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 31.1 % vs. Prognose 13.0 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 10,
+     "status": "pass",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -5389,8 +6413,8 @@
     "Einzelquelle"
    ],
    "pass": 3,
-   "fail": 5,
-   "rated": 10,
+   "fail": 7,
+   "rated": 12,
    "growth": 58.450017413565035,
    "growth_low": 46.76001393085203,
    "growth_high": 70.14002089627805,
@@ -5411,6 +6435,11 @@
    "fair_gap_pct": -62.31053505974534,
    "div_yield": 0.0,
    "ev_fcf": 181.6953951635319,
+   "tier": "core",
+   "analysts": 32.0,
+   "inst_pct": 66.796,
+   "g_hist_pct": null,
+   "neglected": false,
    "price": 204.26,
    "mcap": 492163956736.0,
    "sector": "Technology",
@@ -5436,6 +6465,20 @@
      "value": 58.5,
      "status": "fail",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 1 Verlustjahre in 3 Intervallen",
+     "status": "fail",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 32,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -5513,9 +6556,9 @@
     "44 Analysten",
     "Einzelquelle"
    ],
-   "pass": 4,
-   "fail": 1,
-   "rated": 9,
+   "pass": 6,
+   "fail": 2,
+   "rated": 12,
    "growth": 19.14577788569931,
    "growth_low": 15.316622308559449,
    "growth_high": 22.97493346283917,
@@ -5536,6 +6579,11 @@
    "fair_gap_pct": 16.918067768194135,
    "div_yield": 0.0,
    "ev_fcf": 10.283052687843481,
+   "tier": "core",
+   "analysts": 44.0,
+   "inst_pct": 82.833,
+   "g_hist_pct": 36.48946982486683,
+   "neglected": false,
    "price": 61.53,
    "mcap": 252662235136.0,
    "sector": "Communication Services",
@@ -5561,6 +6609,27 @@
      "value": 19.1,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 36.5 % vs. Prognose 19.1 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 44,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -5629,9 +6698,9 @@
     "12 Analysten",
     "Spanne 3.3 PP"
    ],
-   "pass": 1,
+   "pass": 2,
    "fail": 1,
-   "rated": 9,
+   "rated": 12,
    "growth": 8.95,
    "growth_low": 7.3,
    "growth_high": 10.6,
@@ -5652,6 +6721,11 @@
    "fair_gap_pct": -36.22278102309207,
    "div_yield": 2.919789685647164,
    "ev_fcf": null,
+   "tier": "core",
+   "analysts": 3.0,
+   "inst_pct": 50.178003000000004,
+   "g_hist_pct": 16.171502589867526,
+   "neglected": true,
    "price": 178.78,
    "mcap": 245981020160.0,
    "sector": "Financial Services",
@@ -5677,6 +6751,27 @@
      "value": 8.9,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 16.2 % vs. Prognose 8.9 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 3,
+     "status": "pass",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
@@ -5748,9 +6843,9 @@
     "24 Analysten",
     "Spanne 1.3 PP"
    ],
-   "pass": 3,
-   "fail": 4,
-   "rated": 11,
+   "pass": 4,
+   "fail": 5,
+   "rated": 14,
    "growth": 10.95,
    "growth_low": 10.3,
    "growth_high": 11.6,
@@ -5771,6 +6866,11 @@
    "fair_gap_pct": -56.05466751202236,
    "div_yield": 1.4476945959345562,
    "ev_fcf": 36.573632191968166,
+   "tier": "core",
+   "analysts": 24.0,
+   "inst_pct": 82.859004,
+   "g_hist_pct": 12.323650810265118,
+   "neglected": false,
    "price": 201.7,
    "mcap": 272182149120.0,
    "sector": "Industrials",
@@ -5796,6 +6896,27 @@
      "value": 10.9,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 12.3 % vs. Prognose 10.9 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 24,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -5875,9 +6996,9 @@
     "26 Analysten",
     "Spanne 1.9 PP"
    ],
-   "pass": 6,
-   "fail": 2,
-   "rated": 11,
+   "pass": 8,
+   "fail": 3,
+   "rated": 14,
    "growth": 12.850000000000001,
    "growth_low": 11.9,
    "growth_high": 13.8,
@@ -5898,6 +7019,11 @@
    "fair_gap_pct": 26.70469582393156,
    "div_yield": 0.7113620324629499,
    "ev_fcf": 47.82578013310033,
+   "tier": "core",
+   "analysts": 26.0,
+   "inst_pct": 78.288,
+   "g_hist_pct": 38.8859258627138,
+   "neglected": false,
    "price": 354.25,
    "mcap": 220886269952.0,
    "sector": "Technology",
@@ -5923,6 +7049,27 @@
      "value": 12.9,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "0 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "pass",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 38.9 % vs. Prognose 12.9 %",
+     "status": "pass",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 26,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -6005,8 +7152,8 @@
     "Spanne 5.1 PP breit"
    ],
    "pass": 3,
-   "fail": 3,
-   "rated": 10,
+   "fail": 4,
+   "rated": 13,
    "growth": 37.150000000000006,
    "growth_low": 34.6,
    "growth_high": 39.7,
@@ -6027,6 +7174,11 @@
    "fair_gap_pct": -52.456492222880534,
    "div_yield": 0.0,
    "ev_fcf": 180.95977046553617,
+   "tier": "core",
+   "analysts": 40.0,
+   "inst_pct": 95.825,
+   "g_hist_pct": 18.509379279561156,
+   "neglected": false,
    "price": 195.25,
    "mcap": 208917495808.0,
    "sector": "Technology",
@@ -6052,6 +7204,27 @@
      "value": 37.2,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 18.5 % vs. Prognose 37.2 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 40,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_hist",
@@ -6128,8 +7301,8 @@
     "Spanne 4.7 PP"
    ],
    "pass": 2,
-   "fail": 4,
-   "rated": 12,
+   "fail": 5,
+   "rated": 15,
    "growth": 20.75,
    "growth_low": 18.4,
    "growth_high": 23.1,
@@ -6150,6 +7323,11 @@
    "fair_gap_pct": -4.292833119864081,
    "div_yield": 0.6020154430048423,
    "ev_fcf": 71.13295833006916,
+   "tier": "core",
+   "analysts": 26.0,
+   "inst_pct": 92.203003,
+   "g_hist_pct": 14.86507049039818,
+   "neglected": false,
    "price": 152.82,
    "mcap": 199118733312.0,
    "sector": "Technology",
@@ -6175,6 +7353,27 @@
      "value": 20.8,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "eps_consistency",
+     "label": "Gewinnhistorie stetig (Jahresabschlüsse)",
+     "value": "1 Rückgänge, 0 Verlustjahre in 3 Intervallen",
+     "status": "neutral",
+     "rule": "keine Rückgänge/Verluste erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "hist_support",
+     "label": "Historie stützt Wachstumsprognose",
+     "value": "Historie 14.9 % vs. Prognose 20.8 %",
+     "status": "neutral",
+     "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
+    },
+    {
+     "id": "coverage",
+     "label": "Analystenabdeckung (vernachlässigt = besser)",
+     "value": 26,
+     "status": "fail",
+     "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",

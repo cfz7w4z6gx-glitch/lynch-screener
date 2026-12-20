@@ -3,7 +3,9 @@
 Eigenständiger Screener nach Peter Lynchs Kriterien für die Aktien in `tickers.csv`. Er ist **unabhängig vom Deep-Dive-Tool** und wird für sich weiterentwickelt (die Tests starteten als Kopie der Tool-Logik, die Bewertungslogik weicht inzwischen bewusst ab, siehe unten).
 
 ```
-tickers.csv          Universum + optionale manuelle Kategorie (category_override)
+tickers.csv          Kernuniversum (Top 50) + optionale manuelle Kategorie (category_override)
+universe_ext.csv     Erweiterung (Mid/Small, vom Yahoo-Screener erzeugt, monatlich)
+src/build_universe.py  baut universe_ext.csv (yfinance.screen); src/universe.py lädt beide
 overrides.csv        manuell recherchierter EPS-Konsens (Spanne, Quellen, Analysten, Datum, not_rated, customer_conc_pct)
 src/fetch_data.py    Rohdaten (Yahoo, FMP, Insider)      -> data/raw.json, data/fmp_status.csv
 src/lynch.py         Tests und Urteil                    -> data/lynch.csv, docs/lynch.json, data/history.csv
@@ -12,7 +14,7 @@ src/portfolio.py     Musterdepot (init, propose, apply, mark) -> data/portfolio/
 docs/portfolio.html  Depot-Dashboard
 docs/index.html      Dashboard (liest docs/lynch.json), per GitHub Pages
 .github/workflows/lynch.yml   werktags automatisch, committet die Ergebnisse
-tests/               pytest (66 Tests)
+tests/               pytest (84 Tests)
 ```
 
 ## Einrichtung
@@ -68,12 +70,28 @@ Eine geplante Aufgabe in Claude frischt die Datei am 3. jedes Monats für Titel 
 ## Out-of-sample-Tracking
 `lynch.py` hängt täglich einen Schnappschuss an `data/history.csv` (Datum, Ticker, Kategorie, Urteil, stabil, PEG, Wachstum, Qualität, Kurs). `src/track.py` vergleicht nach ≥ 90 Tagen den Kurs mit dem Schnappschuss und fasst je Urteil, Kategorie und Qualität zusammen (`data/track.csv`: Mittel, Median, Trefferquote, Überrendite ggü. Universum). Das ist **kein Backtest**: Historische Konsensschätzungen stehen nicht zur Verfügung, sonst gäbe es Look-ahead-Bias. Bei 48 Titeln und kurzer Laufzeit ist die Aussagekraft gering; Gruppen mit n < 5 sind markiert.
 
+## Universum: Kern und Erweiterung
+Lynchs Vorteil lag bei vernachlässigten Werten. Deshalb gibt es zwei Ebenen:
+- **Kern:** die 48 größten US-Werte (`tickers.csv`, manuell). Hoch abgedeckt, meist hoher institutioneller Anteil. Wachstum aus FMP und `overrides.csv`.
+- **Erweitert:** `build_universe.py` fragt den Yahoo-Screener (`yfinance.screen`) nach US-Aktien (NMS/NYQ) mit Marktkapitalisierung 0,5–10 Mrd. USD, Kurs > 5 USD, Volumen > 300.000 Stück, institutionellem Anteil < 65 %, positivem EPS-Wachstum (TTM > 5 %), KGV 4–40, höchstens 100 Titel (gleichmäßig über die Größenklassen gezogen). Die Datei wird höchstens alle 30 Tage neu gebaut, bei Fehlern bleibt die alte erhalten. Für diese Titel gibt es **keinen** FMP- und keinen manuellen Konsens. Wachstum = Mittel aus EPS-Historie (bis 3 Intervalle) und Konsens fürs nächste GJ, Spanne = beide Werte, Datenqualität höchstens B.
+- Die Vorauswahl ist nur ein Grob-Filter. Ob ein Titel wirklich vernachlässigt ist, sagt der Test „Analystenabdeckung“ (≤ 10 erfüllt, > 20 verfehlt) und der Flag `neglected` (≤ 12 Analysten und < 60 % institutionell).
+- **Offen/ungeprüft:** Der Screener-Abruf ist ohne Yahoo-Zugriff nur über Mocks getestet. Die Feldnamen sind gegen yfinance 1.9 validiert, ob Yahoo live sinnvolle Treffer liefert, zeigt erst der erste Lauf (`universe_ext.csv` im Repo).
+
+## Neue Lynch-Tests (Erweiterung)
+| Test | Regel |
+|---|---|
+| Gewinnhistorie stetig | Jahresabschlüsse (meist 4 Jahre = 3 Intervalle): keine Rückgänge > 3 % und kein Verlustjahr = erfüllt, ein Rückgang neutral, ≥ 2 oder Verlustjahr verfehlt. Nur Wachstumskategorien |
+| Historie stützt Prognose | historischer EPS-CAGR ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt. Nur Wachstumskategorien |
+| Analystenabdeckung | ≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt |
+
+Hinweis: Yahoo liefert nur etwa 4 Jahresabschlüsse, „5 Jahre Konsistenz“ ist damit nicht prüfbar.
+
 ## Musterdepot (Papierdepot, streng nach Lynch)
 Start 20.12.2026, 30.000 USD, Benchmark SPY (S&P 500), nur Long, ganze Stücke, ohne Gebühren/Slippage, Ausführung zum Kurs des Datenlaufs (Vortagesschluss). Dashboard: `docs/portfolio.html`.
 
 **Arbeitsteilung.** Die GitHub Action bewertet das Depot werktags (`portfolio.py mark`: NAV, Benchmark, Drawdown, Vorschläge) und **handelt nie**. Die monatliche Review (Claude, geplante Aufgabe) prüft die Story der Kandidaten und führt Trades mit `portfolio.py apply` im Ledger `data/portfolio/trades.csv` aus. Parameter stehen in `data/portfolio/config.json`.
 
-**Kauf** (alle Bedingungen): Kategorie Fast Grower / Stalwart / Slow Grower / Cyclical · Urteil „Sehr günstig“ oder „Günstig“ · auch im schlechtesten Fall der Wachstumsspanne höchstens „Fair“ · Datenqualität A/B · ≤ 3 verfehlte Tests und mehr erfüllte als verfehlte · Fast Grower ≤ 50 % Wachstum · Zykliker ohne Peak-Risiko · Kurswährung USD. Turnaround, Asset Play und nicht bewertbare Titel werden nicht gekauft.
+**Kauf** (alle Bedingungen; zusätzlich für Wachstumskategorien: Gewinnhistorie nicht „verfehlt“ und Historie stützt die Prognose, schaltbar über `require_consistent_eps`; bei gleicher Bewertung und Stabilität zuerst vernachlässigte Werte): Kategorie Fast Grower / Stalwart / Slow Grower / Cyclical · Urteil „Sehr günstig“ oder „Günstig“ · auch im schlechtesten Fall der Wachstumsspanne höchstens „Fair“ · Datenqualität A/B · ≤ 3 verfehlte Tests und mehr erfüllte als verfehlte · Fast Grower ≤ 50 % Wachstum · Zykliker ohne Peak-Risiko · Kurswährung USD. Turnaround, Asset Play und nicht bewertbare Titel werden nicht gekauft.
 
 **Gewicht.** 100 % ÷ max(12, Positionen), höchstens 10 % je Position, höchstens 20 Positionen, Sektorlimit 35 % (nur beim Kauf geprüft). Wenige Kandidaten ergeben automatisch viel Cash. Das ist die Umsetzung von „Cash 0–100 %“: Cash folgt dem Angebot günstiger Titel, nicht einer Makro-Prognose.
 
@@ -81,6 +99,7 @@ Start 20.12.2026, 30.000 USD, Benchmark SPY (S&P 500), nur Long, ganze Stücke, 
 
 **Grenzen.**
 - Die Regeln sind quantitativ. Lynchs „Two-Minute-Drill“ (Story, Wettbewerb, Risiken) macht die Review qualitativ; bis dahin steht beim Kauf `story_check = offen`.
+- Bestandsschutz: Ein Titel, der heute die Kaufkriterien nicht mehr erfüllt (z. B. AMZN: unstetige EPS-Historie), wird nicht verkauft, solange keine Verkaufsregel S1–S4 greift. Gekauft würde er nicht mehr.
 - Aufgestockt wird nicht (kein Nachkaufen), Sektorlimit wird nur beim Kauf geprüft, nicht bei Kursdrift.
 - Die Auswahl hängt direkt an den Screener-Daten. Ein einzelner Quellenfehler (z. B. Wachstum) kann einen Kauf auslösen; deshalb die Datenqualitätsfilter und die Review.
 - Der Benchmark wird ab dem ersten Datenlauf mit SPY-Kurs verglichen (Basis = erster Lauf mit Benchmarkkurs).
