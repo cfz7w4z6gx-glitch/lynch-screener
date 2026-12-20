@@ -41,7 +41,7 @@ FMP_URL = "https://financialmodelingprep.com/stable/analyst-estimates"
 
 
 def fmp_growth(symbol, key):
-    """Forward-zu-Forward-EPS-CAGR aus FMP-Jahresschätzungen. Das laufende GJ (Ende in < 60 Tagen oder schon vorbei) wird übersprungen, weil dort Einmaleffekte stecken.
+    """Forward-zu-Forward-EPS-CAGR aus FMP-Jahresschätzungen: erstes bis drittes künftiges GJ (2 Jahre). Das laufende GJ (Ende in < 60 Tagen oder schon vorbei) wird übersprungen, weil dort Einmaleffekte stecken.
 
     Rückgabe: (g_prozent | None, status). Der Key taucht nie in Status- oder Fehlertexten auf.
     """
@@ -65,13 +65,13 @@ def fmp_growth(symbol, key):
         if d and e is not None and d > cutoff:
             fut.append((d, e))
     fut.sort()
-    fut = fut[:4]
+    fut = fut[:3]
     if len(fut) < 3:
         return None, f"nur {len(fut)} künftige Jahre"
     if fut[0][1] <= 0 or fut[-1][1] <= 0:
         return None, "EPS-Schätzung <= 0"
     n = len(fut) - 1
-    return ((fut[-1][1] / fut[0][1]) ** (1 / n) - 1) * 100, f"ok ({fut[0][0][:4]}-{fut[-1][0][:4]}, {len(fut)} Jahre)"
+    return ((fut[-1][1] / fut[0][1]) ** (1 / n) - 1) * 100, f"ok ({fut[0][0][:4]}-{fut[-1][0][:4]}, 2J-CAGR)"
 
 
 def fetch_one(sym):
@@ -90,7 +90,7 @@ def fetch_one(sym):
         inst_pct=None if info.get("heldPercentInstitutions") is None else num(info.get("heldPercentInstitutions")) * 100,
         analysts=num(info.get("numberOfAnalystOpinions")),
         cash=num(info.get("totalCash")), total_debt=num(info.get("totalDebt")),
-        shares=num(info.get("sharesOutstanding")),
+        shares=num(info.get("sharesOutstanding")), pb=num(info.get("priceToBook")),
     )
     # Dividendenrendite robust aus Jahresdividende / Kurs (yfinance-Einheit von dividendYield wechselte)
     rate = num(info.get("dividendRate") or info.get("trailingAnnualDividendRate"))
@@ -143,7 +143,30 @@ def fetch_one(sym):
         out["share_change"] = (sh0 / sh1 - 1) * 100 if sh0 and sh1 else None
     except Exception:
         out.update(inventory_growth=None, lt_debt=None, share_change=None)
+    out["insider_buys"] = out["insider_sells"] = None
+    try:
+        out["insider_buys"], out["insider_sells"] = insider_counts(t.insider_transactions)
+    except Exception:
+        pass
     return out
+
+
+def insider_counts(df, today=None, days=180):
+    """(Käufe, Verkäufe) der letzten `days` Tage aus yfinance.insider_transactions. Unbekannte Struktur -> (None, None)."""
+    if df is None or getattr(df, "empty", True):
+        return None, None
+    cols = {str(c).lower(): c for c in df.columns}
+    dcol = cols.get("start date") or cols.get("date")
+    tcol = cols.get("transaction") or cols.get("text")
+    if dcol is None or tcol is None:
+        return None, None
+    today = pd.Timestamp(today or dt.date.today())
+    d = pd.to_datetime(df[dcol], errors="coerce").dt.tz_localize(None)
+    recent = df[d >= today - pd.Timedelta(days=days)]
+    txt = recent[tcol].astype(str).str.lower()
+    buys = int(txt.str.contains("purchase|buy|acquisition").sum())
+    sells = int(txt.str.contains("sale|sell").sum())
+    return buys, sells
 
 
 def main():

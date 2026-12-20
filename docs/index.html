@@ -42,7 +42,7 @@
   .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
   table.data { width: 100%; border-collapse: collapse; font-size: 12px; }
   table.data th, table.data td { padding: 6px 10px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
-  table.data th:nth-child(-n+4), table.data td:nth-child(-n+4) { text-align: left; }
+  table.data th:nth-child(-n+5), table.data td:nth-child(-n+5) { text-align: left; }
   table.data th:last-child, table.data td:last-child { text-align: left; white-space: normal; min-width: 220px; }
   table.data th { position: sticky; top: 0; background: var(--bg); cursor: pointer; user-select: none; font-weight: 600; }
   table.data th::after { content: '⇅'; margin-left: 4px; opacity: .35; }
@@ -53,6 +53,11 @@
   .ctrl select { font-size:12px; padding:3px 6px; border:1px solid var(--border); border-radius:6px; background:var(--bg); color:var(--text); }
   .chip small { color:var(--text2); }
   .th-na { color:var(--text2); }
+  .chip.unsure { border-style: dashed; }
+  .q { display:inline-block; min-width:14px; text-align:center; border-radius:4px; font-size:10px; font-weight:700; padding:0 3px; border:1px solid var(--border); }
+  .q.A { color: var(--hi); border-color: var(--hi); } .q.B { color: var(--mid); border-color: var(--mid); } .q.C { color: var(--lo); border-color: var(--lo); }
+  #warnings { font-size:12px; color:var(--text2); line-height:1.5; }
+  #warnings ul { margin: 4px 0 0 18px; padding:0; }
 </style>
 </head>
 <body>
@@ -64,17 +69,22 @@
     <span><span class="dot" style="background:var(--mid)"></span>gemischt</span>
     <span><span class="dot" style="background:var(--lo)"></span>≥ 2 verfehlt und mehr verfehlt als erfüllt</span>
     <span>⚠ = Datenhinweis (Tooltip)</span>
+    <span>gestrichelt = Urteil <b>unsicher</b> (Wachstumsspanne reicht über mehrere Zeilen)</span>
+    <span><span class="q A">A</span><span class="q B">B</span><span class="q C">C</span> Datenqualität</span>
     <span id="missing"></span>
   </div>
   <div class="matrix-wrap"><table class="matrix" id="matrix"></table></div>
   <details>
     <summary>Methodik</summary>
     <ul>
-      <li>Tests und Schwellen wie im Deep-Dive-Tool (Trailing-KGV, Lynch-Verhältnis, PEG, Wachstum zur Kategorie, Nettocash, Verschuldung, Lager, Institutionelle, Rückkäufe, Dividende, KGV gegen eigenen Mehrjahresschnitt). Details und Abweichungen: README im Repo.</li>
-      <li>Matrixzeile = PEG nach Lynch (≤ 0,5 sehr günstig · ≤ 0,9 günstig · ≤ 1,2 fair · ≤ 2 teuer · darüber sehr teuer). Turnaround: EV/FCF, Asset Play: KGV ex Nettocash (Ersatzmaße). Das Tool hat keine Zeilenlogik.</li>
-      <li>Fehlende Werte zählen nicht. Hinter einem Chip stehen nur die Tests, für die Daten da waren (Nenner nach dem Schrägstrich).</li>
+      <li>Wachstum einheitlich als EPS-CAGR ab dem nächsten vollen Geschäftsjahr (FY+1 → FY+3). Punktwert = Mittel frischer Quellen (FMP, manuelle Konsens-Datei ≤ 45 Tage), Spanne = Minimum bis Maximum. Einzelquellen erhalten eine angenommene Spanne von ±20 %.</li>
+      <li>Matrixzeile = PEG mit <b>Forward-KGV</b> nach Lynch (≤ 0,5 sehr günstig · ≤ 0,9 günstig · ≤ 1,2 fair · ≤ 2 teuer · darüber sehr teuer). Liegt die ganze Wachstumsspanne in derselben Zeile, gilt das Urteil als stabil, sonst unsicher (gestrichelter Chip).</li>
+      <li>Zykliker: kein PEG als Urteil, sondern KGV auf normalisierten Gewinn (Mehrjahresschnitt). Die PEG-Sicht steht daneben; weichen beide ab, ist das Urteil unsicher. Turnaround: EV/FCF, Asset Play: KGV ex Nettocash, nicht bewertbare Holdings: P/B.</li>
+      <li>Tests: Lynch-Verhältnis, PEG, Wachstum zur Kategorie, KGV vs. Mehrjahresschnitt, KGV vs. Sektor-Median im Universum, Verschuldung, Nettocash, Lager, Institutionelle, Rückkäufe, Dividende, Insider-Käufe, Kundenkonzentration. Fehlende Werte zählen nicht (Nenner nach dem Schrägstrich).</li>
+      <li>Datenqualität: A ≥ 3 Punkte aus (FMP vorhanden, Datei frisch, ≥ 10 Analysten, Spanne ≤ 5 PP), B = 2, C sonst oder ohne Mehrjahreskonsens. Details: README im Repo.</li>
     </ul>
   </details>
+  <div id="warnings"></div>
   <h2>Alle Werte</h2>
   <div class="table-wrap"><table class="data" id="dataTable"><thead></thead><tbody></tbody></table></div>
 </div>
@@ -94,10 +104,12 @@ const de = (v, d=1) => v == null || !isFinite(v) ? '–' : Number(v).toLocaleStr
 let rows = [];
 
 const chipCls = r => (r.fail === 0 && r.pass >= 2) ? 'hi' : (r.fail >= 2 && r.fail > r.pass) ? 'lo' : 'mid';
-const warn = r => r.flags.some(f => !/Ersatzmaß/.test(f));
+const warn = r => r.flags.some(f => !/Ersatzmaß|Einzelquelle für Wachstum|PEG-Sicht|Zykliker: KGV auf normalisierten/.test(f));
 function tooltip(r) {
   return [r.ticker + ' – ' + r.name, 'Kategorie: ' + r.category_label, 'Bewertung: ' + r.row_label + ' (' + r.metric + ')',
-    'Wachstum ' + de(r.growth) + ' % (' + r.growth_basis + ')']
+    'Urteil: ' + r.range_label + (r.stable ? ' (stabil)' : ' (unsicher)'),
+    'Wachstum ' + de(r.growth) + ' % p.a., Spanne ' + de(r.growth_low) + ' bis ' + de(r.growth_high) + ' % (' + r.growth_basis + ')',
+    'KGV-Basis: ' + (r.pe_basis || '–') + ' · Datenqualität ' + r.quality + ' (' + (r.quality_why || []).join(', ') + ')']
     .concat(r.tests.map(t => BADGE[t.status] + ' ' + t.label + ': ' + (t.value == null ? '–' : t.value)))
     .concat(r.flags.map(f => '⚠ ' + f)).join('\n');
 }
@@ -116,8 +128,8 @@ function renderMatrix() {
       const items = rows.filter(r => r.category === c.k && r.row === vi).sort((a, b) => (b.pass - b.fail) - (a.pass - a.fail) || a.ticker.localeCompare(b.ticker));
       if (!items.length) cell.innerHTML = '<span class="empty">–</span>';
       items.forEach(r => {
-        const chip = document.createElement('span'); chip.className = 'chip ' + chipCls(r); chip.title = tooltip(r);
-        chip.innerHTML = r.ticker + (warn(r) ? ' ⚠' : '') + ' <b>' + r.pass + '✓ ' + r.fail + '✗</b> <small>/' + r.rated + '</small>';
+        const chip = document.createElement('span'); chip.className = 'chip ' + chipCls(r) + (r.stable ? '' : ' unsure'); chip.title = tooltip(r);
+        chip.innerHTML = r.ticker + (r.stable ? '' : ' ~') + (warn(r) ? ' ⚠' : '') + ' <b>' + r.pass + '✓ ' + r.fail + '✗</b> <small>/' + r.rated + '</small> <span class="q ' + r.quality + '">' + r.quality + '</span>';
         cell.appendChild(chip);
       });
       td.appendChild(cell); tr.appendChild(td);
@@ -131,15 +143,19 @@ const COLS = [
   {k:'name', h:'Unternehmen', get:r => r.name, show:r => r.name},
   {k:'cat', h:'Kategorie', get:r => r.category_label, show:r => r.category_label},
   {k:'row', h:'Bewertung', get:r => r.row, show:r => r.row_label},
+  {k:'rng', h:'Urteil (Spanne)', get:r => r.row_hi - r.row_lo, show:r => r.range_label},
+  {k:'q', h:'Daten', get:r => r.quality, show:r => r.quality},
   {k:'pass', h:'✓', get:r => r.pass, show:r => r.pass},
   {k:'fail', h:'✗', get:r => r.fail, show:r => r.fail},
-  {k:'peg', h:'PEG (TTM)', get:r => r.peg_ttm, show:r => de(r.peg_ttm, 2)},
-  {k:'pegf', h:'PEG (fwd)', get:r => r.peg_fwd, show:r => de(r.peg_fwd, 2)},
+  {k:'peg', h:'PEG (Rating)', get:r => r.peg, show:r => de(r.peg, 2)},
+  {k:'pegr', h:'PEG-Spanne', get:r => r.peg_low, show:r => r.peg_low == null ? '–' : de(r.peg_low, 2) + ' – ' + de(r.peg_high, 2)},
+  {k:'pegt', h:'PEG (TTM)', get:r => r.peg_ttm, show:r => de(r.peg_ttm, 2)},
   {k:'lr', h:'Lynch-Verh.', get:r => r.lynch_ratio, show:r => de(r.lynch_ratio, 2)},
   {k:'fair', h:'Fairwert-Abstand (%)', get:r => r.fair_gap_pct, show:r => de(r.fair_gap_pct, 0)},
   {k:'pe', h:'KGV TTM', get:r => r.pe_ttm, show:r => de(r.pe_ttm)},
   {k:'pef', h:'KGV fwd', get:r => r.pe_fwd, show:r => de(r.pe_fwd)},
   {k:'g', h:'Wachstum (%)', get:r => r.growth, show:r => de(r.growth)},
+  {k:'gr', h:'Wachstum Spanne', get:r => r.growth_low, show:r => r.growth_low == null ? '–' : de(r.growth_low) + ' – ' + de(r.growth_high)},
   {k:'gb', h:'Wachstumsbasis', get:r => r.growth_basis, show:r => r.growth_basis},
   {k:'div', h:'Div. (%)', get:r => r.div_yield, show:r => de(r.div_yield)},
   {k:'ev', h:'EV/FCF', get:r => r.ev_fcf, show:r => de(r.ev_fcf)},
@@ -171,9 +187,11 @@ function renderTable() {
 }
 fetch('lynch.json', {cache:'no-store'}).then(r => r.json()).then(d => {
   rows = d.stocks;
-  document.getElementById('sub').innerHTML = 'Datenstand: <b>' + d.as_of + '</b> (Yahoo Finance via yfinance, automatisch aktualisiert). Chip: erfüllte (✓) und verfehlte (✗) Prüfpunkte / Zahl bewertbarer Tests. Maus über einen Chip zeigt jeden Test.';
+  document.getElementById('sub').innerHTML = 'Datenstand: <b>' + d.as_of + '</b> (Yahoo Finance via yfinance, FMP und manuell gepflegte Konsenswerte, automatisch aktualisiert). Chip: erfüllte (✓) und verfehlte (✗) Prüfpunkte / Zahl bewertbarer Tests, Buchstabe = Datenqualität. Maus über einen Chip zeigt jeden Test.';
   const miss = Object.keys(d.errors || {}).concat(d.missing || []);
   document.getElementById('missing').textContent = miss.length ? 'Ohne Daten: ' + [...new Set(miss)].join(', ') : '';
+  const w = d.warnings || [];
+  document.getElementById('warnings').innerHTML = w.length ? '<h2>Datenwarnungen (' + w.length + ')</h2><ul>' + w.map(x => '<li>' + x.replace(/&/g,'&amp;').replace(/</g,'&lt;') + '</li>').join('') + '</ul>' : '';
   renderMatrix(); renderTable();
 }).catch(e => { document.getElementById('sub').textContent = 'lynch.json konnte nicht geladen werden (' + e.message + '). Lokal bitte über einen Webserver öffnen, z. B. python3 -m http.server -d docs.'; });
 </script>

@@ -1,49 +1,49 @@
-ticker,g_3y_eps_pct,as_of,note
-NVDA,64,2026-07-31,Keine 3J-Rate verfügbar: 2J-CAGR FY27e-FY28e (ca. 64 %)
-AAPL,9.7,2026-07-31,
-GOOGL,10.4,2026-07-31,"Basiseffekt: US-Seite -2,5 %, GOOG-Seite +10,4 % verwendet"
-MSFT,14.1,2026-07-31,
-AMZN,15.0,2026-07-31,
-TSM,17.8,2026-07-31,
-AVGO,28.9,2026-12-20,"SWS EPS-Wachstum p.a., 48 Analysten, Stand 18.12.2026"
-META,15.4,2026-07-31,
-TSLA,34.5,2026-07-31,Wachstum von gedrückter Basis
-BRK.B,-9.2,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), nur 3 Analysten; GAAP-Gewinn durch Investmentergebnisse verzerrt"
-LLY,19.7,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), 30 Analysten, Stand 18.12.2026"
-MU,19.0,2026-12-20,"SWS EPS-Wachstum p.a. (FY Aug 2027-29), 43 Analysten; Zykliker, Wachstum vom Zyklushoch aus lesen"
-JPM,7.4,2026-07-31,
-WMT,8.7,2026-07-31,
-AMD,30.4,2026-07-31,
-ASML,24.8,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 37 Analysten, Stand 17.12.2026"
-V,13.0,2026-07-31,
-XOM,9.5,2026-07-31,EPS-Konsens-Quelle veraltet (Sep 2025)
-JNJ,2.7,2026-07-31,"EPS-Rate US-Seite 2,7 % vs. ca. 8,6 % Spiegelseite"
-MA,13.7,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 40 Analysten, Stand 18.12.2026"
-INTC,35.9,2026-07-31,Wachstum von Verlust-/Niedrigbasis
-ABBV,24.0,2026-07-31,Wachstum von gedrückter Post-Humira-Basis
-CSCO,11.8,2026-07-31,
-BAC,10.7,2026-07-31,EPS-Konsens-Quelle veraltet (Okt 2025)
-AMAT,19.6,2026-12-20,"SWS EPS-Wachstum p.a. (FY Okt 2027-29), 35 Analysten, Stand 17.12.2026"
-COST,8.8,2026-07-31,
-CAT,16.1,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 17 Analysten; Zykliker"
-CVX,14.1,2026-07-31,
-UNH,4.4,2026-07-31,EPS-Konsens-Quelle veraltet (Okt 2025)
-LRCX,20.1,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jun 2027-29), 31 Analysten, Stand 11.12.2026"
-GE,9.6,2026-07-31,
-HSBC,8.2,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 17 Analysten, Stand 01.12.2026; Bank"
-KO,6.5,2026-07-31,EPS-Konsens-Quelle veraltet (Aug 2025)
-PG,4.7,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jun bis 2029), 20 Analysten, Stand 18.12.2026"
-MS,7.2,2026-07-31,"SWS-Seite zeigt noch Stand Nov 2025 (7,5 %), kein Update gefunden; Juli-Wert beibehalten; Bank"
-HD,6.0,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jan 2027-29), 33 Analysten, Stand 18.12.2026"
-ORCL,26.2,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY Mai 2029), 38 Analysten, Stand 18.12.2026; FCF negativ"
-GS,9.9,2026-07-31,EPS-Konsens-Quelle veraltet (Nov 2025)
-MRK,37.1,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 25 Analysten; Basisjahr durch Einmalaufwand verzerrt, Umsatzwachstum nur 3,1 %"
-PM,11.3,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), 15 Analysten, Stand 18.12.2026"
-NVS,16.9,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), 21 Analysten, Stand 18.12.2026"
-PLTR,28.7,2026-07-31,
-NFLX,15.8,2026-07-31,
-RY,7.3,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY Okt 2029), 12 Analysten, Stand 18.12.2026; Bank"
-RTX,10.3,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), 23 Analysten, Stand 18.12.2026"
-DELL,13.8,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jan 2027-29), 26 Analysten, Stand 14.12.2026"
-ARM,39.7,2026-12-20,"SWS EPS-Wachstum p.a. (FY Mär 2027-29), 41 Analysten, Stand 17.12.2026; Wachstum > 25 %: Lynch-Vorsicht"
-KLAC,18.4,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jun 2027-29), 25 Analysten, Stand 18.12.2026"
+ticker,g_low,g_high,g_point,horizon,sources,analysts,as_of,not_rated,customer_conc_pct,note
+NVDA,64,64,,3J,Recherche Jul 2026,,2026-07-31,,,Keine 3J-Rate verfügbar: 2J-CAGR FY27e-FY28e (ca. 64 %)
+AAPL,9.7,9.7,,3J,Recherche Jul 2026,,2026-07-31,,,
+GOOGL,10.4,10.4,,3J,Recherche Jul 2026,,2026-07-31,,,"Basiseffekt: US-Seite -2,5 %, GOOG-Seite +10,4 % verwendet"
+MSFT,14.1,14.1,,3J,Recherche Jul 2026,,2026-07-31,,,
+AMZN,15.0,15.0,,3J,Recherche Jul 2026,,2026-07-31,,,
+TSM,17.8,17.8,,3J,Recherche Jul 2026,,2026-07-31,,,
+AVGO,28.9,44.8,,2-3J,"SWS 3J 28,9 · TIKR/QDD 1J 55-56 · FY29-Konsens → 2J ca. 45",45,2026-12-20,,,1J FY27→FY28 +55 %; Management: >$30 EPS FY28; Bandbreite = Definitionsunterschied (3J inkl. lfd. GJ vs. 2J ab FY27)
+META,15.4,15.4,,3J,Recherche Jul 2026,,2026-07-31,,,
+TSLA,34.5,34.5,,3J,Recherche Jul 2026,,2026-07-31,,,Wachstum von gedrückter Basis
+BRK.B,3.5,4.1,,2J,chartmill/TIKR: operativer Gewinn je B-Aktie,3,2026-12-20,1,,"GAAP-Wert von SWS (−9,2 %) verworfen (Investmentgewinne); PEG für Holding nicht sinnvoll → P/B"
+LLY,8.9,14.3,,1-2J,"therighttrader 2J 8,9 · TIKR 1J 14,3 (SWS 3J 19,7 verworfen: Basis 2026 durch IPR&D gedrückt)",2,2026-12-20,,,"FY2029 nur 2 Analysten; 2026 enthält $4,57 IPR&D-Kosten je Aktie"
+MU,-19.9,19.0,15.3,1J/3J,"Yahoo/TIKR 1J 14-16 · SWS 3J 19,0 · TIKR FY28→FY30 −19,9 (wenige Schätzungen)",38,2026-12-20,,,"Zykliker: Peak laut Konsens FY2028, 1J-Rate nicht hochrechnen; Wachstum nur Anzeige, keine PEG-Bewertung"
+JPM,7.4,7.4,,3J,Recherche Jul 2026,,2026-07-31,,,
+WMT,8.7,8.7,,3J,Recherche Jul 2026,,2026-07-31,,,
+AMD,30.4,30.4,,3J,Recherche Jul 2026,,2026-07-31,,,
+ASML,19.0,35.0,24.5,1-2J,"TipRanks 1J 35 · Benzinga/Cantor 1J 19 · SWS 3J 24,8 · implizit 2J ca. 24",27,2026-12-20,,,"Quellen widersprechen sich (FY28 €76,32 vs. €67,88)"
+V,13.0,13.0,,3J,Recherche Jul 2026,,2026-07-31,,,
+XOM,9.5,9.5,,3J,Recherche Jul 2026,,2026-07-31,,,EPS-Konsens-Quelle veraltet (Sep 2025)
+JNJ,2.7,2.7,,3J,Recherche Jul 2026,,2026-07-31,,,"EPS-Rate US-Seite 2,7 % vs. ca. 8,6 % Spiegelseite"
+MA,13.7,16.3,,1-3J,"SWS 3J 13,7 · TIKR/WSZ 1J 16,1-16,3",40,2026-12-20,,,
+INTC,35.9,35.9,,3J,Recherche Jul 2026,,2026-07-31,,,Wachstum von Verlust-/Niedrigbasis
+ABBV,24.0,24.0,,3J,Recherche Jul 2026,,2026-07-31,,,Wachstum von gedrückter Post-Humira-Basis
+CSCO,11.8,11.8,,3J,Recherche Jul 2026,,2026-07-31,,,
+BAC,10.7,10.7,,3J,Recherche Jul 2026,,2026-07-31,,,EPS-Konsens-Quelle veraltet (Okt 2025)
+AMAT,19.6,29.3,,1-3J,"SWS 3J 19,6 · TIKR 1J 27,2-29,3",35,2026-12-20,,,Zykliker; Substack sieht FY28 20 % unter Konsens
+COST,8.8,8.8,,3J,Recherche Jul 2026,,2026-07-31,,,
+CAT,16.1,20.3,,1-3J,"SWS 3J 16,1 · TIKR 1J 19,7-20,3",17,2026-12-20,,,Zykliker; Schätzungen vor Nscale-Pause
+CVX,14.1,14.1,,3J,Recherche Jul 2026,,2026-07-31,,,
+UNH,4.4,4.4,,3J,Recherche Jul 2026,,2026-07-31,,,EPS-Konsens-Quelle veraltet (Okt 2025)
+LRCX,20.1,26.5,,1-3J,"SWS 3J 20,1 · 24/7 Wall St./Stocklytics 1J 25,5-26,5",31,2026-12-20,,,Zykliker; FY27 schon halb vorbei
+GE,9.6,9.6,,3J,Recherche Jul 2026,,2026-07-31,,,
+HSBC,8.2,9.2,,1-3J,"SWS 3J 8,2 · wallstsmart 1J 9,2 (schwache Quelle)",17,2026-12-20,,,"Bank; ADR = 5 Aktien, Quellenlage dünn"
+KO,6.5,6.5,,3J,Recherche Jul 2026,,2026-07-31,,,EPS-Konsens-Quelle veraltet (Aug 2025)
+PG,4.7,6.1,,1-3J,"SWS 3J 4,7 · Zacks 1J 6,1",20,2026-12-20,,,
+MS,-0.2,9.1,,1-2J,"Investing 1J 9,1 · Seeking Alpha 2J −0,2 (2029 Gewinnrückgang) · SWS veraltet (Nov 2025)",,2026-12-20,,,Bank; Konsens sieht 2029 Rückgang (Marktzyklus)
+HD,6.0,8.2,,1-3J,"SWS 3J 6,0 · TIKR 1J 8,2",21,2026-12-20,,,Schätzungen sinken seit Monaten
+ORCL,26.2,38.0,,2-3J,"SWS 3J 26,2 · sec-api/TipRanks 2J FY28→FY30 38,0",42,2026-12-20,,,Reihe folgt Managementziel $21 EPS FY2030; FCF negativ
+GS,9.9,9.9,,3J,Recherche Jul 2026,,2026-07-31,,,EPS-Konsens-Quelle veraltet (Nov 2025)
+MRK,0.7,8.3,,1J/3J,"Synthos 3J FY27→FY30 0,7 · WSZ 1J 8,3 (SWS 3J 37,1 verworfen: Basis 2026 durch $6 Einmalaufwand verzerrt)",6,2026-12-20,,,"Keytruda-Patentablauf 2028, Konsens stagniert ab 2028; aktuelle FY27-Schätzungen sinken"
+PM,9.6,11.3,,1-3J,"SWS 3J 11,3 · Synthos/mrtnz 1J 9,6-10,5",5,2026-12-20,,,FY2029+ nur 1 Analyst
+NVS,9.1,16.9,,1-3J,"TIKR/metirai 1J Core-EPS 9,1 · SWS 3J 16,9 (vermutlich IFRS-Basis)",4,2026-12-20,,,FY28 nur 4 Analysten; USD-Wert wechselkursabhängig
+PLTR,28.7,28.7,,3J,Recherche Jul 2026,,2026-07-31,,,
+NFLX,15.8,15.8,,3J,Recherche Jul 2026,,2026-07-31,,,
+RY,7.3,10.6,,1-3J,"SWS 3J 7,3 · Yahoo 1J 10,6",12,2026-12-20,,,Bank; Gewinnbasis (bereinigt/berichtet) unbestätigt
+RTX,10.3,11.6,,1-3J,"SWS 3J 10,3 · TIKR/FMP 1J 10,8-11,6",23,2026-12-20,,,
+DELL,11.9,13.8,,1-3J,"SWS 3J 13,8 · TIKR 1J 11,9",26,2026-12-20,,,"FY28-Konsens streut stark (28,48-34,78)"
+ARM,34.6,39.7,,1-3J,"SWS 3J 39,7 · TIKR 1J 34,6",41,2026-12-20,,,Abhängigkeit von SoftBank; Langfristwerte veraltet
+KLAC,18.4,23.1,,1-3J,"SWS 3J 18,4 · Yahoo/WSZ 1J 23,0-23,1",25,2026-12-20,,,Zykliker; FY27 schon halb vorbei

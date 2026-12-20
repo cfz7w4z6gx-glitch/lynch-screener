@@ -1,111 +1,252 @@
-import sys
+import csv, datetime as dt, io, json, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-import lynch
+import lynch, track
+import fetch_data as fd
+
+REF = dt.date(2026, 12, 20)
 
 
 def rec(**kw):
-    base = dict(price=100, mcap=1e11, currency="USD", fin_currency="USD", pe_ttm=20, pe_fwd=18, g_lt=20, div_yield=0.0,
+    base = dict(price=100, mcap=1e11, currency="USD", fin_currency="USD", pe_ttm=20, pe_fwd=20, g_lt=20, div_yield=0.0,
                 cash=1e10, total_debt=0, shares=1e9, de=10, inst_pct=40, share_change=-1, sales_growth=15, inventory_growth=10)
     base.update(kw)
     return base
 
 
 def ev(r, override=None):
-    return lynch.evaluate("X", {"name": "X", "category_override": override}, r)
+    return lynch.evaluate("X", {"name": "X", "category_override": override}, r, REF)
 
 
 def status(res, tid):
     return next(t["status"] for t in res["tests"] if t["id"] == tid)
 
 
-def test_peg_and_ratio_fast_grower():
-    s = ev(rec(pe_ttm=20, g_lt=20))           # PEG 1.0, Ratio 1.0
-    assert s["category"] == "fast_grower"
-    assert status(s, "peg") == "pass"
-    assert status(s, "lynch_ratio") == "neutral"
-    assert s["row_label"] == "Fair"  # PEG 1.0 -> fair (<=1.2)
+def ovr(lo, hi, asof="2026-12-20", point=None, **kw):
+    return dict(ov_low=lo, ov_high=hi, ov_point=point, ov_asof=asof, ov_horizon="2J", **kw)
+
+
+# ---- Grundlogik (Forward-KGV)
+def test_peg_uses_forward_pe_and_fair_row():
+    s = ev(rec(pe_ttm=40, pe_fwd=20, g_lt=20))     # Forward-PEG 1.0, Trailing-PEG 2.0
+    assert s["category"] == "fast_grower" and s["pe_basis"] == "Forward"
+    assert status(s, "peg") == "pass" and status(s, "lynch_ratio") == "neutral"
+    assert s["row_label"] == "Fair" and abs(s["peg"] - 1.0) < 1e-9 and abs(s["peg_ttm"] - 2.0) < 1e-9
+
+
+def test_trailing_pe_fallback_is_flagged():
+    s = ev(rec(pe_fwd=None, pe_ttm=20, g_lt=20))
+    assert s["pe_basis"].startswith("Trailing") and any("Trailing-KGV" in f for f in s["flags"])
 
 
 def test_peg_over_two_fails_for_growth_cat():
-    s = ev(rec(pe_ttm=45, g_lt=20))
+    s = ev(rec(pe_fwd=45, g_lt=20))
     assert status(s, "peg") == "fail" and s["row_label"] == "Sehr teuer"
 
 
 def test_fast_grower_above_50_fails_growth_fit():
-    s = ev(rec(pe_ttm=20, g_lt=64))
+    s = ev(rec(g_lt=64))
     assert status(s, "growth_fit") == "fail" and any("50" in f for f in s["flags"])
 
 
-def test_cyclical_tests_neutral_and_pe_cap():
-    s = ev(rec(pe_ttm=8, g_lt=25), "cyclical")
-    assert status(s, "peg") == "neutral" and status(s, "lynch_ratio") == "neutral"
-    assert s["row_label"] == "Fair"            # sonst Sehr günstig, auf fair gedeckelt
-
-
 def test_turnaround_net_debt_fails():
-    s = ev(rec(cash=0, total_debt=5e10), "turnaround")
-    assert status(s, "net_cash") == "fail"
+    assert status(ev(rec(cash=0, total_debt=5e10), "turnaround"), "net_cash") == "fail"
 
 
+def test_missing_data_is_unknown_not_invented():
+    s = ev(rec(pe_ttm=None, pe_fwd=None, g_lt=None, g_1y=None, g_hist=None))
+    assert status(s, "peg") == "unknown" and s["row_label"] == "Nicht bewertbar" and s["quality"] == "C"
+
+
+def test_currency_mismatch_skips_net_cash():
+    assert all(t["id"] != "net_cash" for t in ev(rec(fin_currency="TWD"))["tests"])
+
+
+def test_negative_pe_no_peg():
+    s = ev(rec(pe_ttm=-5, pe_fwd=-3))
+    assert status(s, "peg") == "unknown"
+
+
+def test_one_off_flag_when_ttm_pe_far_above_forward():
+    assert any("Einmaleffekt" in f for f in ev(rec(pe_ttm=136, pe_fwd=15))["flags"])
+
+
+# ---- Wachstumsquellen, Spanne, Frische
 def test_growth_fallback_chain():
     s = ev(rec(g_lt=None, g_1y=12, g_hist=30))
-    assert s["growth"] == 12 and "Ersatz" in s["growth_basis"]
+    assert s["growth"] == 12 and "Ersatz" in s["growth_basis"] and s["quality"] == "C"
     s = ev(rec(g_lt=None, g_1y=None, g_hist=30))
     assert s["growth"] == 30 and s["growth_basis"].startswith("historisch")
 
 
-def test_missing_data_is_unknown_not_invented():
-    s = ev(rec(pe_ttm=None, g_lt=None, g_1y=None, g_hist=None))
-    assert status(s, "peg") == "unknown" and s["row_label"] == "Nicht bewertbar"
+def test_fmp_and_fresh_file_are_averaged_range_covers_both():
+    s = ev(rec(g_lt=None, g_fmp=20, **ovr(30, 40)))
+    assert abs(s["growth"] - (20 + 35) / 2) < 1e-9
+    assert s["growth_low"] == 20 and s["growth_high"] == 40
 
 
-def test_currency_mismatch_skips_net_cash():
-    s = ev(rec(fin_currency="TWD"))
-    assert all(t["id"] != "net_cash" for t in s["tests"])
+def test_stale_file_ignored_when_fmp_present_and_single_source_gets_assumed_range():
+    s = ev(rec(g_lt=None, g_fmp=20, **ovr(5, 5, asof="2026-07-31")))
+    assert s["growth"] == 20 and "ignoriert" in s["growth_basis"]
+    assert abs(s["growth_low"] - 16) < 1e-9 and abs(s["growth_high"] - 24) < 1e-9
+    assert any("Einzelquelle" in f for f in s["flags"])
 
 
-def test_negative_pe_no_peg():
-    s = ev(rec(pe_ttm=-5))
-    assert status(s, "peg") == "unknown"
+def test_stale_file_alone_is_used_with_flag():
+    s = ev(rec(g_lt=None, **ovr(12, 12, asof="2026-07-31")))
+    assert s["growth"] == 12 and any("veraltet" in f for f in s["flags"])
 
 
-def test_source_order_fmp_over_override_over_yahoo():
-    s = ev(rec(g_lt=None, g_1y=5, g_override=12, g_override_asof="2026-07-31", g_fmp=20))
-    assert s["growth"] == 20 and s["growth_basis"].startswith("FMP")
-    s = ev(rec(g_lt=None, g_1y=5, g_override=12, g_override_asof="2026-07-31"))
-    assert s["growth"] == 12 and "Stand 2026-07-31" in s["growth_basis"]
-    assert any("nicht live" in f for f in s["flags"])
+def test_single_source_is_never_marked_stable_by_accident():
+    s = ev(rec(g_lt=None, pe_fwd=20, g_fmp=20, **ovr(5, 5, asof="2026-07-31")))   # PEG 1,0 ±20 %: 0,83 bis 1,25
+    assert s["row_lo"] < s["row_hi"] and s["stable"] is False
 
 
-def test_one_off_flag_when_ttm_pe_far_above_forward():
-    s = ev(rec(pe_ttm=136, pe_fwd=15))
-    assert any("Einmaleffekt" in f for f in s["flags"])
+def test_explicit_point_wins_over_midpoint():
+    s = ev(rec(g_lt=None, **ovr(-19.9, 19.0, point=15.3)))
+    assert s["growth"] == 15.3
 
 
-def test_fmp_growth_forward_to_forward(monkeypatch):
-    import json as j, io, datetime as dt
-    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
-    import fetch_data as fd
+def test_verdict_stable_vs_unsure():
+    stable = ev(rec(g_lt=None, pe_fwd=10, **ovr(19, 21)))            # PEG 0,48-0,53 -> Sehr günstig/Günstig?
+    wide = ev(rec(g_lt=None, pe_fwd=20, **ovr(10, 30)))               # PEG 0,67 bis 2,0
+    assert wide["stable"] is False and wide["row_lo"] < wide["row_hi"] and "bis" in wide["range_label"]
+    assert stable["row_hi"] - stable["row_lo"] <= 1
+
+
+def test_category_unsure_flag_when_range_spans_categories():
+    s = ev(rec(g_lt=None, **ovr(0.7, 8.3)))
+    assert any("Kategorie unsicher" in f for f in s["flags"])
+
+
+def test_quality_grades():
+    a = ev(rec(g_lt=None, g_fmp=20, analysts=30, **ovr(19, 22)))
+    assert a["quality"] == "A"
+    c = ev(rec(g_lt=None, g_fmp=None, analysts=None, **ovr(5, 25, asof="2026-01-01")))
+    assert c["quality"] in ("B", "C") and c["quality"] != "A"
+
+
+# ---- Zykliker, Holding
+def hist(*eps):
+    return [{"fy_end": f"20{20 + i}-12-31", "eps": e} for i, e in enumerate(reversed(eps))][::-1]
+
+
+def test_cyclical_uses_normalized_pe_not_peg():
+    r = rec(pe_ttm=8, pe_fwd=8, price=100, eps_history=hist(12, 8, 5, 4, 3), eps_fwd=10, g_lt=25)
+    s = ev(r, "cyclical")
+    assert status(s, "peg") == "neutral" and "norm. KGV" in s["metric"]
+    assert status(s, "pe_norm") in ("pass", "neutral", "fail")
+
+
+def test_cyclical_peak_risk_caps_row():
+    r = rec(pe_ttm=30, pe_fwd=30, price=100, eps_history=hist(20, 5, 5, 5, 5), eps_fwd=20)   # norm. KGV ~ 100/11 ≈ 9 -> sehr günstig, aber Peak
+    s = ev(r, "cyclical")
+    assert s["row"] >= 2 and any("Peak" in f for f in s["flags"])
+
+
+def test_cyclical_shows_range_between_normalized_and_peg_view():
+    r = rec(pe_ttm=40, pe_fwd=20, price=100, eps_history=hist(2.5, 2.2, 2.0, 1.8, 1.5), eps_fwd=5, g_lt=20)   # norm. KGV hoch, PEG 1,0 = fair
+    s = ev(r, "cyclical")
+    assert s["row_lo"] < s["row_hi"] and not s["stable"] and any("PEG-Sicht" in f for f in s["flags"])
+
+
+def test_cyclical_currency_mismatch_uses_ratio_approximation():
+    r = rec(currency="USD", fin_currency="EUR", pe_ttm=20, eps_history=hist(10, 8, 6, 5, 4))
+    s = ev(r, "cyclical")
+    assert "norm. KGV" in s["metric"] and any("Näherung" in f for f in s["flags"])
+
+
+def test_not_rated_holding_shows_pb():
+    s = ev(rec(not_rated=True, pb=1.6), "asset_play")
+    assert s["row_label"] == "Nicht bewertbar" and "P/B 1.60" in s["metric"]
+
+
+# ---- Neue Tests: Peers, Insider, Kunden
+def test_peer_test_needs_four_and_compares_median():
+    s = ev(rec(pe_fwd=15, peer_pe=20, peer_n=6))
+    assert status(s, "pe_peer") == "pass"
+    assert all(t["id"] != "pe_peer" for t in ev(rec(peer_pe=20, peer_n=3))["tests"])
+    assert status(ev(rec(pe_fwd=30, peer_pe=20, peer_n=6)), "pe_peer") == "fail"
+
+
+def test_insiders_never_fail():
+    assert status(ev(rec(insider_buys=0, insider_sells=9)), "insiders") == "neutral"
+    assert status(ev(rec(insider_buys=2, insider_sells=1)), "insiders") == "pass"
+    assert all(t["id"] != "insiders" for t in ev(rec())["tests"])
+
+
+def test_customer_concentration():
+    assert status(ev(rec(customer_conc=30)), "customers") == "fail"
+    assert status(ev(rec(customer_conc=5)), "customers") == "pass"
+
+
+def test_insider_counts_parses_yfinance_frame():
+    import pandas as pd
+    df = pd.DataFrame({"Start Date": ["2026-12-01", "2026-11-01", "2026-01-01"], "Transaction": ["Purchase at price", "Sale at price", "Purchase at price"]})
+    assert fd.insider_counts(df, today="2026-12-20") == (1, 1)
+    assert fd.insider_counts(pd.DataFrame({"x": [1]})) == (None, None)
+
+
+# ---- Gesamtlauf: Merge, Warnungen, Historie, Tracking
+def raw_one(**kw):
+    return {"as_of": "2026-12-20", "stocks": {"X": rec(sector="Tech", **kw)}, "errors": {}}
+
+
+def test_build_merges_override_and_warns_on_conflict():
+    ov = {"X": {"ticker": "X", "g_low": "10", "g_high": "12", "as_of": "2026-12-15", "horizon": "2J", "analysts": "20", "not_rated": "", "customer_conc_pct": "", "note": "n"}}
+    res = lynch.build(raw_one(g_fmp=40, g_lt=None), [{"ticker": "X", "name": "X", "category_override": ""}], ov, REF)
+    assert res["stocks"][0]["growth_low"] == 10 and any("widersprechen" in w for w in res["warnings"])
+
+
+def test_build_warns_on_stale_without_fmp():
+    ov = {"X": {"ticker": "X", "g_low": "10", "g_high": "10", "as_of": "2026-07-31", "horizon": "3J"}}
+    res = lynch.build(raw_one(g_lt=None), [{"ticker": "X", "name": "X", "category_override": ""}], ov, REF)
+    assert any("veraltet" in w for w in res["warnings"])
+
+
+def test_no_warning_noise_for_stale_file_when_fmp_ok():
+    ov = {"X": {"ticker": "X", "g_low": "10", "g_high": "10", "as_of": "2026-07-31", "horizon": "3J"}}
+    res = lynch.build(raw_one(g_fmp=11, g_lt=None), [{"ticker": "X", "name": "X", "category_override": ""}], ov, REF)
+    assert res["warnings"] == []
+
+
+def test_sector_median_needs_four_members():
+    stocks = {t: rec(sector="Tech", pe_fwd=v) for t, v in zip("ABCD", (10, 20, 30, 40))}
+    stocks["E"] = rec(sector="Rare", pe_fwd=5)
+    med = lynch.sector_medians(stocks, [{"ticker": t} for t in stocks])
+    assert med == {"Tech": (25, 4)}
+
+
+def test_history_replaces_same_day_and_track_computes_returns(tmp_path):
+    p = tmp_path / "h.csv"
+    def snap(date, price):
+        return {"as_of": date, "stocks": [{"ticker": "A", "category": "stalwart", "row_label": "Günstig", "stable": True, "peg": 0.8, "growth": 10.0, "quality": "A", "price": price}]}
+    lynch.write_history(snap("2026-12-20", 100.0), p)
+    lynch.write_history(snap("2026-12-20", 101.0), p)
+    lynch.write_history(snap("2027-04-01", 120.0), p)
+    rows = list(csv.DictReader(open(p, encoding="utf-8")))
+    assert len(rows) == 2 and rows[0]["price"] == "101.0"
+    res = track.evaluate(rows, min_days=90)
+    g = next(r for r in res if r["gruppe"] == "Bewertung")
+    assert g["wert"] == "Günstig (stabil)" and abs(g["mittel_pct"] - (120 / 101 - 1) * 100) < 0.01 and g["n_klein"] is True
+
+
+# ---- FMP
+class R(io.BytesIO):
+    def __enter__(self): return self
+    def __exit__(self, *a): return False
+
+
+def test_fmp_growth_is_two_year_forward_cagr(monkeypatch):
     y = dt.date.today().year
-    body = [{"date": f"{y+i}-12-31", "epsAvg": 10 * 1.2 ** i} for i in range(-1, 4)] + [{"date": "2019-12-31", "epsAvg": 1}]
-
-    class R(io.BytesIO):
-        def __enter__(self): return self
-        def __exit__(self, *a): return False
-    monkeypatch.setattr(fd.urllib.request, "urlopen", lambda *a, **k: R(j.dumps(body).encode()))
+    body = [{"date": f"{y + i}-12-31", "epsAvg": 10 * 1.2 ** i} for i in range(-1, 5)] + [{"date": "2019-12-31", "epsAvg": 1}]
+    monkeypatch.setattr(fd.urllib.request, "urlopen", lambda *a, **k: R(json.dumps(body).encode()))
     g, st = fd.fmp_growth("X", "SECRETKEY")
-    assert abs(g - 20.0) < 0.01 and st.startswith("ok") and "SECRETKEY" not in st
+    assert abs(g - 20.0) < 0.01 and st.startswith("ok") and "2J" in st and "SECRETKEY" not in st
 
 
 def test_fmp_error_never_leaks_key(monkeypatch):
-    import json as j, io
-    import fetch_data as fd
-
-    class R(io.BytesIO):
-        def __enter__(self): return self
-        def __exit__(self, *a): return False
     body = {"Error Message": "Invalid apikey=SECRETKEY restricted"}
-    monkeypatch.setattr(fd.urllib.request, "urlopen", lambda *a, **k: R(j.dumps(body).encode()))
+    monkeypatch.setattr(fd.urllib.request, "urlopen", lambda *a, **k: R(json.dumps(body).encode()))
     g, st = fd.fmp_growth("X", "SECRETKEY")
     assert g is None and "SECRETKEY" not in st
