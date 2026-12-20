@@ -41,7 +41,7 @@ FMP_URL = "https://financialmodelingprep.com/stable/analyst-estimates"
 
 
 def fmp_growth(symbol, key):
-    """Forward-zu-Forward-EPS-CAGR aus FMP-Jahresschätzungen (überspringt das verzerrte Basisjahr).
+    """Forward-zu-Forward-EPS-CAGR aus FMP-Jahresschätzungen. Das laufende GJ (Ende in < 60 Tagen oder schon vorbei) wird übersprungen, weil dort Einmaleffekte stecken.
 
     Rückgabe: (g_prozent | None, status). Der Key taucht nie in Status- oder Fehlertexten auf.
     """
@@ -58,7 +58,7 @@ def fmp_growth(symbol, key):
         return None, "API: " + msg
     if not body:
         return None, "keine Daten (Symbol evtl. nicht im Free-Plan)"
-    cutoff = (dt.date.today() - dt.timedelta(days=30)).isoformat()
+    cutoff = (dt.date.today() + dt.timedelta(days=60)).isoformat()  # laufendes, fast abgeschlossenes GJ überspringen (Basiseffekte)
     fut = []
     for r in body:
         d, e = r.get("date"), num(r.get("epsAvg") if r.get("epsAvg") is not None else r.get("estimatedEpsAvg"))
