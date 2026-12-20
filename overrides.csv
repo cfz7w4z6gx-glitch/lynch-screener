@@ -5,45 +5,45 @@ GOOGL,10.4,2026-07-31,"Basiseffekt: US-Seite -2,5 %, GOOG-Seite +10,4 % verwende
 MSFT,14.1,2026-07-31,
 AMZN,15.0,2026-07-31,
 TSM,17.8,2026-07-31,
-AVGO,30.6,2026-07-31,
+AVGO,28.9,2026-12-20,"SWS EPS-Wachstum p.a., 48 Analysten, Stand 18.12.2026"
 META,15.4,2026-07-31,
 TSLA,34.5,2026-07-31,Wachstum von gedrückter Basis
-BRK.B,-4.2,2026-07-31,"Konsens dünn (ca. 4 Analysten), Investmentgewinne verzerren"
-LLY,17.2,2026-07-31,
-MU,25.1,2026-07-31,
+BRK.B,-9.2,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), nur 3 Analysten; GAAP-Gewinn durch Investmentergebnisse verzerrt"
+LLY,19.7,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), 30 Analysten, Stand 18.12.2026"
+MU,19.0,2026-12-20,"SWS EPS-Wachstum p.a. (FY Aug 2027-29), 43 Analysten; Zykliker, Wachstum vom Zyklushoch aus lesen"
 JPM,7.4,2026-07-31,
 WMT,8.7,2026-07-31,
 AMD,30.4,2026-07-31,
-ASML,16.8,2026-07-31,
+ASML,24.8,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 37 Analysten, Stand 17.12.2026"
 V,13.0,2026-07-31,
 XOM,9.5,2026-07-31,EPS-Konsens-Quelle veraltet (Sep 2025)
 JNJ,2.7,2026-07-31,"EPS-Rate US-Seite 2,7 % vs. ca. 8,6 % Spiegelseite"
-MA,12.9,2026-07-31,
+MA,13.7,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 40 Analysten, Stand 18.12.2026"
 INTC,35.9,2026-07-31,Wachstum von Verlust-/Niedrigbasis
 ABBV,24.0,2026-07-31,Wachstum von gedrückter Post-Humira-Basis
 CSCO,11.8,2026-07-31,
 BAC,10.7,2026-07-31,EPS-Konsens-Quelle veraltet (Okt 2025)
-AMAT,21.2,2026-07-31,
+AMAT,19.6,2026-12-20,"SWS EPS-Wachstum p.a. (FY Okt 2027-29), 35 Analysten, Stand 17.12.2026"
 COST,8.8,2026-07-31,
-CAT,16.2,2026-07-31,
+CAT,16.1,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 17 Analysten; Zykliker"
 CVX,14.1,2026-07-31,
 UNH,4.4,2026-07-31,EPS-Konsens-Quelle veraltet (Okt 2025)
-LRCX,17.3,2026-07-31,
+LRCX,20.1,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jun 2027-29), 31 Analysten, Stand 11.12.2026"
 GE,9.6,2026-07-31,
-HSBC,10.8,2026-07-31,
+HSBC,8.2,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 17 Analysten, Stand 01.12.2026; Bank"
 KO,6.5,2026-07-31,EPS-Konsens-Quelle veraltet (Aug 2025)
-PG,4.2,2026-07-31,
-MS,7.2,2026-07-31,
-HD,6.1,2026-07-31,
-ORCL,22.8,2026-07-31,
+PG,4.7,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jun bis 2029), 20 Analysten, Stand 18.12.2026"
+MS,7.2,2026-07-31,"SWS-Seite zeigt noch Stand Nov 2025 (7,5 %), kein Update gefunden; Juli-Wert beibehalten; Bank"
+HD,6.0,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jan 2027-29), 33 Analysten, Stand 18.12.2026"
+ORCL,26.2,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY Mai 2029), 38 Analysten, Stand 18.12.2026; FCF negativ"
 GS,9.9,2026-07-31,EPS-Konsens-Quelle veraltet (Nov 2025)
-MRK,9.2,2026-07-31,
-PM,12.6,2026-07-31,EPS-Konsens-Quelle veraltet (Okt 2025)
-NVS,8.6,2026-07-31,
+MRK,37.1,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY2028), 25 Analysten; Basisjahr durch Einmalaufwand verzerrt, Umsatzwachstum nur 3,1 %"
+PM,11.3,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), 15 Analysten, Stand 18.12.2026"
+NVS,16.9,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), 21 Analysten, Stand 18.12.2026"
 PLTR,28.7,2026-07-31,
 NFLX,15.8,2026-07-31,
-RY,4.7,2026-07-31,EPS-Konsens-Quelle sehr veraltet (Apr 2025)
-RTX,10.1,2026-07-31,
-DELL,15.2,2026-07-31,
-ARM,31.7,2026-07-31,
-KLAC,16.1,2026-07-31,
+RY,7.3,2026-12-20,"SWS EPS-Wachstum p.a. (bis FY Okt 2029), 12 Analysten, Stand 18.12.2026; Bank"
+RTX,10.3,2026-12-20,"SWS EPS-Wachstum p.a. (FY2026-28), 23 Analysten, Stand 18.12.2026"
+DELL,13.8,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jan 2027-29), 26 Analysten, Stand 14.12.2026"
+ARM,39.7,2026-12-20,"SWS EPS-Wachstum p.a. (FY Mär 2027-29), 41 Analysten, Stand 17.12.2026; Wachstum > 25 %: Lynch-Vorsicht"
+KLAC,18.4,2026-12-20,"SWS EPS-Wachstum p.a. (FY Jun 2027-29), 25 Analysten, Stand 18.12.2026"

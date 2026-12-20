@@ -42,3 +42,7 @@ Außerhalb der Wachstumskategorien sind Lynch-Verhältnis und PEG immer neutral.
 - **Mehrjahres-KGV:** Näherung aus Jahres-EPS (meist 4 Jahre) und Kurs am Geschäftsjahresende, nicht 5 Jahre.
 - **Fremdwährung:** Weicht die Bilanzwährung von der Kurswährung ab (z. B. TSM), entfällt der Nettocash-Test.
 - **Datenqualität:** `yfinance` ist inoffiziell. Felder können fehlen oder sich ändern; Yahoo drosselt zuweilen GitHub-Runner. Fehlgeschlagene Ticker stehen in `data/raw.json` unter `errors` und im Dashboard.
+
+## Wachstum für Titel ohne FMP-Abdeckung (monatlich, manuell recherchiert)
+Der FMP-Free-Plan liefert für etwa die Hälfte der Titel HTTP 402 (feste Symbolliste). Für diese gilt `overrides.csv`:
+Spalten `ticker, g_3y_eps_pct, as_of, note`; `as_of` ist das Recherchedatum. Quelle ist der EPS-Wachstumswert p.a. von Simply Wall St (Analystenkonsens, rund 3 Jahre, Basis enthält das laufende Geschäftsjahr). Eine geplante Aufgabe in Claude frischt die Datei am 3. jedes Monats auf, rechnet neu und pusht. Rangfolge im Screener: FMP > overrides.csv > Yahoo.
