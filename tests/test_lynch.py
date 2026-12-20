@@ -68,3 +68,44 @@ def test_currency_mismatch_skips_net_cash():
 def test_negative_pe_no_peg():
     s = ev(rec(pe_ttm=-5))
     assert status(s, "peg") == "unknown"
+
+
+def test_source_order_fmp_over_override_over_yahoo():
+    s = ev(rec(g_lt=None, g_1y=5, g_override=12, g_override_asof="2026-07-31", g_fmp=20))
+    assert s["growth"] == 20 and s["growth_basis"].startswith("FMP")
+    s = ev(rec(g_lt=None, g_1y=5, g_override=12, g_override_asof="2026-07-31"))
+    assert s["growth"] == 12 and "Stand 2026-07-31" in s["growth_basis"]
+    assert any("nicht live" in f for f in s["flags"])
+
+
+def test_one_off_flag_when_ttm_pe_far_above_forward():
+    s = ev(rec(pe_ttm=136, pe_fwd=15))
+    assert any("Einmaleffekt" in f for f in s["flags"])
+
+
+def test_fmp_growth_forward_to_forward(monkeypatch):
+    import json as j, io, datetime as dt
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+    import fetch_data as fd
+    y = dt.date.today().year
+    body = [{"date": f"{y+i}-12-31", "epsAvg": 10 * 1.2 ** i} for i in range(-1, 4)] + [{"date": "2019-12-31", "epsAvg": 1}]
+
+    class R(io.BytesIO):
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+    monkeypatch.setattr(fd.urllib.request, "urlopen", lambda *a, **k: R(j.dumps(body).encode()))
+    g, st = fd.fmp_growth("X", "SECRETKEY")
+    assert abs(g - 20.0) < 0.01 and st.startswith("ok") and "SECRETKEY" not in st
+
+
+def test_fmp_error_never_leaks_key(monkeypatch):
+    import json as j, io
+    import fetch_data as fd
+
+    class R(io.BytesIO):
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+    body = {"Error Message": "Invalid apikey=SECRETKEY restricted"}
+    monkeypatch.setattr(fd.urllib.request, "urlopen", lambda *a, **k: R(j.dumps(body).encode()))
+    g, st = fd.fmp_growth("X", "SECRETKEY")
+    assert g is None and "SECRETKEY" not in st

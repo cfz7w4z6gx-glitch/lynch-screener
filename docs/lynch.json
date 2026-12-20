@@ -10,20 +10,22 @@
    "category_label": "Fast Grower",
    "row": 0,
    "row_label": "Sehr günstig",
-   "metric": "PEG 0.20",
+   "metric": "PEG 0.23",
    "pass": 6,
    "fail": 3,
    "rated": 9,
-   "growth": 72.269994,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 64.0,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 64.0,
    "g_lt": null,
    "g_1y": 72.269994,
    "g_hist": 206.60722620765335,
    "pe_ttm": 14.802936,
    "pe_fwd": 8.495749,
-   "peg_ttm": 0.20482824448553297,
-   "peg_fwd": 0.11755568984826538,
-   "lynch_ratio": 4.93,
+   "peg_ttm": 0.231295875,
+   "peg_fwd": 0.132746078125,
+   "lynch_ratio": 4.37,
    "fair_gap_pct": 102.66249884482374,
    "div_yield": 0.708114997875655,
    "ev_fcf": 43.33287997366277,
@@ -33,21 +35,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 4.93,
+     "value": 4.37,
      "status": "pass",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.2,
+     "value": 0.23,
      "status": "pass",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 72.3,
+     "value": 64.0,
      "status": "fail",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -95,7 +97,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Keine 3J-Rate verfügbar: 2J-CAGR FY27e-FY28e (ca. 64 %)",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Wachstum > 50 %: Lynch warnt"
    ],
    "fetched": "2026-12-20T10:08:34Z"
@@ -107,21 +110,23 @@
    "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 2.96",
+   "metric": "PEG 3.77",
    "pass": 3,
    "fail": 6,
    "rated": 10,
-   "growth": 12.350000399999999,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 9.7,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 9.7,
    "g_lt": null,
    "g_1y": 12.350000399999999,
    "g_hist": 13.572177900514792,
    "pe_ttm": 36.59372,
    "pe_fwd": 31.945704,
-   "peg_ttm": 2.9630541550427805,
-   "peg_fwd": 2.5866965963822968,
-   "lynch_ratio": 0.35,
-   "fair_gap_pct": -66.25103870281568,
+   "peg_ttm": 3.7725484536082474,
+   "peg_fwd": 3.293371546391753,
+   "lynch_ratio": 0.27,
+   "fair_gap_pct": -73.49271951580762,
    "div_yield": 0.3197536712458551,
    "ev_fcf": 46.81263144248947,
    "price": 337.76,
@@ -130,21 +135,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.35,
+     "value": 0.27,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 2.96,
+     "value": 3.77,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 12.4,
+     "value": 9.7,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -199,32 +204,34 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:08:36Z"
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet",
-   "category": "slow_grower",
-   "category_label": "Slow Grower",
-   "row": 5,
-   "row_label": "Nicht bewertbar",
-   "metric": "PEG n.m.",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.42",
    "pass": 6,
    "fail": 2,
-   "rated": 8,
-   "growth": -23.809999,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "rated": 9,
+   "growth": 10.4,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 10.4,
    "g_lt": null,
    "g_1y": -23.809999,
    "g_hist": 33.33790189024399,
    "pe_ttm": 14.751436,
    "pe_fwd": 18.334946,
-   "peg_ttm": null,
-   "peg_fwd": null,
-   "lynch_ratio": -1.59,
-   "fair_gap_pct": null,
+   "peg_ttm": 1.4184073076923076,
+   "peg_fwd": 1.7629755769230768,
+   "lynch_ratio": 0.73,
+   "fair_gap_pct": -29.498389173772644,
    "div_yield": 0.3115154518744026,
    "ev_fcf": null,
    "price": 282.49,
@@ -233,21 +240,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": -1.59,
+     "value": 0.73,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
-     "label": "PEG",
-     "value": null,
-     "status": "unknown",
-     "rule": "braucht positives Wachstum"
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.42,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": -23.8,
+     "value": 10.4,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -295,7 +302,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Basiseffekt: US-Seite -2,5 %, GOOG-Seite +10,4 % verwendet",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Free Cashflow negativ"
    ],
    "fetched": "2026-12-20T10:08:38Z"
@@ -303,25 +311,27 @@
   {
    "ticker": "MSFT",
    "name": "Microsoft",
-   "category": "fast_grower",
-   "category_label": "Fast Grower",
-   "row": 2,
-   "row_label": "Fair",
-   "metric": "PEG 1.13",
-   "pass": 3,
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.67",
+   "pass": 4,
    "fail": 3,
-   "rated": 9,
-   "growth": 20.879998999999998,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "rated": 10,
+   "growth": 14.1,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 14.1,
    "g_lt": null,
    "g_1y": 20.879998999999998,
    "g_hist": 22.855998285745226,
    "pe_ttm": 23.598642,
    "pe_fwd": 18.662437,
-   "peg_ttm": 1.130203215048047,
-   "peg_fwd": 0.8937949182851973,
-   "lynch_ratio": 0.92,
-   "fair_gap_pct": -11.520336636320017,
+   "peg_ttm": 1.6736625531914895,
+   "peg_fwd": 1.3235770921985817,
+   "lynch_ratio": 0.63,
+   "fair_gap_pct": -40.2507991773425,
    "div_yield": 0.8669689262412915,
    "ev_fcf": 1144.6334724744377,
    "price": 452.15,
@@ -330,21 +340,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.92,
+     "value": 0.63,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 1.13,
+     "value": 1.67,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 20.9,
+     "value": 14.1,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -389,35 +399,44 @@
      "value": -0.1,
      "status": "neutral",
      "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 19.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:08:40Z"
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
-   "category": "slow_grower",
-   "category_label": "Slow Grower",
-   "row": 5,
-   "row_label": "Nicht bewertbar",
-   "metric": "PEG n.m.",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.42",
    "pass": 5,
    "fail": 2,
-   "rated": 9,
-   "growth": -16.430001,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "rated": 10,
+   "growth": 15.0,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 15.0,
    "g_lt": null,
    "g_1y": -16.430001,
    "g_hist": null,
    "pe_ttm": 21.372677,
    "pe_fwd": 24.185486,
-   "peg_ttm": null,
-   "peg_fwd": null,
-   "lynch_ratio": -0.77,
-   "fair_gap_pct": null,
+   "peg_ttm": 1.4248451333333334,
+   "peg_fwd": 1.6123657333333334,
+   "lynch_ratio": 0.7,
+   "fair_gap_pct": -29.81693402281801,
    "div_yield": 0.0,
    "ev_fcf": null,
    "price": 264.38,
@@ -426,21 +445,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": -0.77,
+     "value": 0.7,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
-     "label": "PEG",
-     "value": null,
-     "status": "unknown",
-     "rule": "braucht positives Wachstum"
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.42,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": -16.4,
+     "value": 15.0,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -495,7 +514,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Free Cashflow negativ"
    ],
    "fetched": "2026-12-20T10:08:42Z"
@@ -503,25 +522,27 @@
   {
    "ticker": "TSM",
    "name": "TSMC",
-   "category": "fast_grower",
-   "category_label": "Fast Grower",
-   "row": 1,
-   "row_label": "Günstig",
-   "metric": "PEG 0.68",
-   "pass": 5,
-   "fail": 1,
-   "rated": 8,
-   "growth": 33.82,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.30",
+   "pass": 4,
+   "fail": 2,
+   "rated": 9,
+   "growth": 17.8,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 17.8,
    "g_lt": null,
    "g_1y": 33.82,
    "g_hist": 19.578286214432914,
    "pe_ttm": 23.146023,
    "pe_fwd": 15.157615,
-   "peg_ttm": 0.68438861620343,
-   "peg_fwd": 0.4481849497338853,
-   "lynch_ratio": 1.51,
-   "fair_gap_pct": 29.61189920186289,
+   "peg_ttm": 1.3003383707865168,
+   "peg_fwd": 0.8515514044943819,
+   "lynch_ratio": 0.82,
+   "fair_gap_pct": -23.096939806894678,
    "div_yield": 1.135019433335211,
    "ev_fcf": 11.346856597568141,
    "price": 355.06,
@@ -530,21 +551,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.51,
-     "status": "pass",
+     "value": 0.82,
+     "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.68,
-     "status": "pass",
+     "value": 1.3,
+     "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 33.8,
+     "value": 17.8,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -582,10 +603,17 @@
      "value": -0.0,
      "status": "neutral",
      "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 24.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Kurs in USD, Bilanz in TWD: Nettocash nicht berechnet"
    ],
    "fetched": "2026-12-20T10:08:44Z"
@@ -595,22 +623,24 @@
    "name": "Broadcom",
    "category": "fast_grower",
    "category_label": "Fast Grower",
-   "row": 1,
-   "row_label": "Günstig",
-   "metric": "PEG 0.75",
-   "pass": 3,
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.37",
+   "pass": 2,
    "fail": 2,
    "rated": 9,
-   "growth": 55.35,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 30.6,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 30.6,
    "g_lt": null,
    "g_1y": 55.35,
    "g_hist": 41.3008610570784,
    "pe_ttm": 41.778847,
    "pe_fwd": 12.743156,
-   "peg_ttm": 0.7548120505871725,
-   "peg_fwd": 0.23022865401987355,
-   "lynch_ratio": 1.34,
+   "peg_ttm": 1.3653217973856209,
+   "peg_fwd": 0.41644300653594774,
+   "lynch_ratio": 0.75,
    "fair_gap_pct": -28.19332711599245,
    "div_yield": 0.7364787111622554,
    "ev_fcf": 57.16192740153903,
@@ -620,22 +650,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.34,
-     "status": "neutral",
+     "value": 0.75,
+     "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.75,
-     "status": "pass",
+     "value": 1.37,
+     "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 55.4,
-     "status": "fail",
+     "value": 30.6,
+     "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -682,8 +712,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
-    "Wachstum > 50 %: Lynch warnt"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
+    "Trailing-KGV 42 vs. Forward 13: Einmaleffekt im Basisjahr möglich"
    ],
    "fetched": "2026-12-20T10:08:46Z"
   },
@@ -694,21 +724,23 @@
    "category_label": "Stalwart",
    "row": 3,
    "row_label": "Teuer",
-   "metric": "PEG 1.49",
+   "metric": "PEG 1.58",
    "pass": 2,
    "fail": 3,
    "rated": 9,
-   "growth": 16.27,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 15.4,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 15.4,
    "g_lt": null,
    "g_1y": 16.27,
    "g_hist": 39.83950890412,
    "pe_ttm": 24.307747,
    "pe_fwd": 20.036572,
-   "peg_ttm": 1.4940225568531038,
-   "peg_fwd": 1.2315041180086048,
-   "lynch_ratio": 0.68,
-   "fair_gap_pct": -33.066606296338364,
+   "peg_ttm": 1.5784251298701297,
+   "peg_fwd": 1.3010761038961038,
+   "lynch_ratio": 0.65,
+   "fair_gap_pct": -36.64571216740078,
    "div_yield": 0.2947533896639811,
    "ev_fcf": 110.016479420052,
    "price": 712.46,
@@ -717,21 +749,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.68,
+     "value": 0.65,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 1.49,
+     "value": 1.58,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 16.3,
+     "value": 15.4,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -779,7 +811,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:08:49Z"
   },
@@ -790,21 +822,23 @@
    "category_label": "Fast Grower",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 16.67",
-   "pass": 5,
+   "metric": "PEG 12.00",
+   "pass": 4,
    "fail": 4,
    "rated": 9,
-   "growth": 24.83,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 34.5,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 34.5,
    "g_lt": null,
    "g_1y": 24.83,
    "g_hist": -33.18021688674605,
    "pe_ttm": 414.03156,
    "pe_fwd": 182.58241,
-   "peg_ttm": 16.674650020136934,
-   "peg_fwd": 7.3532988320579955,
-   "lynch_ratio": 0.06,
-   "fair_gap_pct": -94.00287263125546,
+   "peg_ttm": 12.000914782608696,
+   "peg_fwd": 5.292243768115942,
+   "lynch_ratio": 0.08,
+   "fair_gap_pct": -92.75417555125507,
    "div_yield": 0.0,
    "ev_fcf": 292.9066167380676,
    "price": 393.33,
@@ -813,22 +847,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.06,
+     "value": 0.08,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 16.67,
+     "value": 12.0,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 24.8,
-     "status": "pass",
+     "value": 34.5,
+     "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -875,7 +909,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum von gedrückter Basis",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:08:51Z"
   },
@@ -889,18 +924,20 @@
    "metric": "KGV ex Cash 12.7",
    "pass": 2,
    "fail": 2,
-   "rated": 8,
-   "growth": 0.4,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "rated": 7,
+   "growth": -4.2,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": -4.2,
    "g_lt": null,
    "g_1y": 0.4,
    "g_hist": null,
    "pe_ttm": 15.85498,
    "pe_fwd": 25.252207,
-   "peg_ttm": 39.637449999999994,
-   "peg_fwd": 63.130517499999996,
-   "lynch_ratio": 0.03,
-   "fair_gap_pct": -97.47713336756021,
+   "peg_ttm": null,
+   "peg_fwd": null,
+   "lynch_ratio": -0.26,
+   "fair_gap_pct": null,
    "div_yield": 0.0,
    "ev_fcf": -4.64181862348077,
    "price": 576.17,
@@ -909,21 +946,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.03,
+     "value": -0.26,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
-     "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 39.64,
-     "status": "neutral",
-     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+     "label": "PEG",
+     "value": null,
+     "status": "unknown",
+     "rule": "braucht positives Wachstum"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 0.4,
+     "value": -4.2,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -965,7 +1002,8 @@
    ],
    "flags": [
     "Asset Play bewertet über KGV ex Nettocash (Ersatzmaß)",
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Konsens dünn (ca. 4 Analysten), Investmentgewinne verzerren",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
    "fetched": "2026-12-20T10:08:53Z"
@@ -973,25 +1011,27 @@
   {
    "ticker": "LLY",
    "name": "Eli Lilly",
-   "category": "fast_grower",
-   "category_label": "Fast Grower",
-   "row": 2,
-   "row_label": "Fair",
-   "metric": "PEG 0.99",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.50",
    "pass": 2,
-   "fail": 3,
-   "rated": 9,
-   "growth": 43.46,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "fail": 5,
+   "rated": 10,
+   "growth": 17.2,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 17.2,
    "g_lt": null,
    "g_1y": 43.46,
    "g_hist": 49.27183319275166,
    "pe_ttm": 43.00196,
    "pe_fwd": 25.731087,
-   "peg_ttm": 0.9894606534744592,
-   "peg_fwd": 0.5920636677404509,
-   "lynch_ratio": 1.02,
-   "fair_gap_pct": -30.235738091938124,
+   "peg_ttm": 2.500113953488372,
+   "peg_fwd": 1.4959934302325582,
+   "lynch_ratio": 0.41,
+   "fair_gap_pct": -60.00182317271119,
    "div_yield": 0.6053231939163498,
    "ev_fcf": 130.13557147643206,
    "price": 1315.0,
@@ -1000,21 +1040,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.02,
-     "status": "neutral",
+     "value": 0.41,
+     "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.99,
-     "status": "pass",
+     "value": 2.5,
+     "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 43.5,
+     "value": 17.2,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -1059,10 +1099,17 @@
      "value": -0.3,
      "status": "neutral",
      "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 22.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:08:55Z"
   },
@@ -1073,21 +1120,23 @@
    "category_label": "Cyclical",
    "row": 2,
    "row_label": "Fair",
-   "metric": "PEG 0.55",
+   "metric": "PEG 0.31",
    "pass": 3,
    "fail": 1,
    "rated": 9,
-   "growth": 14.180000000000001,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 25.1,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 25.1,
    "g_lt": null,
    "g_1y": 14.180000000000001,
    "g_hist": null,
    "pe_ttm": 7.755795,
    "pe_fwd": 3.913576,
-   "peg_ttm": 0.5469531029619181,
-   "peg_fwd": 0.27599266572637515,
-   "lynch_ratio": 1.84,
-   "fair_gap_pct": 82.83103150611899,
+   "peg_ttm": 0.3089958167330677,
+   "peg_fwd": 0.1559193625498008,
+   "lynch_ratio": 3.25,
+   "fair_gap_pct": 223.628976784456,
    "div_yield": 0.07440753004204025,
    "ev_fcf": 19.347217687300574,
    "price": 806.37,
@@ -1096,21 +1145,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.84,
+     "value": 3.25,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.55,
+     "value": 0.31,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 14.2,
+     "value": 25.1,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -1159,7 +1208,7 @@
    ],
    "flags": [
     "Zykliker mit KGV < 12: mögliches Gewinn-Peak, auf „fair“ gedeckelt",
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:08:57Z"
   },
@@ -1170,21 +1219,23 @@
    "category_label": "Cyclical",
    "row": 3,
    "row_label": "Teuer",
-   "metric": "PEG 1.72",
+   "metric": "PEG 1.71",
    "pass": 2,
    "fail": 1,
    "rated": 7,
-   "growth": 7.35,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 7.4,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 7.4,
    "g_lt": null,
    "g_1y": 7.35,
    "g_hist": 18.307585413289562,
    "pe_ttm": 12.6236515,
    "pe_fwd": 11.872517,
-   "peg_ttm": 1.7175036054421768,
-   "peg_fwd": 1.6153084353741498,
-   "lynch_ratio": 0.75,
-   "fair_gap_pct": -41.775959198493396,
+   "peg_ttm": 1.705898851351351,
+   "peg_fwd": 1.604394189189189,
+   "lynch_ratio": 0.76,
+   "fair_gap_pct": -41.37987728827907,
    "div_yield": 2.169411300660684,
    "ev_fcf": null,
    "price": 304.23,
@@ -1193,21 +1244,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.75,
+     "value": 0.76,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 1.72,
+     "value": 1.71,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 7.3,
+     "value": 7.4,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -1241,7 +1292,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
    "fetched": "2026-12-20T10:08:59Z"
@@ -1253,21 +1304,23 @@
    "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 3.78",
+   "metric": "PEG 5.07",
    "pass": 5,
    "fail": 3,
    "rated": 10,
-   "growth": 11.68,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 8.7,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 8.7,
    "g_lt": null,
    "g_1y": 11.68,
    "g_hist": 24.343980975625712,
    "pe_ttm": 44.123188,
    "pe_fwd": 37.722637,
-   "peg_ttm": 3.777670205479452,
-   "peg_fwd": 3.2296778253424656,
-   "lynch_ratio": 0.28,
-   "fair_gap_pct": -73.52865799270896,
+   "peg_ttm": 5.071630804597701,
+   "peg_fwd": 4.335935287356322,
+   "lynch_ratio": 0.22,
+   "fair_gap_pct": -80.28247641580205,
    "div_yield": 0.8129413696830349,
    "ev_fcf": 226.11937435946078,
    "price": 121.78,
@@ -1276,21 +1329,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.28,
+     "value": 0.22,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 3.78,
+     "value": 5.07,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 11.7,
+     "value": 8.7,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -1345,7 +1398,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:01Z"
   },
@@ -1354,22 +1407,24 @@
    "name": "AMD",
    "category": "fast_grower",
    "category_label": "Fast Grower",
-   "row": 2,
-   "row_label": "Fair",
-   "metric": "PEG 0.93",
-   "pass": 5,
-   "fail": 2,
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 3.60",
+   "pass": 4,
+   "fail": 3,
    "rated": 9,
-   "growth": 118.19,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 30.4,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 30.4,
    "g_lt": null,
    "g_1y": 118.19,
    "g_hist": 46.66355102918431,
    "pe_ttm": 109.58121,
    "pe_fwd": 29.12846,
-   "peg_ttm": 0.9271614349775785,
-   "peg_fwd": 0.24645452237921991,
-   "lynch_ratio": 1.08,
+   "peg_ttm": 3.604645065789474,
+   "peg_fwd": 0.9581730263157895,
+   "lynch_ratio": 0.28,
    "fair_gap_pct": -72.62304367692235,
    "div_yield": 0.0,
    "ev_fcf": 113.43253117652564,
@@ -1379,22 +1434,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.08,
-     "status": "neutral",
+     "value": 0.28,
+     "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.93,
-     "status": "pass",
+     "value": 3.6,
+     "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 118.2,
-     "status": "fail",
+     "value": 30.4,
+     "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -1441,8 +1496,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
-    "Wachstum > 50 %: Lynch warnt"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
+    "Trailing-KGV 110 vs. Forward 29: Einmaleffekt im Basisjahr möglich"
    ],
    "fetched": "2026-12-20T10:09:03Z"
   },
@@ -1451,23 +1506,25 @@
    "name": "ASML",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 2,
-   "row_label": "Fair",
-   "metric": "PEG 0.94",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.11",
    "pass": 4,
    "fail": 0,
    "rated": 8,
-   "growth": 37.55,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 16.8,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 16.8,
    "g_lt": null,
    "g_1y": 37.55,
    "g_hist": 20.478678306052124,
    "pe_ttm": 35.400543,
    "pe_fwd": 22.407974,
-   "peg_ttm": 0.9427574700399468,
-   "peg_fwd": 0.5967503062583223,
-   "lynch_ratio": 1.08,
-   "fair_gap_pct": -15.255537182014411,
+   "peg_ttm": 2.1071751785714286,
+   "peg_fwd": 1.3338079761904762,
+   "lynch_ratio": 0.49,
+   "fair_gap_pct": -52.54310082192807,
    "div_yield": 0.6490382939564845,
    "ev_fcf": 2941.8078237438212,
    "price": 1434.43,
@@ -1476,21 +1533,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.08,
+     "value": 0.49,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.94,
+     "value": 2.11,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 37.5,
+     "value": 16.8,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -1531,7 +1588,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Kurs in USD, Bilanz in EUR: Nettocash nicht berechnet"
    ],
    "fetched": "2026-12-20T10:09:05Z"
@@ -1543,21 +1600,23 @@
    "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 2.44",
+   "metric": "PEG 2.65",
    "pass": 3,
    "fail": 4,
    "rated": 9,
-   "growth": 14.109999,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 13.0,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 13.0,
    "g_lt": null,
    "g_1y": 14.109999,
    "g_hist": 14.163372646989902,
    "pe_ttm": 34.39438,
    "pe_fwd": 24.967566,
-   "peg_ttm": 2.437589116767478,
-   "peg_fwd": 1.7694945265410722,
-   "lynch_ratio": 0.43,
-   "fair_gap_pct": -58.97585884670693,
+   "peg_ttm": 2.6457215384615385,
+   "peg_fwd": 1.920582,
+   "lynch_ratio": 0.4,
+   "fair_gap_pct": -62.20312737139033,
    "div_yield": 0.7286144648653698,
    "ev_fcf": 37.8226145394952,
    "price": 428.21,
@@ -1566,21 +1625,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.43,
+     "value": 0.4,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 2.44,
+     "value": 2.65,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 14.1,
+     "value": 13.0,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -1628,7 +1687,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
    "fetched": "2026-12-20T10:09:07Z"
@@ -1638,23 +1697,25 @@
    "name": "ExxonMobil",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 5,
-   "row_label": "Nicht bewertbar",
-   "metric": "PEG n.m.",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.63",
    "pass": 3,
    "fail": 1,
-   "rated": 8,
-   "growth": -9.71,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "rated": 9,
+   "growth": 9.5,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 9.5,
    "g_lt": null,
    "g_1y": -9.71,
    "g_hist": -20.351593235352716,
    "pe_ttm": 15.446446,
    "pe_fwd": 12.666986,
-   "peg_ttm": null,
-   "peg_fwd": null,
-   "lynch_ratio": -0.45,
-   "fair_gap_pct": null,
+   "peg_ttm": 1.6259416842105263,
+   "peg_fwd": 1.333366947368421,
+   "lynch_ratio": 0.79,
+   "fair_gap_pct": -38.49717922167986,
    "div_yield": 2.773637482988789,
    "ev_fcf": 23.245827757192814,
    "price": 154.31,
@@ -1663,21 +1724,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": -0.45,
+     "value": 0.79,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
-     "label": "PEG",
-     "value": null,
-     "status": "unknown",
-     "rule": "braucht positives Wachstum"
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.63,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": -9.7,
+     "value": 9.5,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -1725,7 +1786,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "EPS-Konsens-Quelle veraltet (Sep 2025)",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:09Z"
   },
@@ -1736,21 +1798,23 @@
    "category_label": "Slow Grower",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 6.19",
-   "pass": 0,
+   "metric": "PEG 14.22",
+   "pass": 1,
    "fail": 5,
    "rated": 10,
-   "growth": 6.2,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 2.7,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 2.7,
    "g_lt": null,
    "g_1y": 6.2,
    "g_hist": 17.90172233284293,
    "pe_ttm": 38.385197,
    "pe_fwd": 22.58605,
-   "peg_ttm": 6.191160806451612,
-   "peg_fwd": 3.6429112903225804,
-   "lynch_ratio": 0.22,
-   "fair_gap_pct": -83.84794013171275,
+   "peg_ttm": 14.216739629629627,
+   "peg_fwd": 8.365203703703703,
+   "lynch_ratio": 0.13,
+   "fair_gap_pct": -92.96603844445556,
    "div_yield": 2.1093227342489476,
    "ev_fcf": 34.54485556366924,
    "price": 254.11,
@@ -1759,22 +1823,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.22,
+     "value": 0.13,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 6.19,
+     "value": 14.22,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 6.2,
-     "status": "neutral",
+     "value": 2.7,
+     "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -1828,7 +1892,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "EPS-Rate US-Seite 2,7 % vs. ca. 8,6 % Spiegelseite",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:12Z"
   },
@@ -1839,21 +1904,23 @@
    "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 2.20",
-   "pass": 3,
+   "metric": "PEG 2.66",
+   "pass": 4,
    "fail": 4,
    "rated": 9,
-   "growth": 15.609999,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 12.9,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 12.9,
    "g_lt": null,
    "g_1y": 15.609999,
    "g_hist": 17.359895932136805,
    "pe_ttm": 34.264782,
    "pe_fwd": 28.239086,
-   "peg_ttm": 2.1950534397856143,
-   "peg_fwd": 1.8090382965431324,
-   "lynch_ratio": 0.47,
-   "fair_gap_pct": -54.44302257635842,
+   "peg_ttm": 2.6561846511627905,
+   "peg_fwd": 2.189076434108527,
+   "lynch_ratio": 0.39,
+   "fair_gap_pct": -62.35201496393585,
    "div_yield": 0.6108735491753208,
    "ev_fcf": 35.113258029710515,
    "price": 654.8,
@@ -1862,22 +1929,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.47,
+     "value": 0.39,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 2.2,
+     "value": 2.66,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 15.6,
-     "status": "neutral",
+     "value": 12.9,
+     "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -1924,7 +1991,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
    "fetched": "2026-12-20T10:09:14Z"
@@ -1940,15 +2007,17 @@
    "pass": 2,
    "fail": 2,
    "rated": 6,
-   "growth": 20.75,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 35.9,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 35.9,
    "g_lt": null,
    "g_1y": 20.75,
    "g_hist": null,
    "pe_ttm": null,
    "pe_fwd": 32.82459,
    "peg_ttm": null,
-   "peg_fwd": 1.581907951807229,
+   "peg_fwd": 0.9143339832869082,
    "lynch_ratio": null,
    "fair_gap_pct": null,
    "div_yield": 0.0,
@@ -1973,7 +2042,7 @@
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 20.8,
+     "value": 35.9,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2015,32 +2084,35 @@
    ],
    "flags": [
     "Turnaround bewertet über EV/FCF (Ersatzmaß)",
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum von Verlust-/Niedrigbasis",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:16Z"
   },
   {
    "ticker": "ABBV",
    "name": "AbbVie",
-   "category": "stalwart",
-   "category_label": "Stalwart",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 3.05",
-   "pass": 1,
+   "metric": "PEG 2.04",
+   "pass": 2,
    "fail": 4,
-   "rated": 9,
-   "growth": 16.07,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "rated": 8,
+   "growth": 24.0,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 24.0,
    "g_lt": null,
    "g_1y": 16.07,
    "g_hist": -29.02943338974997,
    "pe_ttm": 48.998283,
    "pe_fwd": 17.58382,
-   "peg_ttm": 3.049053080273802,
-   "peg_fwd": 1.094201617921593,
-   "lynch_ratio": 0.38,
-   "fair_gap_pct": -67.20293239663113,
+   "peg_ttm": 2.041595125,
+   "peg_fwd": 0.7326591666666666,
+   "lynch_ratio": 0.54,
+   "fair_gap_pct": -51.01869181824188,
    "div_yield": 2.426622716274503,
    "ev_fcf": 32.479235801468676,
    "price": 285.17,
@@ -2049,22 +2121,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.38,
+     "value": 0.54,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 3.05,
+     "value": 2.04,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 16.1,
-     "status": "neutral",
+     "value": 24.0,
+     "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -2101,17 +2173,11 @@
      "value": 0.1,
      "status": "neutral",
      "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
-    },
-    {
-     "id": "dividend",
-     "label": "Ausschüttungsquote (%)",
-     "value": 117.0,
-     "status": "neutral",
-     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum von gedrückter Post-Humira-Basis",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:18Z"
   },
@@ -2122,21 +2188,23 @@
    "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 3.32",
+   "metric": "PEG 2.95",
    "pass": 2,
    "fail": 5,
    "rated": 10,
-   "growth": 10.479999,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 11.8,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 11.8,
    "g_lt": null,
    "g_1y": 10.479999,
    "g_hist": 2.746874400366228,
    "pe_ttm": 34.832447,
    "pe_fwd": 21.65026,
-   "peg_ttm": 3.323707091956784,
-   "peg_fwd": 2.0658647009412885,
-   "lynch_ratio": 0.34,
-   "fair_gap_pct": -69.91311290877726,
+   "peg_ttm": 2.951902288135593,
+   "peg_fwd": 1.8347677966101694,
+   "lynch_ratio": 0.38,
+   "fair_gap_pct": -66.12353992815952,
    "div_yield": 1.282736504543025,
    "ev_fcf": 51.09871752247139,
    "price": 130.97,
@@ -2145,21 +2213,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.34,
+     "value": 0.38,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 3.32,
+     "value": 2.95,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 10.5,
+     "value": 11.8,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2214,7 +2282,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:20Z"
   },
@@ -2225,21 +2293,23 @@
    "category_label": "Cyclical",
    "row": 2,
    "row_label": "Fair",
-   "metric": "PEG 0.66",
+   "metric": "PEG 1.03",
    "pass": 2,
    "fail": 1,
    "rated": 7,
-   "growth": 16.610001,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 10.7,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 10.7,
    "g_lt": null,
    "g_1y": 16.610001,
    "g_hist": 6.09903426261329,
    "pe_ttm": 11.007092,
    "pe_fwd": 9.023781,
-   "peg_ttm": 0.662678587436569,
-   "peg_fwd": 0.543273958863699,
-   "lynch_ratio": 1.76,
-   "fair_gap_pct": 50.90271799309028,
+   "peg_ttm": 1.0287001869158878,
+   "peg_fwd": 0.8433440186915888,
+   "lynch_ratio": 1.22,
+   "fair_gap_pct": -2.789946699818635,
    "div_yield": 2.7491408934707904,
    "ev_fcf": null,
    "price": 46.56,
@@ -2248,21 +2318,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.76,
+     "value": 1.22,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.66,
+     "value": 1.03,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 16.6,
+     "value": 10.7,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2296,8 +2366,8 @@
     }
    ],
    "flags": [
-    "Zykliker mit KGV < 12: mögliches Gewinn-Peak, auf „fair“ gedeckelt",
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "EPS-Konsens-Quelle veraltet (Okt 2025)",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
    "fetched": "2026-12-20T10:09:22Z"
@@ -2307,23 +2377,25 @@
    "name": "Applied Materials",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 2,
-   "row_label": "Fair",
-   "metric": "PEG 0.93",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.22",
    "pass": 3,
    "fail": 1,
    "rated": 9,
-   "growth": 27.93,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 21.2,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 21.2,
    "g_lt": null,
    "g_1y": 27.93,
    "g_hist": 15.881159896875797,
    "pe_ttm": 25.867615,
    "pe_fwd": 13.238773,
-   "peg_ttm": 0.9261587898317222,
-   "peg_fwd": 0.4739983172216255,
-   "lynch_ratio": 1.1,
-   "fair_gap_pct": 7.972845583174171,
+   "peg_ttm": 1.2201705188679246,
+   "peg_fwd": 0.6244704245283019,
+   "lynch_ratio": 0.84,
+   "fair_gap_pct": -18.044241805825557,
    "div_yield": 0.6458295253762262,
    "ev_fcf": 107.06923029136794,
    "price": 328.26,
@@ -2332,21 +2404,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.1,
+     "value": 0.84,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.93,
+     "value": 1.22,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 27.9,
+     "value": 21.2,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2394,7 +2466,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:24Z"
   },
@@ -2405,21 +2477,23 @@
    "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 5.19",
+   "metric": "PEG 5.40",
    "pass": 4,
    "fail": 4,
    "rated": 10,
-   "growth": 9.15,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 8.8,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 8.8,
    "g_lt": null,
    "g_1y": 9.15,
    "g_hist": 11.490584815226379,
    "pe_ttm": 47.49179,
    "pe_fwd": 41.533993,
-   "peg_ttm": 5.19035956284153,
-   "peg_fwd": 4.539234207650273,
+   "peg_ttm": 5.396794318181818,
+   "peg_fwd": 4.719771931818181,
    "lynch_ratio": 0.2,
-   "fair_gap_pct": -80.73351204492397,
+   "fair_gap_pct": -81.47048152954437,
    "div_yield": 0.5648306468655742,
    "ev_fcf": 22.68038147775639,
    "price": 1041.02,
@@ -2435,14 +2509,14 @@
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 5.19,
+     "value": 5.4,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 9.2,
+     "value": 8.8,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2497,7 +2571,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:26Z"
   },
@@ -2506,23 +2580,25 @@
    "name": "Caterpillar",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 2,
-   "row_label": "Fair",
-   "metric": "PEG 1.18",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.38",
    "pass": 2,
    "fail": 2,
    "rated": 9,
-   "growth": 18.98,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 16.2,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 16.2,
    "g_lt": null,
    "g_1y": 18.98,
    "g_hist": 14.168748532167829,
    "pe_ttm": 22.352642,
    "pe_fwd": 17.74192,
-   "peg_ttm": 1.1776945205479452,
-   "peg_fwd": 0.9347692307692308,
-   "lynch_ratio": 0.9,
-   "fair_gap_pct": -15.08833720863958,
+   "peg_ttm": 1.3797927160493828,
+   "peg_fwd": 1.0951802469135803,
+   "lynch_ratio": 0.78,
+   "fair_gap_pct": -27.5253457734437,
    "div_yield": 1.1416364623277477,
    "ev_fcf": 75.36263838786721,
    "price": 571.11,
@@ -2531,21 +2607,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.9,
+     "value": 0.78,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 1.18,
+     "value": 1.38,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 19.0,
+     "value": 16.2,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2593,7 +2669,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:28Z"
   },
@@ -2602,23 +2678,25 @@
    "name": "Chevron",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 5,
-   "row_label": "Nicht bewertbar",
-   "metric": "PEG n.m.",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 1.04",
    "pass": 2,
    "fail": 2,
-   "rated": 8,
-   "growth": -11.03,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "rated": 9,
+   "growth": 14.1,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 14.1,
    "g_lt": null,
    "g_1y": -11.03,
    "g_hist": -28.68529133996226,
    "pe_ttm": 14.726139,
    "pe_fwd": 12.157939,
-   "peg_ttm": null,
-   "peg_fwd": null,
-   "lynch_ratio": -0.51,
-   "fair_gap_pct": null,
+   "peg_ttm": 1.0444070212765957,
+   "peg_fwd": 0.8622651773049647,
+   "lynch_ratio": 1.2,
+   "fair_gap_pct": -4.251888427781381,
    "div_yield": 3.5498828339233186,
    "ev_fcf": 16.037198088864844,
    "price": 200.57,
@@ -2627,21 +2705,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": -0.51,
+     "value": 1.2,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
-     "label": "PEG",
-     "value": null,
-     "status": "unknown",
-     "rule": "braucht positives Wachstum"
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.04,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": -11.0,
+     "value": 14.1,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2689,7 +2767,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:30Z"
   },
@@ -2704,17 +2782,19 @@
    "pass": 2,
    "fail": 2,
    "rated": 8,
-   "growth": 14.2,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 4.4,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 4.4,
    "g_lt": null,
    "g_1y": 14.2,
    "g_hist": -14.517352798270888,
    "pe_ttm": 19.924269,
    "pe_fwd": 14.686622,
-   "peg_ttm": 1.4031175352112677,
-   "peg_fwd": 1.0342691549295775,
-   "lynch_ratio": 0.85,
-   "fair_gap_pct": -28.73013308543465,
+   "peg_ttm": 4.528242954545454,
+   "peg_fwd": 3.337868636363636,
+   "lynch_ratio": 0.35,
+   "fair_gap_pct": -77.91637926590933,
    "div_yield": 2.67219534669431,
    "ev_fcf": 13.750360257133215,
    "price": 347.28,
@@ -2723,21 +2803,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.85,
+     "value": 0.35,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 1.4,
+     "value": 4.53,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 14.2,
+     "value": 4.4,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2779,7 +2859,8 @@
    ],
    "flags": [
     "Turnaround bewertet über EV/FCF (Ersatzmaß)",
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "EPS-Konsens-Quelle veraltet (Okt 2025)",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:32Z"
   },
@@ -2788,23 +2869,25 @@
    "name": "Lam Research",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 2,
-   "row_label": "Fair",
-   "metric": "PEG 1.13",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.70",
    "pass": 3,
    "fail": 1,
    "rated": 9,
-   "growth": 25.979999999999997,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 17.3,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 17.3,
    "g_lt": null,
    "g_1y": 25.979999999999997,
    "g_hist": 20.160427998514162,
    "pe_ttm": 29.38599,
    "pe_fwd": 16.094881,
-   "peg_ttm": 1.1311004618937646,
-   "peg_fwd": 0.6195104311008469,
-   "lynch_ratio": 0.91,
-   "fair_gap_pct": -11.590523239135397,
+   "peg_ttm": 1.6986121387283235,
+   "peg_fwd": 0.9303399421965318,
+   "lynch_ratio": 0.61,
+   "fair_gap_pct": -41.12840846947814,
    "div_yield": 0.6694390911857186,
    "ev_fcf": 53.33533236623363,
    "price": 197.18,
@@ -2813,21 +2896,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.91,
+     "value": 0.61,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 1.13,
+     "value": 1.7,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 26.0,
+     "value": 17.3,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2875,7 +2958,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:34Z"
   },
@@ -2886,21 +2969,23 @@
    "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 2.65",
+   "metric": "PEG 3.95",
    "pass": 4,
    "fail": 5,
    "rated": 10,
-   "growth": 14.29,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 9.6,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 9.6,
    "g_lt": null,
    "g_1y": 14.29,
    "g_hist": 446.0320482827598,
    "pe_ttm": 37.926258,
    "pe_fwd": 36.396584,
-   "peg_ttm": 2.6540418474457663,
-   "peg_fwd": 2.5469967809657104,
-   "lynch_ratio": 0.39,
-   "fair_gap_pct": -62.321618969105785,
+   "peg_ttm": 3.9506518749999997,
+   "peg_fwd": 3.791310833333333,
+   "lynch_ratio": 0.27,
+   "fair_gap_pct": -74.68772163074986,
    "div_yield": 0.5538534056092387,
    "ev_fcf": 57.13100860937005,
    "price": 339.44,
@@ -2909,21 +2994,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.39,
+     "value": 0.27,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 2.65,
+     "value": 3.95,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 14.3,
+     "value": 9.6,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -2978,7 +3063,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:36Z"
   },
@@ -2989,21 +3074,23 @@
    "category_label": "Cyclical",
    "row": 2,
    "row_label": "Fair",
-   "metric": "PEG 0.97",
+   "metric": "PEG 0.92",
    "pass": 3,
    "fail": 0,
    "rated": 7,
-   "growth": 10.15,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 10.8,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 10.8,
    "g_lt": null,
    "g_1y": 10.15,
    "g_hist": 18.56311014966876,
    "pe_ttm": 9.894531,
    "pe_fwd": 8.119405,
-   "peg_ttm": 0.9748306403940887,
-   "peg_fwd": 0.7999413793103448,
-   "lynch_ratio": 1.29,
-   "fair_gap_pct": 2.5819212653939827,
+   "peg_ttm": 0.9161602777777778,
+   "peg_fwd": 0.7517967592592593,
+   "lynch_ratio": 1.36,
+   "fair_gap_pct": 9.151206863670435,
    "div_yield": 2.6319252533228057,
    "ev_fcf": null,
    "price": 75.99,
@@ -3012,21 +3099,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.29,
+     "value": 1.36,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.97,
+     "value": 0.92,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 10.2,
+     "value": 10.8,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -3060,7 +3147,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
    "fetched": "2026-12-20T10:09:38Z"
@@ -3072,21 +3159,23 @@
    "category_label": "Slow Grower",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 5.12",
-   "pass": 2,
+   "metric": "PEG 4.21",
+   "pass": 1,
    "fail": 5,
    "rated": 10,
-   "growth": 5.35,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 6.5,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 6.5,
    "g_lt": null,
    "g_1y": 5.35,
    "g_hist": 11.551776147388226,
    "pe_ttm": 27.384163,
    "pe_fwd": 26.426008,
-   "peg_ttm": 5.118535140186917,
-   "peg_fwd": 4.939440747663552,
-   "lynch_ratio": 0.28,
-   "fair_gap_pct": -80.46316040406273,
+   "peg_ttm": 4.212948153846154,
+   "peg_fwd": 4.065539692307692,
+   "lynch_ratio": 0.32,
+   "fair_gap_pct": -76.26365282736595,
    "div_yield": 2.2702934247162134,
    "ev_fcf": 98.81710981722578,
    "price": 93.38,
@@ -3095,22 +3184,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.28,
+     "value": 0.32,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 5.12,
+     "value": 4.21,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 5.3,
-     "status": "pass",
+     "value": 6.5,
+     "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -3164,7 +3253,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "EPS-Konsens-Quelle veraltet (Aug 2025)",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:40Z"
   },
@@ -3175,21 +3265,23 @@
    "category_label": "Slow Grower",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 4.09",
-   "pass": 2,
+   "metric": "PEG 6.17",
+   "pass": 3,
    "fail": 4,
    "rated": 10,
-   "growth": 6.329999999999999,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 4.2,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 4.2,
    "g_lt": null,
    "g_1y": 6.329999999999999,
    "g_hist": 3.9127071473470387,
    "pe_ttm": 25.895988,
    "pe_fwd": 23.427029,
-   "peg_ttm": 4.09099336492891,
-   "peg_fwd": 3.7009524486571888,
-   "lynch_ratio": 0.34,
-   "fair_gap_pct": -75.55605910846113,
+   "peg_ttm": 6.165711428571428,
+   "peg_fwd": 5.577864047619047,
+   "lynch_ratio": 0.26,
+   "fair_gap_pct": -83.7812714463723,
    "div_yield": 2.4959834748680283,
    "ev_fcf": 33.86463728038283,
    "price": 174.28,
@@ -3198,22 +3290,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.34,
+     "value": 0.26,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 4.09,
+     "value": 6.17,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 6.3,
-     "status": "neutral",
+     "value": 4.2,
+     "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -3267,7 +3359,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:43Z"
   },
@@ -3276,23 +3368,25 @@
    "name": "Morgan Stanley",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 4,
-   "row_label": "Sehr teuer",
-   "metric": "PEG 2.32",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.85",
    "pass": 2,
    "fail": 1,
    "rated": 8,
-   "growth": 5.74,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 7.2,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 7.2,
    "g_lt": null,
    "g_1y": 5.74,
    "g_hist": 18.408680655257537,
    "pe_ttm": 13.339414,
    "pe_fwd": 12.333812,
-   "peg_ttm": 2.323939721254355,
-   "peg_fwd": 2.1487477351916375,
-   "lynch_ratio": 0.64,
-   "fair_gap_pct": -56.96962400297344,
+   "peg_ttm": 1.8526963888888888,
+   "peg_fwd": 1.7130294444444445,
+   "lynch_ratio": 0.74,
+   "fair_gap_pct": -46.02461547411303,
    "div_yield": 2.7346768919802624,
    "ev_fcf": null,
    "price": 168.21,
@@ -3301,21 +3395,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.64,
+     "value": 0.74,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 2.32,
+     "value": 1.85,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 5.7,
+     "value": 7.2,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -3356,7 +3450,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
    "fetched": "2026-12-20T10:09:45Z"
@@ -3368,21 +3462,23 @@
    "category_label": "Slow Grower",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 5.06",
-   "pass": 1,
+   "metric": "PEG 3.82",
+   "pass": 0,
    "fail": 6,
    "rated": 10,
-   "growth": 4.61,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 6.1,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 6.1,
    "g_lt": null,
    "g_1y": 4.61,
    "g_hist": -5.176454930934304,
    "pe_ttm": 23.31228,
    "pe_fwd": 21.180296,
-   "peg_ttm": 5.056893709327548,
-   "peg_fwd": 4.594424295010845,
-   "lynch_ratio": 0.32,
-   "fair_gap_pct": -80.22501445590049,
+   "peg_ttm": 3.82168524590164,
+   "peg_fwd": 3.4721796721311473,
+   "lynch_ratio": 0.38,
+   "fair_gap_pct": -73.83353322798114,
    "div_yield": 2.8055388320288985,
    "ev_fcf": 33.81724073085026,
    "price": 332.2,
@@ -3391,22 +3487,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.32,
+     "value": 0.38,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 5.06,
+     "value": 3.82,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 4.6,
-     "status": "pass",
+     "value": 6.1,
+     "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -3460,7 +3556,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:47Z"
   },
@@ -3471,21 +3567,23 @@
    "category_label": "Fast Grower",
    "row": 1,
    "row_label": "Günstig",
-   "metric": "PEG 0.63",
+   "metric": "PEG 0.90",
    "pass": 4,
    "fail": 2,
    "rated": 8,
-   "growth": 32.349998,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 22.8,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 22.8,
    "g_lt": null,
    "g_1y": 32.349998,
    "g_hist": 23.834995611269672,
    "pe_ttm": 20.486395,
    "pe_fwd": 11.098714,
-   "peg_ttm": 0.6332734549164424,
-   "peg_fwd": 0.3430823705151388,
-   "lynch_ratio": 1.66,
-   "fair_gap_pct": 46.43864867391261,
+   "peg_ttm": 0.8985260964912282,
+   "peg_fwd": 0.4867857017543859,
+   "lynch_ratio": 1.19,
+   "fair_gap_pct": 11.29337299217359,
    "div_yield": 1.6603021749958493,
    "ev_fcf": null,
    "price": 120.46,
@@ -3494,22 +3592,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.66,
-     "status": "pass",
+     "value": 1.19,
+     "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.63,
+     "value": 0.9,
      "status": "pass",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 32.3,
-     "status": "neutral",
+     "value": 22.8,
+     "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -3549,7 +3647,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Free Cashflow negativ"
    ],
    "fetched": "2026-12-20T10:09:49Z"
@@ -3559,23 +3657,25 @@
    "name": "Goldman Sachs",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 4,
-   "row_label": "Sehr teuer",
-   "metric": "PEG 2.74",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 1.20",
    "pass": 2,
    "fail": 2,
    "rated": 8,
-   "growth": 4.32,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 9.9,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 9.9,
    "g_lt": null,
    "g_1y": 4.32,
    "g_hist": 19.517798624784866,
    "pe_ttm": 11.832063,
    "pe_fwd": 11.067225,
-   "peg_ttm": 2.738903472222222,
-   "peg_fwd": 2.5618576388888887,
-   "lynch_ratio": 0.57,
-   "fair_gap_pct": -63.48903821759569,
+   "peg_ttm": 1.1951578787878787,
+   "peg_fwd": 1.1179015151515153,
+   "lynch_ratio": 1.04,
+   "fair_gap_pct": -16.32904591532347,
    "div_yield": 2.4303699022991303,
    "ev_fcf": null,
    "price": 822.92,
@@ -3584,21 +3684,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.57,
+     "value": 1.04,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 2.74,
+     "value": 1.2,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 4.3,
+     "value": 9.9,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -3639,7 +3739,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "EPS-Konsens-Quelle veraltet (Nov 2025)",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
    "fetched": "2026-12-20T10:09:51Z"
@@ -3647,25 +3748,27 @@
   {
    "ticker": "MRK",
    "name": "Merck",
-   "category": "fast_grower",
-   "category_label": "Fast Grower",
-   "row": 1,
-   "row_label": "Günstig",
-   "metric": "PEG 0.62",
-   "pass": 5,
-   "fail": 3,
-   "rated": 9,
-   "growth": 217.87,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 14.78",
+   "pass": 4,
+   "fail": 4,
+   "rated": 10,
+   "growth": 9.2,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 9.2,
    "g_lt": null,
    "g_1y": 217.87,
    "g_hist": 8.433903046142621,
    "pe_ttm": 136.02,
    "pe_fwd": 15.172389,
-   "peg_ttm": 0.6243172534079956,
-   "peg_fwd": 0.06963964290632028,
-   "lynch_ratio": 1.62,
-   "fair_gap_pct": -77.94441993824438,
+   "peg_ttm": 14.784782608695654,
+   "peg_fwd": 1.6491727173913047,
+   "lynch_ratio": 0.09,
+   "fair_gap_pct": -93.2362887810616,
    "div_yield": 2.5878547272459933,
    "ev_fcf": 27.069447996894176,
    "price": 136.02,
@@ -3674,22 +3777,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.62,
-     "status": "pass",
+     "value": 0.09,
+     "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 0.62,
-     "status": "pass",
+     "value": 14.78,
+     "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 217.9,
-     "status": "fail",
+     "value": 9.2,
+     "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -3733,36 +3836,45 @@
      "value": -2.1,
      "status": "pass",
      "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 343.0,
+     "status": "neutral",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
-    "Wachstum > 50 %: Lynch warnt"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
+    "Trailing-KGV 136 vs. Forward 15: Einmaleffekt im Basisjahr möglich"
    ],
    "fetched": "2026-12-20T10:09:53Z"
   },
   {
    "ticker": "PM",
    "name": "Philip Morris Intl.",
-   "category": "slow_grower",
-   "category_label": "Slow Grower",
+   "category": "stalwart",
+   "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 3.31",
-   "pass": 0,
+   "metric": "PEG 2.07",
+   "pass": 1,
    "fail": 5,
    "rated": 9,
-   "growth": 7.9,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 12.6,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 12.6,
    "g_lt": null,
    "g_1y": 7.9,
    "g_hist": 7.709372585660357,
    "pe_ttm": 26.109669,
    "pe_fwd": 20.094465,
-   "peg_ttm": 3.305021392405063,
-   "peg_fwd": 2.543603164556962,
-   "lynch_ratio": 0.44,
-   "fair_gap_pct": -69.74300976393076,
+   "peg_ttm": 2.0721959523809526,
+   "peg_fwd": 1.5947988095238095,
+   "lynch_ratio": 0.62,
+   "fair_gap_pct": -51.74201557285157,
    "div_yield": 3.5370841162816404,
    "ev_fcf": 28.203871966294106,
    "price": 180.94,
@@ -3771,22 +3883,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.44,
+     "value": 0.62,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 3.31,
+     "value": 2.07,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 7.9,
-     "status": "neutral",
+     "value": 12.6,
+     "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -3833,7 +3945,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "EPS-Konsens-Quelle veraltet (Okt 2025)",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:55Z"
   },
@@ -3844,21 +3957,23 @@
    "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 3.09",
+   "metric": "PEG 3.32",
    "pass": 4,
    "fail": 4,
    "rated": 10,
-   "growth": 9.25,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 8.6,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 8.6,
    "g_lt": null,
    "g_1y": 9.25,
    "g_hist": 31.14415118326348,
    "pe_ttm": 28.5643,
    "pe_fwd": 14.962875,
-   "peg_ttm": 3.088032432432432,
-   "peg_fwd": 1.6176081081081082,
-   "lynch_ratio": 0.44,
-   "fair_gap_pct": -67.6169204216452,
+   "peg_ttm": 3.3214302325581397,
+   "peg_fwd": 1.7398691860465116,
+   "lynch_ratio": 0.41,
+   "fair_gap_pct": -69.89248817579985,
    "div_yield": 3.1850557720736465,
    "ev_fcf": 28.478200339481415,
    "price": 148.82,
@@ -3867,21 +3982,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.44,
+     "value": 0.41,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 3.09,
+     "value": 3.32,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 9.2,
+     "value": 8.6,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -3936,7 +4051,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:57Z"
   },
@@ -3947,21 +4062,23 @@
    "category_label": "Fast Grower",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 2.72",
+   "metric": "PEG 4.78",
    "pass": 3,
-   "fail": 5,
+   "fail": 4,
    "rated": 8,
-   "growth": 50.339999999999996,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 28.7,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 28.7,
    "g_lt": null,
    "g_1y": 50.339999999999996,
    "g_hist": null,
    "pe_ttm": 137.08725,
    "pe_fwd": 80.26248,
-   "peg_ttm": 2.723227056019071,
-   "peg_fwd": 1.5944076281287247,
-   "lynch_ratio": 0.37,
-   "fair_gap_pct": -78.1161267732776,
+   "peg_ttm": 4.776559233449478,
+   "peg_fwd": 2.7966020905923346,
+   "lynch_ratio": 0.21,
+   "fair_gap_pct": -79.06442794643557,
    "div_yield": 0.0,
    "ev_fcf": 181.6953951635319,
    "price": 204.26,
@@ -3970,22 +4087,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.37,
+     "value": 0.21,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 2.72,
+     "value": 4.78,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 50.3,
-     "status": "fail",
+     "value": 28.7,
+     "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -4025,33 +4142,34 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
-    "Wachstum > 50 %: Lynch warnt"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:09:59Z"
   },
   {
    "ticker": "NFLX",
    "name": "Netflix",
-   "category": "slow_grower",
-   "category_label": "Slow Grower",
-   "row": 4,
-   "row_label": "Sehr teuer",
-   "metric": "PEG 3.64",
-   "pass": 4,
-   "fail": 3,
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 1.11",
+   "pass": 3,
+   "fail": 2,
    "rated": 9,
-   "growth": 4.8,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 15.8,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 15.8,
    "g_lt": null,
    "g_1y": 4.8,
    "g_hist": 36.48946982486683,
    "pe_ttm": 17.480114,
    "pe_fwd": 16.37538,
-   "peg_ttm": 3.641690416666667,
-   "peg_fwd": 3.4115375,
-   "lynch_ratio": 0.27,
-   "fair_gap_pct": -72.5402248520805,
+   "peg_ttm": 1.106336329113924,
+   "peg_fwd": 1.0364164556962026,
+   "lynch_ratio": 0.9,
+   "fair_gap_pct": -9.611573471431589,
    "div_yield": 0.0,
    "ev_fcf": 10.283052687843481,
    "price": 61.53,
@@ -4060,22 +4178,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.27,
+     "value": 0.9,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 3.64,
-     "status": "fail",
+     "value": 1.11,
+     "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 4.8,
-     "status": "pass",
+     "value": 15.8,
+     "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -4122,7 +4240,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:10:01Z"
   },
@@ -4131,23 +4249,25 @@
    "name": "Royal Bank of Canada",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 3,
-   "row_label": "Teuer",
-   "metric": "PEG 1.52",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 3.33",
    "pass": 1,
    "fail": 0,
    "rated": 6,
-   "growth": 10.27,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 4.7,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 4.7,
    "g_lt": null,
    "g_1y": 10.27,
    "g_hist": 16.171502589867526,
    "pe_ttm": 15.627623,
    "pe_fwd": 12.833291,
-   "peg_ttm": 1.5216770204479066,
-   "peg_fwd": 1.2495901655306718,
-   "lynch_ratio": 0.84,
-   "fair_gap_pct": -34.283032038845576,
+   "peg_ttm": 3.325026170212766,
+   "peg_fwd": 2.7304874468085103,
+   "lynch_ratio": 0.49,
+   "fair_gap_pct": -69.92504874221754,
    "div_yield": 2.919789685647164,
    "ev_fcf": null,
    "price": 178.78,
@@ -4156,21 +4276,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.84,
+     "value": 0.49,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 1.52,
+     "value": 3.33,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 10.3,
+     "value": 4.7,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -4197,7 +4317,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "EPS-Konsens-Quelle sehr veraltet (Apr 2025)",
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
     "Kurs in USD, Bilanz in CAD: Nettocash nicht berechnet",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
@@ -4206,25 +4327,27 @@
   {
    "ticker": "RTX",
    "name": "RTX",
-   "category": "slow_grower",
-   "category_label": "Slow Grower",
+   "category": "stalwart",
+   "category_label": "Stalwart",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 6.82",
+   "metric": "PEG 3.25",
    "pass": 3,
    "fail": 4,
    "rated": 10,
-   "growth": 4.81,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 10.1,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 10.1,
    "g_lt": null,
    "g_1y": 4.81,
    "g_hist": 12.323650810265118,
    "pe_ttm": 32.796745,
    "pe_fwd": 24.917322,
-   "peg_ttm": 6.818450103950105,
-   "peg_fwd": 5.180316424116424,
-   "lynch_ratio": 0.19,
-   "fair_gap_pct": -85.33391042312279,
+   "peg_ttm": 3.247202475247525,
+   "peg_fwd": 2.4670615841584156,
+   "lynch_ratio": 0.35,
+   "fair_gap_pct": -69.20426097162996,
    "div_yield": 1.4476945959345562,
    "ev_fcf": 36.573632191968166,
    "price": 201.7,
@@ -4233,21 +4356,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.19,
+     "value": 0.35,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 6.82,
+     "value": 3.25,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 4.8,
+     "value": 10.1,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -4302,7 +4425,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:10:05Z"
   },
@@ -4311,23 +4434,25 @@
    "name": "Dell Technologies",
    "category": "stalwart",
    "category_label": "Stalwart",
-   "row": 3,
-   "row_label": "Teuer",
-   "metric": "PEG 1.84",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 0.97",
    "pass": 4,
-   "fail": 3,
+   "fail": 2,
    "rated": 9,
-   "growth": 8.01,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 15.2,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 15.2,
    "g_lt": null,
    "g_1y": 8.01,
    "g_hist": 38.8859258627138,
    "pe_ttm": 14.748126,
    "pe_fwd": 10.141692,
-   "peg_ttm": 1.8412142322097378,
-   "peg_fwd": 1.266128838951311,
-   "lynch_ratio": 0.59,
-   "fair_gap_pct": -45.68801487049948,
+   "peg_ttm": 0.9702714473684211,
+   "peg_fwd": 0.6672165789473685,
+   "lynch_ratio": 1.08,
+   "fair_gap_pct": 3.063941818777516,
    "div_yield": 0.7113620324629499,
    "ev_fcf": 47.82578013310033,
    "price": 354.25,
@@ -4336,22 +4461,22 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.59,
-     "status": "fail",
+     "value": 1.08,
+     "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 1.84,
-     "status": "neutral",
+     "value": 0.97,
+     "status": "pass",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 8.0,
-     "status": "pass",
+     "value": 15.2,
+     "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
     {
@@ -4398,7 +4523,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:10:07Z"
   },
@@ -4409,20 +4534,22 @@
    "category_label": "Fast Grower",
    "row": 4,
    "row_label": "Sehr teuer",
-   "metric": "PEG 6.12",
+   "metric": "PEG 7.08",
    "pass": 3,
    "fail": 3,
    "rated": 8,
-   "growth": 36.66,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 31.7,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 31.7,
    "g_lt": null,
    "g_1y": 36.66,
    "g_hist": 18.509379279561156,
    "pe_ttm": 224.4253,
    "pe_fwd": 63.100098,
-   "peg_ttm": 6.121803055100928,
-   "peg_fwd": 1.7212247135842882,
-   "lynch_ratio": 0.16,
+   "peg_ttm": 7.079662460567823,
+   "peg_fwd": 1.9905393690851736,
+   "lynch_ratio": 0.14,
    "fair_gap_pct": -86.63252316026758,
    "div_yield": 0.0,
    "ev_fcf": 180.95977046553617,
@@ -4432,21 +4559,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.16,
+     "value": 0.14,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 6.12,
+     "value": 7.08,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 36.7,
+     "value": 31.7,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -4487,7 +4614,8 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live",
+    "Trailing-KGV 224 vs. Forward 63: Einmaleffekt im Basisjahr möglich"
    ],
    "fetched": "2026-12-20T10:10:09Z"
   },
@@ -4496,23 +4624,25 @@
    "name": "KLA",
    "category": "cyclical",
    "category_label": "Cyclical",
-   "row": 3,
-   "row_label": "Teuer",
-   "metric": "PEG 1.73",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.38",
    "pass": 2,
    "fail": 2,
    "rated": 9,
-   "growth": 22.16,
-   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "growth": 16.1,
+   "growth_basis": "Konsens 3 J. Stand 2026-07-31",
+   "g_fmp": null,
+   "g_override": 16.1,
    "g_lt": null,
    "g_1y": 22.16,
    "g_hist": 14.86507049039818,
    "pe_ttm": 38.396988,
    "pe_fwd": 21.49322,
-   "peg_ttm": 1.7327160649819495,
-   "peg_fwd": 0.9699106498194946,
-   "lynch_ratio": 0.59,
-   "fair_gap_pct": -42.28713981419584,
+   "peg_ttm": 2.3849060869565215,
+   "peg_fwd": 1.3349826086956522,
+   "lynch_ratio": 0.43,
+   "fair_gap_pct": -58.06962775309354,
    "div_yield": 0.6020154430048423,
    "ev_fcf": 71.13295833006916,
    "price": 152.82,
@@ -4521,21 +4651,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.59,
+     "value": 0.43,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Trailing-KGV ÷ Wachstum)",
-     "value": 1.73,
+     "value": 2.38,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 22.2,
+     "value": 16.1,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -4583,7 +4713,7 @@
     }
    ],
    "flags": [
-    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+    "Wachstum aus eigener Konsens-Datei (2026-07-31), nicht live"
    ],
    "fetched": "2026-12-20T10:10:12Z"
   }

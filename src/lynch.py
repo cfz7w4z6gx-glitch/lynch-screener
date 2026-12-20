@@ -19,7 +19,11 @@ def ok(x):
 
 
 def growth(r):
-    """Wie im Tool: langfristiger Konsens, sonst Historie. Zusätzlich Zwischenstufe: Konsens nächstes GJ."""
+    """Reihenfolge: FMP (Forward-CAGR) > eigene Konsens-Datei (overrides.csv) > Yahoo +5y > Yahoo nächstes GJ > Historie."""
+    if ok(r.get("g_fmp")):
+        return r["g_fmp"], "FMP-Konsens, Forward-CAGR (3 J.)"
+    if ok(r.get("g_override")):
+        return r["g_override"], "Konsens 3 J. Stand " + str(r.get("g_override_asof", "?"))
     if ok(r.get("g_lt")):
         return r["g_lt"], "Konsens langfristig (+5y)"
     if ok(r.get("g_1y")):
@@ -132,6 +136,13 @@ def evaluate(ticker, meta, r):
     T = tests(r, cat, g, basis)
     row, metric, notes = valuation_row(r, cat, g, peg)
     flags = list(notes)
+    if r.get("g_override_note"):
+        flags.append(r["g_override_note"])
+    if basis.startswith("Konsens 3 J. Stand"):
+        flags.append("Wachstum aus eigener Konsens-Datei (" + str(r.get("g_override_asof")) + "), nicht live")
+    pt, pf = r.get("pe_ttm"), r.get("pe_fwd")
+    if ok(pt) and ok(pf) and pt > 0 and pf > 0 and pt / pf > 3:
+        flags.append(f"Trailing-KGV {pt:.0f} vs. Forward {pf:.0f}: Einmaleffekt im Basisjahr möglich")
     if basis.endswith("(Ersatz)"):
         flags.append("Wachstum nur 1-Jahres-Konsens – PEG grob")
     if basis.startswith("historisch"):
@@ -150,7 +161,7 @@ def evaluate(ticker, meta, r):
         "row": row, "row_label": VAL_LABEL[row], "metric": metric,
         "pass": sum(t["status"] == "pass" for t in T), "fail": sum(t["status"] == "fail" for t in T),
         "rated": sum(t["status"] in ("pass", "fail", "neutral") for t in T),
-        "growth": g, "growth_basis": basis, "g_lt": r.get("g_lt"), "g_1y": r.get("g_1y"), "g_hist": r.get("g_hist"),
+        "growth": g, "growth_basis": basis, "g_fmp": r.get("g_fmp"), "g_override": r.get("g_override"), "g_lt": r.get("g_lt"), "g_1y": r.get("g_1y"), "g_hist": r.get("g_hist"),
         "pe_ttm": r.get("pe_ttm"), "pe_fwd": r.get("pe_fwd"), "peg_ttm": peg, "peg_fwd": peg_f,
         "lynch_ratio": next((t["value"] for t in T if t["id"] == "lynch_ratio"), None),
         "fair_gap_pct": fair, "div_yield": r.get("div_yield"), "ev_fcf": r.get("ev_fcf"),
@@ -162,12 +173,23 @@ def evaluate(ticker, meta, r):
 def build(raw=None, tickers=None):
     raw = raw or json.loads((ROOT / "data" / "raw.json").read_text(encoding="utf-8"))
     tickers = tickers or list(csv.DictReader(open(ROOT / "tickers.csv", encoding="utf-8")))
+    ov_path = ROOT / "overrides.csv"
+    ov = {}
+    if ov_path.exists():
+        for o in csv.DictReader(open(ov_path, encoding="utf-8")):
+            try:
+                ov[o["ticker"]] = o
+            except KeyError:
+                pass
     out, missing = [], []
     for m in tickers:
         r = raw["stocks"].get(m["ticker"])
         if not r:
             missing.append(m["ticker"])
             continue
+        o = ov.get(m["ticker"])
+        if o and o.get("g_3y_eps_pct") not in (None, ""):
+            r = dict(r, g_override=float(o["g_3y_eps_pct"]), g_override_asof=o.get("as_of"), g_override_note=o.get("note") or None)
         out.append(evaluate(m["ticker"], m, r))
     return {"as_of": raw.get("as_of"), "missing": missing, "errors": raw.get("errors", {}), "stocks": out}
 

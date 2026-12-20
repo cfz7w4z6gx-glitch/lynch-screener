@@ -2,7 +2,7 @@
 
 Jedes Feld ist eine Zahl oder None. Fehlende Werte werden NICHT geschätzt.
 """
-import csv, json, math, sys, time, datetime as dt
+import csv, json, math, os, re, sys, time, urllib.error, urllib.parse, urllib.request, datetime as dt
 from pathlib import Path
 
 import pandas as pd
@@ -35,6 +35,43 @@ def hist_cagr(vals):
     if len(v) < 3 or v[0] <= 0 or v[-1] <= 0:
         return None
     return ((v[0] / v[-1]) ** (1 / (len(v) - 1)) - 1) * 100
+
+
+FMP_URL = "https://financialmodelingprep.com/stable/analyst-estimates"
+
+
+def fmp_growth(symbol, key):
+    """Forward-zu-Forward-EPS-CAGR aus FMP-Jahresschätzungen (überspringt das verzerrte Basisjahr).
+
+    Rückgabe: (g_prozent | None, status). Der Key taucht nie in Status- oder Fehlertexten auf.
+    """
+    q = urllib.parse.urlencode({"symbol": symbol, "period": "annual", "limit": 10, "apikey": key})
+    try:
+        with urllib.request.urlopen(f"{FMP_URL}?{q}", timeout=30) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        return None, f"HTTP {e.code}"
+    except Exception as e:  # Netzwerk, JSON
+        return None, type(e).__name__
+    if isinstance(body, dict):  # FMP meldet Einschränkungen als Objekt
+        msg = re.sub(r"apikey=\S+", "apikey=***", str(body.get("Error Message") or body.get("message") or body))[:120]
+        return None, "API: " + msg
+    if not body:
+        return None, "keine Daten (Symbol evtl. nicht im Free-Plan)"
+    cutoff = (dt.date.today() - dt.timedelta(days=30)).isoformat()
+    fut = []
+    for r in body:
+        d, e = r.get("date"), num(r.get("epsAvg") if r.get("epsAvg") is not None else r.get("estimatedEpsAvg"))
+        if d and e is not None and d > cutoff:
+            fut.append((d, e))
+    fut.sort()
+    fut = fut[:4]
+    if len(fut) < 3:
+        return None, f"nur {len(fut)} künftige Jahre"
+    if fut[0][1] <= 0 or fut[-1][1] <= 0:
+        return None, "EPS-Schätzung <= 0"
+    n = len(fut) - 1
+    return ((fut[-1][1] / fut[0][1]) ** (1 / n) - 1) * 100, f"ok ({fut[0][0][:4]}-{fut[-1][0][:4]}, {len(fut)} Jahre)"
 
 
 def fetch_one(sym):
@@ -112,7 +149,8 @@ def fetch_one(sym):
 def main():
     rows = list(csv.DictReader(open(ROOT / "tickers.csv", encoding="utf-8")))
     only = set(sys.argv[1:])
-    data, errors = {}, {}
+    data, errors, fmp_status = {}, {}, {}
+    fmp_key = os.environ.get("FMP_API_KEY", "").strip()
     for r in rows:
         if only and r["ticker"] not in only:
             continue
@@ -126,10 +164,27 @@ def main():
         else:
             continue
         errors.pop(r["ticker"], None)
+        if fmp_key:
+            g, status = fmp_growth(r["yahoo"], fmp_key)
+            data[r["ticker"]]["g_fmp"] = g
+            fmp_status[r["ticker"]] = status
         time.sleep(1.0)
     (ROOT / "data").mkdir(exist_ok=True)
-    (ROOT / "data" / "raw.json").write_text(json.dumps({"as_of": dt.date.today().isoformat(), "stocks": data, "errors": errors}, indent=1, ensure_ascii=False), encoding="utf-8")
+    (ROOT / "data" / "raw.json").write_text(json.dumps({"as_of": dt.date.today().isoformat(), "stocks": data, "errors": errors, "fmp_status": fmp_status}, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"{len(data)} geladen, {len(errors)} Fehler", errors if errors else "")
+    if fmp_key:
+        ok_n = sum(v.startswith("ok") for v in fmp_status.values())
+        print(f"FMP: {ok_n} von {len(fmp_status)} mit Wachstum")
+        for t, v in fmp_status.items():
+            if not v.startswith("ok"):
+                print(f"  FMP {t}: {v}")
+        with open(ROOT / "data" / "fmp_status.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f); w.writerow(["ticker", "status", "g_fmp_pct"])
+            for t, v in fmp_status.items():
+                g = data[t].get("g_fmp")
+                w.writerow([t, v, "" if g is None else round(g, 2)])
+    else:
+        print("FMP_API_KEY nicht gesetzt: FMP-Stufe übersprungen")
     if not data:
         sys.exit(1)
 
