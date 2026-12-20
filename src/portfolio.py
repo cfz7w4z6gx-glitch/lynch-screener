@@ -268,6 +268,15 @@ def apply_trades(cfg, stocks, trades, proposals, tickers, date, note="", story="
     return new
 
 
+def set_story(trades, ticker, text):
+    """Trägt den Story-Check beim jüngsten Kauf des Titels ein (z. B. „ok: Cloud-Backlog, Risiko Verschuldung“)."""
+    for t in reversed(trades):
+        if t["ticker"] == ticker and t["action"] == "BUY":
+            t["story_check"] = text
+            return trades
+    raise ValueError(f"kein Kauf von {ticker} im Ledger")
+
+
 # ------------------------------------------------------------------ Bewertung / Ausgabe
 def read_nav(pdir=None):
     p = Path(pdir or PDIR) / "nav.csv"
@@ -375,6 +384,11 @@ def cmd_apply(args):
     print(f"{len(new) - len(trades)} Trades ausgeführt:", ", ".join(tickers))
 
 
+def cmd_story(args):
+    write_trades(set_story(read_trades(), args.ticker, args.text))
+    print("Story-Check eingetragen:", args.ticker)
+
+
 def cmd_mark(args):
     if not (PDIR / "config.json").exists():
         print("Depot nicht angelegt (python src/portfolio.py init), nichts zu bewerten")
@@ -403,6 +417,7 @@ def main():
     sub.add_parser("propose").set_defaults(f=cmd_propose)
     a = sub.add_parser("apply"); a.add_argument("tickers", nargs="*"); a.add_argument("--date"); a.add_argument("--note"); a.add_argument("--story"); a.set_defaults(f=cmd_apply)
     sub.add_parser("mark").set_defaults(f=cmd_mark)
+    sc = sub.add_parser("story"); sc.add_argument("ticker"); sc.add_argument("text"); sc.set_defaults(f=cmd_story)
     args = ap.parse_args()
     args.f(args)
 

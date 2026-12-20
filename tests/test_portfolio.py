@@ -183,3 +183,11 @@ def test_build_output_summary_and_sectors():
     assert abs(s["return_pct"] - (30100 / 30000 - 1) * 100) < 1e-6 and s["n_positions"] == 1
     assert out["positions"][0]["pnl_pct"] > 9.9 and out["sectors"][0]["sector"] == "Technology"
     assert not s["drawdown_alarm"]
+
+
+def test_set_story_updates_latest_buy_only():
+    t = [trade("d1", "A", "BUY", 1, 10.0), trade("d2", "A", "BUY", 1, 11.0)]
+    P.set_story(t, "A", "ok: Story")
+    assert t[1]["story_check"] == "ok: Story" and t[0]["story_check"] == ""
+    with pytest.raises(ValueError):
+        P.set_story(t, "ZZZ", "x")
