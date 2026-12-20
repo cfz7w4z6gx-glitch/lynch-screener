@@ -1,0 +1,4591 @@
+{
+ "as_of": "2026-12-20",
+ "missing": [],
+ "errors": {},
+ "stocks": [
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 0,
+   "row_label": "Sehr günstig",
+   "metric": "PEG 0.20",
+   "pass": 6,
+   "fail": 3,
+   "rated": 9,
+   "growth": 72.269994,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 72.269994,
+   "g_hist": 206.60722620765335,
+   "pe_ttm": 14.802936,
+   "pe_fwd": 8.495749,
+   "peg_ttm": 0.20482824448553297,
+   "peg_fwd": 0.11755568984826538,
+   "lynch_ratio": 4.93,
+   "fair_gap_pct": 102.66249884482374,
+   "div_yield": 0.708114997875655,
+   "ev_fcf": 43.33287997366277,
+   "price": 141.22,
+   "mcap": 3389279961088.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 4.93,
+     "status": "pass",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.2,
+     "status": "pass",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 72.3,
+     "status": "fail",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "14.8 vs. 61.3",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 15.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "2.89 (2 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "112.3 vs. 103.2",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 72.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -0.7,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum > 50 %: Lynch warnt"
+   ],
+   "fetched": "2026-12-20T10:08:34Z"
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.96",
+   "pass": 3,
+   "fail": 6,
+   "rated": 10,
+   "growth": 12.350000399999999,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 12.350000399999999,
+   "g_hist": 13.572177900514792,
+   "pe_ttm": 36.59372,
+   "pe_fwd": 31.945704,
+   "peg_ttm": 2.9630541550427805,
+   "peg_fwd": 2.5866965963822968,
+   "lynch_ratio": 0.35,
+   "fair_gap_pct": -66.25103870281568,
+   "div_yield": 0.3197536712458551,
+   "ev_fcf": 46.81263144248947,
+   "price": 337.76,
+   "mcap": 4908390023168.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.35,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 2.96,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 12.4,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "36.6 vs. 34.1",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 84.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-0.79 (-0 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "154.3 vs. 11.7",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 67.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -1.6,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 12.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:08:36Z"
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "category": "slow_grower",
+   "category_label": "Slow Grower",
+   "row": 5,
+   "row_label": "Nicht bewertbar",
+   "metric": "PEG n.m.",
+   "pass": 6,
+   "fail": 2,
+   "rated": 8,
+   "growth": -23.809999,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": -23.809999,
+   "g_hist": 33.33790189024399,
+   "pe_ttm": 14.751436,
+   "pe_fwd": 18.334946,
+   "peg_ttm": null,
+   "peg_fwd": null,
+   "lynch_ratio": -1.59,
+   "fair_gap_pct": null,
+   "div_yield": 0.3115154518744026,
+   "ev_fcf": null,
+   "price": 282.49,
+   "mcap": 3472931946496.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": -1.59,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG",
+     "value": null,
+     "status": "unknown",
+     "rule": "braucht positives Wachstum"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": -23.8,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "14.8 vs. 23.8",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 22.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "37.12 (13 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 81.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -1.0,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 4.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Free Cashflow negativ"
+   ],
+   "fetched": "2026-12-20T10:08:38Z"
+  },
+  {
+   "ticker": "MSFT",
+   "name": "Microsoft",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 1.13",
+   "pass": 3,
+   "fail": 3,
+   "rated": 9,
+   "growth": 20.879998999999998,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 20.879998999999998,
+   "g_hist": 22.855998285745226,
+   "pe_ttm": 23.598642,
+   "pe_fwd": 18.662437,
+   "peg_ttm": 1.130203215048047,
+   "peg_fwd": 0.8937949182851973,
+   "lynch_ratio": 0.92,
+   "fair_gap_pct": -11.520336636320017,
+   "div_yield": 0.8669689262412915,
+   "ev_fcf": 1144.6334724744377,
+   "price": 452.15,
+   "mcap": 3357753737216.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.92,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.13,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 20.9,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "23.6 vs. 32.0",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 28.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "4.50 (1 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "48.9 vs. 18.8",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 77.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -0.1,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:08:40Z"
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "category": "slow_grower",
+   "category_label": "Slow Grower",
+   "row": 5,
+   "row_label": "Nicht bewertbar",
+   "metric": "PEG n.m.",
+   "pass": 5,
+   "fail": 2,
+   "rated": 9,
+   "growth": -16.430001,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": -16.430001,
+   "g_hist": null,
+   "pe_ttm": 21.372677,
+   "pe_fwd": 24.185486,
+   "peg_ttm": null,
+   "peg_fwd": null,
+   "lynch_ratio": -0.77,
+   "fair_gap_pct": null,
+   "div_yield": 0.0,
+   "ev_fcf": null,
+   "price": 264.38,
+   "mcap": 2858777575424.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": -0.77,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG",
+     "value": null,
+     "status": "unknown",
+     "rule": "braucht positives Wachstum"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": -16.4,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "21.4 vs. 41.4",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 50.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "4.49 (2 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "12.0 vs. 12.1",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 69.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 1.3,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 0.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Free Cashflow negativ"
+   ],
+   "fetched": "2026-12-20T10:08:42Z"
+  },
+  {
+   "ticker": "TSM",
+   "name": "TSMC",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 1,
+   "row_label": "Günstig",
+   "metric": "PEG 0.68",
+   "pass": 5,
+   "fail": 1,
+   "rated": 8,
+   "growth": 33.82,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 33.82,
+   "g_hist": 19.578286214432914,
+   "pe_ttm": 23.146023,
+   "pe_fwd": 15.157615,
+   "peg_ttm": 0.68438861620343,
+   "peg_fwd": 0.4481849497338853,
+   "lynch_ratio": 1.51,
+   "fair_gap_pct": 29.61189920186289,
+   "div_yield": 1.135019433335211,
+   "ev_fcf": 11.346856597568141,
+   "price": 355.06,
+   "mcap": 1841509040128.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.51,
+     "status": "pass",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.68,
+     "status": "pass",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 33.8,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "23.1 vs. 0.7",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 15.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "0.1 vs. 50.9",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 15.0,
+     "status": "pass",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -0.0,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Kurs in USD, Bilanz in TWD: Nettocash nicht berechnet"
+   ],
+   "fetched": "2026-12-20T10:08:44Z"
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 1,
+   "row_label": "Günstig",
+   "metric": "PEG 0.75",
+   "pass": 3,
+   "fail": 2,
+   "rated": 9,
+   "growth": 55.35,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 55.35,
+   "g_hist": 41.3008610570784,
+   "pe_ttm": 41.778847,
+   "pe_fwd": 12.743156,
+   "peg_ttm": 0.7548120505871725,
+   "peg_fwd": 0.23022865401987355,
+   "lynch_ratio": 1.34,
+   "fair_gap_pct": -28.19332711599245,
+   "div_yield": 0.7364787111622554,
+   "ev_fcf": 57.16192740153903,
+   "price": 391.05,
+   "mcap": 1870773878784.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.34,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.75,
+     "status": "pass",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 55.4,
+     "status": "fail",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "41.8 vs. 68.1",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 52.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-6.77 (-2 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "29.0 vs. 96.7",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 80.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 1.2,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum > 50 %: Lynch warnt"
+   ],
+   "fetched": "2026-12-20T10:08:46Z"
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.49",
+   "pass": 2,
+   "fail": 3,
+   "rated": 9,
+   "growth": 16.27,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 16.27,
+   "g_hist": 39.83950890412,
+   "pe_ttm": 24.307747,
+   "pe_fwd": 20.036572,
+   "peg_ttm": 1.4940225568531038,
+   "peg_fwd": 1.2315041180086048,
+   "lynch_ratio": 0.68,
+   "fair_gap_pct": -33.066606296338364,
+   "div_yield": 0.2947533896639811,
+   "ev_fcf": 110.016479420052,
+   "price": 712.46,
+   "mcap": 1821219618816.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.68,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.49,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 16.3,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "24.3 vs. 22.5",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 42.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "10.70 (2 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 79.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -0.2,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 7.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:08:49Z"
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 16.67",
+   "pass": 5,
+   "fail": 4,
+   "rated": 9,
+   "growth": 24.83,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 24.83,
+   "g_hist": -33.18021688674605,
+   "pe_ttm": 414.03156,
+   "pe_fwd": 182.58241,
+   "peg_ttm": 16.674650020136934,
+   "peg_fwd": 7.3532988320579955,
+   "lynch_ratio": 0.06,
+   "fair_gap_pct": -94.00287263125546,
+   "div_yield": 0.0,
+   "ev_fcf": 292.9066167380676,
+   "price": 393.33,
+   "mcap": 1554738315264.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.06,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 16.67,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 24.8,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "414.0 vs. 176.5",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 18.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "9.83 (2 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "3.1 vs. -0.2",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 45.0,
+     "status": "pass",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 16.6,
+     "status": "fail",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:08:51Z"
+  },
+  {
+   "ticker": "BRK.B",
+   "name": "Berkshire Hathaway",
+   "category": "asset_play",
+   "category_label": "Asset Play",
+   "row": 1,
+   "row_label": "Günstig",
+   "metric": "KGV ex Cash 12.7",
+   "pass": 2,
+   "fail": 2,
+   "rated": 8,
+   "growth": 0.4,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 0.4,
+   "g_hist": null,
+   "pe_ttm": 15.85498,
+   "pe_fwd": 25.252207,
+   "peg_ttm": 39.637449999999994,
+   "peg_fwd": 63.130517499999996,
+   "lynch_ratio": 0.03,
+   "fair_gap_pct": -97.47713336756021,
+   "div_yield": 0.0,
+   "ev_fcf": -4.64181862348077,
+   "price": 576.17,
+   "mcap": 1224084291584.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.03,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 39.64,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 0.4,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "15.9 vs. 11.8",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 17.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "179.28 (31 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 68.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.0,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Asset Play bewertet über KGV ex Nettocash (Ersatzmaß)",
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
+   ],
+   "fetched": "2026-12-20T10:08:53Z"
+  },
+  {
+   "ticker": "LLY",
+   "name": "Eli Lilly",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 0.99",
+   "pass": 2,
+   "fail": 3,
+   "rated": 9,
+   "growth": 43.46,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 43.46,
+   "g_hist": 49.27183319275166,
+   "pe_ttm": 43.00196,
+   "pe_fwd": 25.731087,
+   "peg_ttm": 0.9894606534744592,
+   "peg_fwd": 0.5920636677404509,
+   "lynch_ratio": 1.02,
+   "fair_gap_pct": -30.235738091938124,
+   "div_yield": 0.6053231939163498,
+   "ev_fcf": 130.13557147643206,
+   "price": 1315.0,
+   "mcap": 1171329646592.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.02,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.99,
+     "status": "pass",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 43.5,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "43.0 vs. 65.4",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 123.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-40.40 (-3 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "81.1 vs. 38.6",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 86.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -0.3,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:08:55Z"
+  },
+  {
+   "ticker": "MU",
+   "name": "Micron",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 0.55",
+   "pass": 3,
+   "fail": 1,
+   "rated": 9,
+   "growth": 14.180000000000001,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 14.180000000000001,
+   "g_hist": null,
+   "pe_ttm": 7.755795,
+   "pe_fwd": 3.913576,
+   "peg_ttm": 0.5469531029619181,
+   "peg_fwd": 0.27599266572637515,
+   "lynch_ratio": 1.84,
+   "fair_gap_pct": 82.83103150611899,
+   "div_yield": 0.07440753004204025,
+   "ev_fcf": 19.347217687300574,
+   "price": 806.37,
+   "mcap": 911726346240.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.84,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.55,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 14.2,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "7.8 vs. 55.1",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 3.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "60.68 (8 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "24.1 vs. 366.3",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 80.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.8,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Zykliker mit KGV < 12: mögliches Gewinn-Peak, auf „fair“ gedeckelt",
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:08:57Z"
+  },
+  {
+   "ticker": "JPM",
+   "name": "JPMorgan",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.72",
+   "pass": 2,
+   "fail": 1,
+   "rated": 7,
+   "growth": 7.35,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 7.35,
+   "g_hist": 18.307585413289562,
+   "pe_ttm": 12.6236515,
+   "pe_fwd": 11.872517,
+   "peg_ttm": 1.7175036054421768,
+   "peg_fwd": 1.6153084353741498,
+   "lynch_ratio": 0.75,
+   "fair_gap_pct": -41.775959198493396,
+   "div_yield": 2.169411300660684,
+   "ev_fcf": null,
+   "price": 304.23,
+   "mcap": 807916142592.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.75,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.72,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 7.3,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "12.6 vs. 11.8",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "436.05 (143 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 76.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -3.6,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
+   ],
+   "fetched": "2026-12-20T10:08:59Z"
+  },
+  {
+   "ticker": "WMT",
+   "name": "Walmart",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 3.78",
+   "pass": 5,
+   "fail": 3,
+   "rated": 10,
+   "growth": 11.68,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 11.68,
+   "g_hist": 24.343980975625712,
+   "pe_ttm": 44.123188,
+   "pe_fwd": 37.722637,
+   "peg_ttm": 3.777670205479452,
+   "peg_fwd": 3.2296778253424656,
+   "lynch_ratio": 0.28,
+   "fair_gap_pct": -73.52865799270896,
+   "div_yield": 0.8129413696830349,
+   "ev_fcf": 226.11937435946078,
+   "price": 121.78,
+   "mcap": 964311252992.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.28,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 3.78,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 11.7,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "44.1 vs. 35.9",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 77.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-2.68 (-2 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "4.3 vs. 5.2",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 38.0,
+     "status": "pass",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -0.7,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 37.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:01Z"
+  },
+  {
+   "ticker": "AMD",
+   "name": "AMD",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 0.93",
+   "pass": 5,
+   "fail": 2,
+   "rated": 9,
+   "growth": 118.19,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 118.19,
+   "g_hist": 46.66355102918431,
+   "pe_ttm": 109.58121,
+   "pe_fwd": 29.12846,
+   "peg_ttm": 0.9271614349775785,
+   "peg_fwd": 0.24645452237921991,
+   "lynch_ratio": 1.08,
+   "fair_gap_pct": -72.62304367692235,
+   "div_yield": 0.0,
+   "ev_fcf": 113.43253117652564,
+   "price": 512.84,
+   "mcap": 848783867904.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.08,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.93,
+     "status": "pass",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 118.2,
+     "status": "fail",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "109.6 vs. 139.2",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 13.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "8.11 (2 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "38.1 vs. 44.7",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 75.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.5,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum > 50 %: Lynch warnt"
+   ],
+   "fetched": "2026-12-20T10:09:03Z"
+  },
+  {
+   "ticker": "ASML",
+   "name": "ASML",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 0.94",
+   "pass": 4,
+   "fail": 0,
+   "rated": 8,
+   "growth": 37.55,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 37.55,
+   "g_hist": 20.478678306052124,
+   "pe_ttm": 35.400543,
+   "pe_fwd": 22.407974,
+   "peg_ttm": 0.9427574700399468,
+   "peg_fwd": 0.5967503062583223,
+   "lynch_ratio": 1.08,
+   "fair_gap_pct": -15.255537182014411,
+   "div_yield": 0.6490382939564845,
+   "ev_fcf": 2941.8078237438212,
+   "price": 1434.43,
+   "mcap": 552854749184.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.08,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.94,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 37.5,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "35.4 vs. 38.3",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 9.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "4.9 vs. 55.2",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 20.0,
+     "status": "pass",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -2.0,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Kurs in USD, Bilanz in EUR: Nettocash nicht berechnet"
+   ],
+   "fetched": "2026-12-20T10:09:05Z"
+  },
+  {
+   "ticker": "V",
+   "name": "Visa",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.44",
+   "pass": 3,
+   "fail": 4,
+   "rated": 9,
+   "growth": 14.109999,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 14.109999,
+   "g_hist": 14.163372646989902,
+   "pe_ttm": 34.39438,
+   "pe_fwd": 24.967566,
+   "peg_ttm": 2.437589116767478,
+   "peg_fwd": 1.7694945265410722,
+   "lynch_ratio": 0.43,
+   "fair_gap_pct": -58.97585884670693,
+   "div_yield": 0.7286144648653698,
+   "ev_fcf": 37.8226145394952,
+   "price": 428.21,
+   "mcap": 798311514112.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.43,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 2.44,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 14.1,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "34.4 vs. 29.3",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 64.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-3.06 (-1 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 90.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -2.9,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 22.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
+   ],
+   "fetched": "2026-12-20T10:09:07Z"
+  },
+  {
+   "ticker": "XOM",
+   "name": "ExxonMobil",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 5,
+   "row_label": "Nicht bewertbar",
+   "metric": "PEG n.m.",
+   "pass": 3,
+   "fail": 1,
+   "rated": 8,
+   "growth": -9.71,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": -9.71,
+   "g_hist": -20.351593235352716,
+   "pe_ttm": 15.446446,
+   "pe_fwd": 12.666986,
+   "peg_ttm": null,
+   "peg_fwd": null,
+   "lynch_ratio": -0.45,
+   "fair_gap_pct": null,
+   "div_yield": 2.773637482988789,
+   "ev_fcf": 23.245827757192814,
+   "price": 154.31,
+   "mcap": 629464825856.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": -0.45,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG",
+     "value": null,
+     "status": "unknown",
+     "rule": "braucht positives Wachstum"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": -9.7,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "15.4 vs. 12.0",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 13.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-3.87 (-3 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "11.8 vs. 32.6",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 68.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -4.0,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:09Z"
+  },
+  {
+   "ticker": "JNJ",
+   "name": "Johnson & Johnson",
+   "category": "slow_grower",
+   "category_label": "Slow Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 6.19",
+   "pass": 0,
+   "fail": 5,
+   "rated": 10,
+   "growth": 6.2,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 6.2,
+   "g_hist": 17.90172233284293,
+   "pe_ttm": 38.385197,
+   "pe_fwd": 22.58605,
+   "peg_ttm": 6.191160806451612,
+   "peg_fwd": 3.6429112903225804,
+   "lynch_ratio": 0.22,
+   "fair_gap_pct": -83.84794013171275,
+   "div_yield": 2.1093227342489476,
+   "ev_fcf": 34.54485556366924,
+   "price": 254.11,
+   "mcap": 611721609216.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.22,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 6.19,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 6.2,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "38.4 vs. 19.0",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 55.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-9.23 (-4 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "14.0 vs. 5.9",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 77.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.0,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 80.0,
+     "status": "neutral",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:12Z"
+  },
+  {
+   "ticker": "MA",
+   "name": "Mastercard",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.20",
+   "pass": 3,
+   "fail": 4,
+   "rated": 9,
+   "growth": 15.609999,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 15.609999,
+   "g_hist": 17.359895932136805,
+   "pe_ttm": 34.264782,
+   "pe_fwd": 28.239086,
+   "peg_ttm": 2.1950534397856143,
+   "peg_fwd": 1.8090382965431324,
+   "lynch_ratio": 0.47,
+   "fair_gap_pct": -54.44302257635842,
+   "div_yield": 0.6108735491753208,
+   "ev_fcf": 35.113258029710515,
+   "price": 654.8,
+   "mcap": 570446118912.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.47,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 2.2,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 15.6,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "34.3 vs. 35.1",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 355.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-9.01 (-1 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 92.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -2.1,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 18.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
+   ],
+   "fetched": "2026-12-20T10:09:14Z"
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel",
+   "category": "turnaround",
+   "category_label": "Turnaround",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "EV/FCF 403.3",
+   "pass": 2,
+   "fail": 2,
+   "rated": 6,
+   "growth": 20.75,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 20.75,
+   "g_hist": null,
+   "pe_ttm": null,
+   "pe_fwd": 32.82459,
+   "peg_ttm": null,
+   "peg_fwd": 1.581907951807229,
+   "lynch_ratio": null,
+   "fair_gap_pct": null,
+   "div_yield": 0.0,
+   "ev_fcf": 403.3391543048393,
+   "price": 58.8,
+   "mcap": 312521981952.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis",
+     "value": null,
+     "status": "unknown",
+     "rule": "braucht positives KGV und Wachstum"
+    },
+    {
+     "id": "peg",
+     "label": "PEG",
+     "value": null,
+     "status": "unknown",
+     "rule": "braucht positives Wachstum"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 20.8,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 38.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "1.87 (3 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "-4.8 vs. 20.9",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 69.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 15.3,
+     "status": "fail",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Turnaround bewertet über EV/FCF (Ersatzmaß)",
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:16Z"
+  },
+  {
+   "ticker": "ABBV",
+   "name": "AbbVie",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 3.05",
+   "pass": 1,
+   "fail": 4,
+   "rated": 9,
+   "growth": 16.07,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 16.07,
+   "g_hist": -29.02943338974997,
+   "pe_ttm": 48.998283,
+   "pe_fwd": 17.58382,
+   "peg_ttm": 3.049053080273802,
+   "peg_fwd": 1.094201617921593,
+   "lynch_ratio": 0.38,
+   "fair_gap_pct": -67.20293239663113,
+   "div_yield": 2.426622716274503,
+   "ev_fcf": 32.479235801468676,
+   "price": 285.17,
+   "mcap": 504071159808.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.38,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 3.05,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 16.1,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "49.0 vs. 59.0",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-27.25 (-10 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "18.4 vs. 10.3",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 78.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.1,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 117.0,
+     "status": "neutral",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:18Z"
+  },
+  {
+   "ticker": "CSCO",
+   "name": "Cisco",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 3.32",
+   "pass": 2,
+   "fail": 5,
+   "rated": 10,
+   "growth": 10.479999,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 10.479999,
+   "g_hist": 2.746874400366228,
+   "pe_ttm": 34.832447,
+   "pe_fwd": 21.65026,
+   "peg_ttm": 3.323707091956784,
+   "peg_fwd": 2.0658647009412885,
+   "lynch_ratio": 0.34,
+   "fair_gap_pct": -69.91311290877726,
+   "div_yield": 1.282736504543025,
+   "ev_fcf": 51.09871752247139,
+   "price": 130.97,
+   "mcap": 516342448128.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.34,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 3.32,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 10.5,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "34.8 vs. 23.6",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 61.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-0.89 (-1 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "80.0 vs. 24.4",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 83.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -0.4,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 44.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:20Z"
+  },
+  {
+   "ticker": "BAC",
+   "name": "Bank of America",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 0.66",
+   "pass": 2,
+   "fail": 1,
+   "rated": 7,
+   "growth": 16.610001,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 16.610001,
+   "g_hist": 6.09903426261329,
+   "pe_ttm": 11.007092,
+   "pe_fwd": 9.023781,
+   "peg_ttm": 0.662678587436569,
+   "peg_fwd": 0.543273958863699,
+   "lynch_ratio": 1.76,
+   "fair_gap_pct": 50.90271799309028,
+   "div_yield": 2.7491408934707904,
+   "ev_fcf": null,
+   "price": 46.56,
+   "mcap": 321273757696.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.76,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.66,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 16.6,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "11.0 vs. 11.7",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "72.88 (157 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 72.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -5.2,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Zykliker mit KGV < 12: mögliches Gewinn-Peak, auf „fair“ gedeckelt",
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
+   ],
+   "fetched": "2026-12-20T10:09:22Z"
+  },
+  {
+   "ticker": "AMAT",
+   "name": "Applied Materials",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 0.93",
+   "pass": 3,
+   "fail": 1,
+   "rated": 9,
+   "growth": 27.93,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 27.93,
+   "g_hist": 15.881159896875797,
+   "pe_ttm": 25.867615,
+   "pe_fwd": 13.238773,
+   "peg_ttm": 0.9261587898317222,
+   "peg_fwd": 0.4739983172216255,
+   "lynch_ratio": 1.1,
+   "fair_gap_pct": 7.972845583174171,
+   "div_yield": 0.6458295253762262,
+   "ev_fcf": 107.06923029136794,
+   "price": 328.26,
+   "mcap": 258382495744.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.1,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.93,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 27.9,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "25.9 vs. 23.6",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 28.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "3.66 (1 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "9.1 vs. 53.1",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 86.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -3.1,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:24Z"
+  },
+  {
+   "ticker": "COST",
+   "name": "Costco",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 5.19",
+   "pass": 4,
+   "fail": 4,
+   "rated": 10,
+   "growth": 9.15,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 9.15,
+   "g_hist": 11.490584815226379,
+   "pe_ttm": 47.49179,
+   "pe_fwd": 41.533993,
+   "peg_ttm": 5.19035956284153,
+   "peg_fwd": 4.539234207650273,
+   "lynch_ratio": 0.2,
+   "fair_gap_pct": -80.73351204492397,
+   "div_yield": 0.5648306468655742,
+   "ev_fcf": 22.68038147775639,
+   "price": 1041.02,
+   "mcap": 461976829952.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.2,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 5.19,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 9.2,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "47.5 vs. 43.7",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 36.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "43.45 (4 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "6.7 vs. 12.6",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 74.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.0,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 26.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:26Z"
+  },
+  {
+   "ticker": "CAT",
+   "name": "Caterpillar",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 1.18",
+   "pass": 2,
+   "fail": 2,
+   "rated": 9,
+   "growth": 18.98,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 18.98,
+   "g_hist": 14.168748532167829,
+   "pe_ttm": 22.352642,
+   "pe_fwd": 17.74192,
+   "peg_ttm": 1.1776945205479452,
+   "peg_fwd": 0.9347692307692308,
+   "lynch_ratio": 0.9,
+   "fair_gap_pct": -15.08833720863958,
+   "div_yield": 1.1416364623277477,
+   "ev_fcf": 75.36263838786721,
+   "price": 571.11,
+   "mcap": 261336596480.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.9,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.18,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 19.0,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "22.4 vs. 19.6",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 210.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-51.55 (-9 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "7.8 vs. 17.3",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 75.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -2.6,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:28Z"
+  },
+  {
+   "ticker": "CVX",
+   "name": "Chevron",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 5,
+   "row_label": "Nicht bewertbar",
+   "metric": "PEG n.m.",
+   "pass": 2,
+   "fail": 2,
+   "rated": 8,
+   "growth": -11.03,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": -11.03,
+   "g_hist": -28.68529133996226,
+   "pe_ttm": 14.726139,
+   "pe_fwd": 12.157939,
+   "peg_ttm": null,
+   "peg_fwd": null,
+   "lynch_ratio": -0.51,
+   "fair_gap_pct": null,
+   "div_yield": 3.5498828339233186,
+   "ev_fcf": 16.037198088864844,
+   "price": 200.57,
+   "mcap": 391362969600.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": -0.51,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG",
+     "value": null,
+     "status": "unknown",
+     "rule": "braucht positives Wachstum"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": -11.0,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "14.7 vs. 14.0",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 17.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-13.49 (-7 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "7.0 vs. 34.8",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 72.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 11.9,
+     "status": "fail",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:30Z"
+  },
+  {
+   "ticker": "UNH",
+   "name": "UnitedHealth",
+   "category": "turnaround",
+   "category_label": "Turnaround",
+   "row": 0,
+   "row_label": "Sehr günstig",
+   "metric": "EV/FCF 13.8",
+   "pass": 2,
+   "fail": 2,
+   "rated": 8,
+   "growth": 14.2,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 14.2,
+   "g_hist": -14.517352798270888,
+   "pe_ttm": 19.924269,
+   "pe_fwd": 14.686622,
+   "peg_ttm": 1.4031175352112677,
+   "peg_fwd": 1.0342691549295775,
+   "lynch_ratio": 0.85,
+   "fair_gap_pct": -28.73013308543465,
+   "div_yield": 2.67219534669431,
+   "ev_fcf": 13.750360257133215,
+   "price": 347.28,
+   "mcap": 311170727936.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.85,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.4,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 14.2,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "19.9 vs. 24.8",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 70.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-48.85 (-14 % des Kurses)",
+     "status": "fail",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 90.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -1.0,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Turnaround bewertet über EV/FCF (Ersatzmaß)",
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:32Z"
+  },
+  {
+   "ticker": "LRCX",
+   "name": "Lam Research",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 1.13",
+   "pass": 3,
+   "fail": 1,
+   "rated": 9,
+   "growth": 25.979999999999997,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 25.979999999999997,
+   "g_hist": 20.160427998514162,
+   "pe_ttm": 29.38599,
+   "pe_fwd": 16.094881,
+   "peg_ttm": 1.1311004618937646,
+   "peg_fwd": 0.6195104311008469,
+   "lynch_ratio": 0.91,
+   "fair_gap_pct": -11.590523239135397,
+   "div_yield": 0.6694390911857186,
+   "ev_fcf": 53.33533236623363,
+   "price": 197.18,
+   "mcap": 246311518208.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.91,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.13,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 26.0,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "29.4 vs. 38.3",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 27.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "2.97 (2 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "-0.7 vs. 54.4",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 89.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -1.4,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:34Z"
+  },
+  {
+   "ticker": "GE",
+   "name": "GE Aerospace",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.65",
+   "pass": 4,
+   "fail": 5,
+   "rated": 10,
+   "growth": 14.29,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 14.29,
+   "g_hist": 446.0320482827598,
+   "pe_ttm": 37.926258,
+   "pe_fwd": 36.396584,
+   "peg_ttm": 2.6540418474457663,
+   "peg_fwd": 2.5469967809657104,
+   "lynch_ratio": 0.39,
+   "fair_gap_pct": -62.321618969105785,
+   "div_yield": 0.5538534056092387,
+   "ev_fcf": 57.13100860937005,
+   "price": 339.44,
+   "mcap": 350760992768.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.39,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 2.65,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 14.3,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "37.9 vs. 275.3",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 116.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-8.72 (-3 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "21.6 vs. 15.9",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 81.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -2.3,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 20.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:36Z"
+  },
+  {
+   "ticker": "HSBC",
+   "name": "HSBC",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 2,
+   "row_label": "Fair",
+   "metric": "PEG 0.97",
+   "pass": 3,
+   "fail": 0,
+   "rated": 7,
+   "growth": 10.15,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 10.15,
+   "g_hist": 18.56311014966876,
+   "pe_ttm": 9.894531,
+   "pe_fwd": 8.119405,
+   "peg_ttm": 0.9748306403940887,
+   "peg_fwd": 0.7999413793103448,
+   "lynch_ratio": 1.29,
+   "fair_gap_pct": 2.5819212653939827,
+   "div_yield": 2.6319252533228057,
+   "ev_fcf": null,
+   "price": 75.99,
+   "mcap": 259403579392.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.29,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.97,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 10.2,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "9.9 vs. 8.1",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "273.04 (359 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 3.0,
+     "status": "pass",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -4.4,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
+   ],
+   "fetched": "2026-12-20T10:09:38Z"
+  },
+  {
+   "ticker": "KO",
+   "name": "Coca-Cola",
+   "category": "slow_grower",
+   "category_label": "Slow Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 5.12",
+   "pass": 2,
+   "fail": 5,
+   "rated": 10,
+   "growth": 5.35,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 5.35,
+   "g_hist": 11.551776147388226,
+   "pe_ttm": 27.384163,
+   "pe_fwd": 26.426008,
+   "peg_ttm": 5.118535140186917,
+   "peg_fwd": 4.939440747663552,
+   "lynch_ratio": 0.28,
+   "fair_gap_pct": -80.46316040406273,
+   "div_yield": 2.2702934247162134,
+   "ev_fcf": 98.81710981722578,
+   "price": 93.38,
+   "mcap": 401711628288.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.28,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 5.12,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 5.3,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "27.4 vs. 23.6",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 107.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-5.93 (-6 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "-6.4 vs. 7.4",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 68.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -0.0,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 62.0,
+     "status": "neutral",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:40Z"
+  },
+  {
+   "ticker": "PG",
+   "name": "Procter & Gamble",
+   "category": "slow_grower",
+   "category_label": "Slow Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 4.09",
+   "pass": 2,
+   "fail": 4,
+   "rated": 10,
+   "growth": 6.329999999999999,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 6.329999999999999,
+   "g_hist": 3.9127071473470387,
+   "pe_ttm": 25.895988,
+   "pe_fwd": 23.427029,
+   "peg_ttm": 4.09099336492891,
+   "peg_fwd": 3.7009524486571888,
+   "lynch_ratio": 0.34,
+   "fair_gap_pct": -75.55605910846113,
+   "div_yield": 2.4959834748680283,
+   "ev_fcf": 33.86463728038283,
+   "price": 174.28,
+   "mcap": 403943227392.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.34,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 4.09,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 6.3,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "25.9 vs. 23.6",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 70.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-3.23 (-2 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "8.2 vs. 4.0",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 72.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -0.8,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 65.0,
+     "status": "neutral",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:43Z"
+  },
+  {
+   "ticker": "MS",
+   "name": "Morgan Stanley",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.32",
+   "pass": 2,
+   "fail": 1,
+   "rated": 8,
+   "growth": 5.74,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 5.74,
+   "g_hist": 18.408680655257537,
+   "pe_ttm": 13.339414,
+   "pe_fwd": 12.333812,
+   "peg_ttm": 2.323939721254355,
+   "peg_fwd": 2.1487477351916375,
+   "lynch_ratio": 0.64,
+   "fair_gap_pct": -56.96962400297344,
+   "div_yield": 2.7346768919802624,
+   "ev_fcf": null,
+   "price": 168.21,
+   "mcap": 262919618560.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.64,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 2.32,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 5.7,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "13.3 vs. 15.2",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 490.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "267.44 (159 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 63.0,
+     "status": "neutral",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -1.5,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
+   ],
+   "fetched": "2026-12-20T10:09:45Z"
+  },
+  {
+   "ticker": "HD",
+   "name": "Home Depot",
+   "category": "slow_grower",
+   "category_label": "Slow Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 5.06",
+   "pass": 1,
+   "fail": 6,
+   "rated": 10,
+   "growth": 4.61,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 4.61,
+   "g_hist": -5.176454930934304,
+   "pe_ttm": 23.31228,
+   "pe_fwd": 21.180296,
+   "peg_ttm": 5.056893709327548,
+   "peg_fwd": 4.594424295010845,
+   "lynch_ratio": 0.32,
+   "fair_gap_pct": -80.22501445590049,
+   "div_yield": 2.8055388320288985,
+   "ev_fcf": 33.81724073085026,
+   "price": 332.2,
+   "mcap": 331486527488.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.32,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 5.06,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 4.6,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "23.3 vs. 22.7",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 342.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-44.47 (-13 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "10.1 vs. 4.9",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 76.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.2,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 65.0,
+     "status": "neutral",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:47Z"
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 1,
+   "row_label": "Günstig",
+   "metric": "PEG 0.63",
+   "pass": 4,
+   "fail": 2,
+   "rated": 8,
+   "growth": 32.349998,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 32.349998,
+   "g_hist": 23.834995611269672,
+   "pe_ttm": 20.486395,
+   "pe_fwd": 11.098714,
+   "peg_ttm": 0.6332734549164424,
+   "peg_fwd": 0.3430823705151388,
+   "lynch_ratio": 1.66,
+   "fair_gap_pct": 46.43864867391261,
+   "div_yield": 1.6603021749958493,
+   "ev_fcf": null,
+   "price": 120.46,
+   "mcap": 378177781760.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.66,
+     "status": "pass",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.63,
+     "status": "pass",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 32.3,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "20.5 vs. 34.9",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 230.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-27.90 (-23 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 44.0,
+     "status": "pass",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 2.6,
+     "status": "fail",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Free Cashflow negativ"
+   ],
+   "fetched": "2026-12-20T10:09:49Z"
+  },
+  {
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.74",
+   "pass": 2,
+   "fail": 2,
+   "rated": 8,
+   "growth": 4.32,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 4.32,
+   "g_hist": 19.517798624784866,
+   "pe_ttm": 11.832063,
+   "pe_fwd": 11.067225,
+   "peg_ttm": 2.738903472222222,
+   "peg_fwd": 2.5618576388888887,
+   "lynch_ratio": 0.57,
+   "fair_gap_pct": -63.48903821759569,
+   "div_yield": 2.4303699022991303,
+   "ev_fcf": null,
+   "price": 822.92,
+   "mcap": 237358596096.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.57,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 2.74,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 4.3,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "11.8 vs. 14.1",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 756.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "3004.84 (365 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 75.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -4.6,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
+   ],
+   "fetched": "2026-12-20T10:09:51Z"
+  },
+  {
+   "ticker": "MRK",
+   "name": "Merck",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 1,
+   "row_label": "Günstig",
+   "metric": "PEG 0.62",
+   "pass": 5,
+   "fail": 3,
+   "rated": 9,
+   "growth": 217.87,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 217.87,
+   "g_hist": 8.433903046142621,
+   "pe_ttm": 136.02,
+   "pe_fwd": 15.172389,
+   "peg_ttm": 0.6243172534079956,
+   "peg_fwd": 0.06963964290632028,
+   "lynch_ratio": 1.62,
+   "fair_gap_pct": -77.94441993824438,
+   "div_yield": 2.5878547272459933,
+   "ev_fcf": 27.069447996894176,
+   "price": 136.02,
+   "mcap": 335322742784.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 1.62,
+     "status": "pass",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 0.62,
+     "status": "pass",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 217.9,
+     "status": "fail",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "136.0 vs. 189.1",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 120.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-15.05 (-11 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "9.0 vs. 4.7",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 82.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -2.1,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum > 50 %: Lynch warnt"
+   ],
+   "fetched": "2026-12-20T10:09:53Z"
+  },
+  {
+   "ticker": "PM",
+   "name": "Philip Morris Intl.",
+   "category": "slow_grower",
+   "category_label": "Slow Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 3.31",
+   "pass": 0,
+   "fail": 5,
+   "rated": 9,
+   "growth": 7.9,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 7.9,
+   "g_hist": 7.709372585660357,
+   "pe_ttm": 26.109669,
+   "pe_fwd": 20.094465,
+   "peg_ttm": 3.305021392405063,
+   "peg_fwd": 2.543603164556962,
+   "lynch_ratio": 0.44,
+   "fair_gap_pct": -69.74300976393076,
+   "div_yield": 3.5370841162816404,
+   "ev_fcf": 28.203871966294106,
+   "price": 180.94,
+   "mcap": 282023165952.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.44,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 3.31,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 7.9,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "26.1 vs. 19.5",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-24.66 (-14 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "21.4 vs. 5.5",
+     "status": "fail",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 84.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.1,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 88.0,
+     "status": "neutral",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:55Z"
+  },
+  {
+   "ticker": "NVS",
+   "name": "Novartis",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 3.09",
+   "pass": 4,
+   "fail": 4,
+   "rated": 10,
+   "growth": 9.25,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 9.25,
+   "g_hist": 31.14415118326348,
+   "pe_ttm": 28.5643,
+   "pe_fwd": 14.962875,
+   "peg_ttm": 3.088032432432432,
+   "peg_fwd": 1.6176081081081082,
+   "lynch_ratio": 0.44,
+   "fair_gap_pct": -67.6169204216452,
+   "div_yield": 3.1850557720736465,
+   "ev_fcf": 28.478200339481415,
+   "price": 148.82,
+   "mcap": 281064964096.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.44,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 3.09,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 9.2,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "28.6 vs. 17.9",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 129.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-10.09 (-7 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "9.5 vs. 4.7",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 7.0,
+     "status": "pass",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -3.4,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 90.0,
+     "status": "neutral",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:09:57Z"
+  },
+  {
+   "ticker": "PLTR",
+   "name": "Palantir",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 2.72",
+   "pass": 3,
+   "fail": 5,
+   "rated": 8,
+   "growth": 50.339999999999996,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 50.339999999999996,
+   "g_hist": null,
+   "pe_ttm": 137.08725,
+   "pe_fwd": 80.26248,
+   "peg_ttm": 2.723227056019071,
+   "peg_fwd": 1.5944076281287247,
+   "lynch_ratio": 0.37,
+   "fair_gap_pct": -78.1161267732776,
+   "div_yield": 0.0,
+   "ev_fcf": 181.6953951635319,
+   "price": 204.26,
+   "mcap": 492163956736.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.37,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 2.72,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 50.3,
+     "status": "fail",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "137.1 vs. 290.3",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 2.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "4.50 (2 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 67.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 2.2,
+     "status": "fail",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Wachstum > 50 %: Lynch warnt"
+   ],
+   "fetched": "2026-12-20T10:09:59Z"
+  },
+  {
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "category": "slow_grower",
+   "category_label": "Slow Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 3.64",
+   "pass": 4,
+   "fail": 3,
+   "rated": 9,
+   "growth": 4.8,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 4.8,
+   "g_hist": 36.48946982486683,
+   "pe_ttm": 17.480114,
+   "pe_fwd": 16.37538,
+   "peg_ttm": 3.641690416666667,
+   "peg_fwd": 3.4115375,
+   "lynch_ratio": 0.27,
+   "fair_gap_pct": -72.5402248520805,
+   "div_yield": 0.0,
+   "ev_fcf": 10.283052687843481,
+   "price": 61.53,
+   "mcap": 252662235136.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.27,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 3.64,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 4.8,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "17.5 vs. 38.1",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 60.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-1.28 (-2 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 83.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -1.3,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 0.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:10:01Z"
+  },
+  {
+   "ticker": "RY",
+   "name": "Royal Bank of Canada",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.52",
+   "pass": 1,
+   "fail": 0,
+   "rated": 6,
+   "growth": 10.27,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 10.27,
+   "g_hist": 16.171502589867526,
+   "pe_ttm": 15.627623,
+   "pe_fwd": 12.833291,
+   "peg_ttm": 1.5216770204479066,
+   "peg_fwd": 1.2495901655306718,
+   "lynch_ratio": 0.84,
+   "fair_gap_pct": -34.283032038845576,
+   "div_yield": 2.919789685647164,
+   "ev_fcf": null,
+   "price": 178.78,
+   "mcap": 245981020160.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.84,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.52,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 10.3,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "15.6 vs. 10.0",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 50.0,
+     "status": "neutral",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -1.0,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob",
+    "Kurs in USD, Bilanz in CAD: Nettocash nicht berechnet",
+    "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
+   ],
+   "fetched": "2026-12-20T10:10:03Z"
+  },
+  {
+   "ticker": "RTX",
+   "name": "RTX",
+   "category": "slow_grower",
+   "category_label": "Slow Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 6.82",
+   "pass": 3,
+   "fail": 4,
+   "rated": 10,
+   "growth": 4.81,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 4.81,
+   "g_hist": 12.323650810265118,
+   "pe_ttm": 32.796745,
+   "pe_fwd": 24.917322,
+   "peg_ttm": 6.818450103950105,
+   "peg_fwd": 5.180316424116424,
+   "lynch_ratio": 0.19,
+   "fair_gap_pct": -85.33391042312279,
+   "div_yield": 1.4476945959345562,
+   "ev_fcf": 36.573632191968166,
+   "price": 201.7,
+   "mcap": 272182149120.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.19,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 6.82,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 4.8,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "32.8 vs. 32.6",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 55.0,
+     "status": "neutral",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-18.61 (-9 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "4.7 vs. 11.1",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 83.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.8,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 46.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:10:05Z"
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell Technologies",
+   "category": "stalwart",
+   "category_label": "Stalwart",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.84",
+   "pass": 4,
+   "fail": 3,
+   "rated": 9,
+   "growth": 8.01,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 8.01,
+   "g_hist": 38.8859258627138,
+   "pe_ttm": 14.748126,
+   "pe_fwd": 10.141692,
+   "peg_ttm": 1.8412142322097378,
+   "peg_fwd": 1.266128838951311,
+   "lynch_ratio": 0.59,
+   "fair_gap_pct": -45.68801487049948,
+   "div_yield": 0.7113620324629499,
+   "ev_fcf": 47.82578013310033,
+   "price": 354.25,
+   "mcap": 220886269952.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.59,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.84,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 8.0,
+     "status": "pass",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "14.7 vs. 14.5",
+     "status": "fail",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-32.59 (-9 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "55.4 vs. 103.4",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 78.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -6.4,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    },
+    {
+     "id": "dividend",
+     "label": "Ausschüttungsquote (%)",
+     "value": 10.0,
+     "status": "pass",
+     "rule": "≤60 % erfüllt (Erhöhungsjahre nicht verfügbar)"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:10:07Z"
+  },
+  {
+   "ticker": "ARM",
+   "name": "Arm Holdings",
+   "category": "fast_grower",
+   "category_label": "Fast Grower",
+   "row": 4,
+   "row_label": "Sehr teuer",
+   "metric": "PEG 6.12",
+   "pass": 3,
+   "fail": 3,
+   "rated": 8,
+   "growth": 36.66,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 36.66,
+   "g_hist": 18.509379279561156,
+   "pe_ttm": 224.4253,
+   "pe_fwd": 63.100098,
+   "peg_ttm": 6.121803055100928,
+   "peg_fwd": 1.7212247135842882,
+   "lynch_ratio": 0.16,
+   "fair_gap_pct": -86.63252316026758,
+   "div_yield": 0.0,
+   "ev_fcf": 180.95977046553617,
+   "price": 195.25,
+   "mcap": 208917495808.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.16,
+     "status": "fail",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 6.12,
+     "status": "fail",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 36.7,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "224.4 vs. 250.5",
+     "status": "pass",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 6.0,
+     "status": "pass",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "3.02 (2 % des Kurses)",
+     "status": "pass",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 96.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": 0.7,
+     "status": "neutral",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:10:09Z"
+  },
+  {
+   "ticker": "KLAC",
+   "name": "KLA",
+   "category": "cyclical",
+   "category_label": "Cyclical",
+   "row": 3,
+   "row_label": "Teuer",
+   "metric": "PEG 1.73",
+   "pass": 2,
+   "fail": 2,
+   "rated": 9,
+   "growth": 22.16,
+   "growth_basis": "Konsens nächstes GJ (Ersatz)",
+   "g_lt": null,
+   "g_1y": 22.16,
+   "g_hist": 14.86507049039818,
+   "pe_ttm": 38.396988,
+   "pe_fwd": 21.49322,
+   "peg_ttm": 1.7327160649819495,
+   "peg_fwd": 0.9699106498194946,
+   "lynch_ratio": 0.59,
+   "fair_gap_pct": -42.28713981419584,
+   "div_yield": 0.6020154430048423,
+   "ev_fcf": 71.13295833006916,
+   "price": 152.82,
+   "mcap": 199118733312.0,
+   "tests": [
+    {
+     "id": "lynch_ratio",
+     "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
+     "value": 0.59,
+     "status": "neutral",
+     "rule": "≥1,5 erfüllt, ≥1 neutral"
+    },
+    {
+     "id": "peg",
+     "label": "PEG (Trailing-KGV ÷ Wachstum)",
+     "value": 1.73,
+     "status": "neutral",
+     "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
+    },
+    {
+     "id": "growth_fit",
+     "label": "Wachstum passt zur Kategorie",
+     "value": 22.2,
+     "status": "neutral",
+     "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
+    },
+    {
+     "id": "pe_hist",
+     "label": "KGV vs. eigener Mehrjahresschnitt",
+     "value": "38.4 vs. 42.7",
+     "status": "neutral",
+     "rule": "unter Schnitt erfüllt (Zykliker neutral)"
+    },
+    {
+     "id": "debt_equity",
+     "label": "Schulden ÷ Eigenkapital (%)",
+     "value": 92.0,
+     "status": "fail",
+     "rule": "≤25 % erfüllt, ≤80 % neutral"
+    },
+    {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-0.88 (-1 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
+     "id": "inventory",
+     "label": "Lagerbestand vs. Umsatz (YoY, %)",
+     "value": "13.6 vs. 28.9",
+     "status": "pass",
+     "rule": "Lager darf nicht schneller wachsen als Umsatz (+5 Pkt. Toleranz)"
+    },
+    {
+     "id": "institutions",
+     "label": "Institutioneller Anteil (%)",
+     "value": 92.0,
+     "status": "fail",
+     "rule": "<50 % erfüllt, ≤65 % neutral"
+    },
+    {
+     "id": "buybacks",
+     "label": "Aktienanzahl ggü. Vorjahr (%)",
+     "value": -1.0,
+     "status": "pass",
+     "rule": "Rückkäufe erfüllt, Verwässerung >2 % verfehlt"
+    }
+   ],
+   "flags": [
+    "Wachstum nur 1-Jahres-Konsens – PEG grob"
+   ],
+   "fetched": "2026-12-20T10:10:12Z"
+  }
+ ]
+}
