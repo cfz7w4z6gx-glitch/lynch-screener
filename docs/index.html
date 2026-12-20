@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lynch-Screener</title>
+<style>
+  :root {
+    --bg: #ffffff; --text: #0b0b0b; --text2: #52514e; --border: #e1e0d9; --accent: #2a78d6;
+    --hi: #1f7a4d; --mid: #b8790a; --lo: #b23a3a; --head: #f4f3ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14140f; --text: #f5f4ef; --text2: #c3c2b7; --border: #33322d; --accent: #3987e5;
+      --hi: #3fae7a; --mid: #e0a020; --lo: #e06a6a; --head: #1d1d17; }
+  }
+  html, body { margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; }
+  .wrap { padding: 16px 20px 32px; width: 100%; box-sizing: border-box; }
+  h1 { font-size: 16px; margin: 0 0 4px; }
+  .sub { font-size: 12px; color: var(--text2); margin-bottom: 12px; line-height: 1.5; }
+  .legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 12px; color: var(--text2); margin-bottom: 10px; align-items: center; }
+  .legend .dot { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
+  .matrix-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
+  table.matrix { width: 100%; border-collapse: collapse; table-layout: fixed; min-width: 900px; }
+  table.matrix th, table.matrix td { border: 1px solid var(--border); vertical-align: top; padding: 6px; }
+  table.matrix thead th { background: var(--head); font-size: 12px; text-align: left; }
+  table.matrix thead th small { display: block; font-weight: 400; color: var(--text2); margin-top: 2px; }
+  table.matrix th.rowh { width: 96px; background: var(--head); font-size: 12px; text-align: left; }
+  table.matrix th.rowh small { display: block; font-weight: 400; color: var(--text2); margin-top: 2px; }
+  table.matrix td { min-height: 64px; height: 64px; }
+  .cell { display: flex; flex-wrap: wrap; gap: 4px; }
+  .empty { color: var(--text2); font-size: 12px; }
+  .chip { display: inline-flex; align-items: center; gap: 5px; padding: 2px 6px; border-radius: 6px; font-size: 11px; cursor: default; border: 1px solid; }
+  .chip b { font-variant-numeric: tabular-nums; }
+  .chip.hi  { border-color: var(--hi);  background: color-mix(in srgb, var(--hi) 16%, transparent); }
+  .chip.mid { border-color: var(--mid); background: color-mix(in srgb, var(--mid) 16%, transparent); }
+  .chip.lo  { border-color: var(--lo);  background: color-mix(in srgb, var(--lo) 16%, transparent); }
+  details { margin: 14px 0; font-size: 12px; color: var(--text2); line-height: 1.55; border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; }
+  details summary { cursor: pointer; color: var(--text); font-weight: 600; }
+  details ul { margin: 6px 0 4px 18px; padding: 0; }
+  h2 { font-size: 13px; margin: 18px 0 6px; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; }
+  table.data { width: 100%; border-collapse: collapse; font-size: 12px; }
+  table.data th, table.data td { padding: 6px 10px; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  table.data th:nth-child(-n+4), table.data td:nth-child(-n+4) { text-align: left; }
+  table.data th:last-child, table.data td:last-child { text-align: left; white-space: normal; min-width: 220px; }
+  table.data th { position: sticky; top: 0; background: var(--bg); cursor: pointer; user-select: none; font-weight: 600; }
+  table.data th::after { content: '⇅'; margin-left: 4px; opacity: .35; }
+  table.data th.sorted::after { content: attr(data-arrow); opacity: 1; color: var(--accent); }
+  table.data tr:last-child td { border-bottom: none; }
+  .tag { font-size: 11px; }
+  .ctrl { display:flex; flex-wrap:wrap; gap:14px; align-items:center; margin:0 0 10px; font-size:12px; color:var(--text2); }
+  .ctrl select { font-size:12px; padding:3px 6px; border:1px solid var(--border); border-radius:6px; background:var(--bg); color:var(--text); }
+  .chip small { color:var(--text2); }
+  .th-na { color:var(--text2); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Lynch-Screener — Matrix aus Live-Daten</h1>
+  <div class="sub" id="sub">Lade Daten …</div>
+  <div class="legend">
+    <span><span class="dot" style="background:var(--hi)"></span>keine verfehlten Prüfpunkte, ≥ 2 erfüllt</span>
+    <span><span class="dot" style="background:var(--mid)"></span>gemischt</span>
+    <span><span class="dot" style="background:var(--lo)"></span>≥ 2 verfehlt und mehr verfehlt als erfüllt</span>
+    <span>⚠ = Datenhinweis (Tooltip)</span>
+    <span id="missing"></span>
+  </div>
+  <div class="matrix-wrap"><table class="matrix" id="matrix"></table></div>
+  <details>
+    <summary>Methodik</summary>
+    <ul>
+      <li>Tests und Schwellen wie im Deep-Dive-Tool (Trailing-KGV, Lynch-Verhältnis, PEG, Wachstum zur Kategorie, Nettocash, Verschuldung, Lager, Institutionelle, Rückkäufe, Dividende, KGV gegen eigenen Mehrjahresschnitt). Details und Abweichungen: README im Repo.</li>
+      <li>Matrixzeile = PEG nach Lynch (≤ 0,5 sehr günstig · ≤ 0,9 günstig · ≤ 1,2 fair · ≤ 2 teuer · darüber sehr teuer). Turnaround: EV/FCF, Asset Play: KGV ex Nettocash (Ersatzmaße). Das Tool hat keine Zeilenlogik.</li>
+      <li>Fehlende Werte zählen nicht. Hinter einem Chip stehen nur die Tests, für die Daten da waren (Nenner nach dem Schrägstrich).</li>
+    </ul>
+  </details>
+  <h2>Alle Werte</h2>
+  <div class="table-wrap"><table class="data" id="dataTable"><thead></thead><tbody></tbody></table></div>
+</div>
+<script>
+const CATS = [
+  {k:'slow_grower', n:'Slow Grower', d:'EPS-Wachstum < 8 %'},
+  {k:'stalwart', n:'Stalwart', d:'8 – < 18 %'},
+  {k:'fast_grower', n:'Fast Grower', d:'≥ 18 %'},
+  {k:'cyclical', n:'Cyclical', d:'manuell gesetzt'},
+  {k:'turnaround', n:'Turnaround', d:'manuell gesetzt'},
+  {k:'asset_play', n:'Asset Play', d:'manuell gesetzt'}
+];
+const VAL = ['Sehr günstig','Günstig','Fair','Teuer','Sehr teuer','Nicht bewertbar'];
+const VAL_SUB = ['PEG ≤ 0,5','PEG ≤ 0,9','PEG ≤ 1,2','PEG ≤ 2,0','PEG > 2,0','Wachstum ≤ 0 / fehlt'];
+const BADGE = {pass:'✓', fail:'✗', neutral:'~', unknown:'?'};
+const de = (v, d=1) => v == null || !isFinite(v) ? '–' : Number(v).toLocaleString('de-DE', {minimumFractionDigits:d, maximumFractionDigits:d});
+let rows = [];
+
+const chipCls = r => (r.fail === 0 && r.pass >= 2) ? 'hi' : (r.fail >= 2 && r.fail > r.pass) ? 'lo' : 'mid';
+const warn = r => r.flags.some(f => !/Ersatzmaß/.test(f));
+function tooltip(r) {
+  return [r.ticker + ' – ' + r.name, 'Kategorie: ' + r.category_label, 'Bewertung: ' + r.row_label + ' (' + r.metric + ')',
+    'Wachstum ' + de(r.growth) + ' % (' + r.growth_basis + ')']
+    .concat(r.tests.map(t => BADGE[t.status] + ' ' + t.label + ': ' + (t.value == null ? '–' : t.value)))
+    .concat(r.flags.map(f => '⚠ ' + f)).join('\n');
+}
+function renderMatrix() {
+  const m = document.getElementById('matrix'); m.innerHTML = '';
+  const hr = document.createElement('tr');
+  hr.innerHTML = '<th class="rowh">Bewertung ↓<small>Kategorie →</small></th>' +
+    CATS.map(c => '<th>' + c.n + ' (' + rows.filter(r => r.category === c.k).length + ')<small>' + c.d + '</small></th>').join('');
+  const th = document.createElement('thead'); th.appendChild(hr); m.appendChild(th);
+  const tb = document.createElement('tbody');
+  VAL.forEach((label, vi) => {
+    const tr = document.createElement('tr');
+    tr.innerHTML = '<th class="rowh">' + label + '<small>' + VAL_SUB[vi] + '</small></th>';
+    CATS.forEach(c => {
+      const td = document.createElement('td'), cell = document.createElement('div'); cell.className = 'cell';
+      const items = rows.filter(r => r.category === c.k && r.row === vi).sort((a, b) => (b.pass - b.fail) - (a.pass - a.fail) || a.ticker.localeCompare(b.ticker));
+      if (!items.length) cell.innerHTML = '<span class="empty">–</span>';
+      items.forEach(r => {
+        const chip = document.createElement('span'); chip.className = 'chip ' + chipCls(r); chip.title = tooltip(r);
+        chip.innerHTML = r.ticker + (warn(r) ? ' ⚠' : '') + ' <b>' + r.pass + '✓ ' + r.fail + '✗</b> <small>/' + r.rated + '</small>';
+        cell.appendChild(chip);
+      });
+      td.appendChild(cell); tr.appendChild(td);
+    });
+    tb.appendChild(tr);
+  });
+  m.appendChild(tb);
+}
+const COLS = [
+  {k:'ticker', h:'Ticker', get:r => r.ticker, show:r => r.ticker},
+  {k:'name', h:'Unternehmen', get:r => r.name, show:r => r.name},
+  {k:'cat', h:'Kategorie', get:r => r.category_label, show:r => r.category_label},
+  {k:'row', h:'Bewertung', get:r => r.row, show:r => r.row_label},
+  {k:'pass', h:'✓', get:r => r.pass, show:r => r.pass},
+  {k:'fail', h:'✗', get:r => r.fail, show:r => r.fail},
+  {k:'peg', h:'PEG (TTM)', get:r => r.peg_ttm, show:r => de(r.peg_ttm, 2)},
+  {k:'pegf', h:'PEG (fwd)', get:r => r.peg_fwd, show:r => de(r.peg_fwd, 2)},
+  {k:'lr', h:'Lynch-Verh.', get:r => r.lynch_ratio, show:r => de(r.lynch_ratio, 2)},
+  {k:'fair', h:'Fairwert-Abstand (%)', get:r => r.fair_gap_pct, show:r => de(r.fair_gap_pct, 0)},
+  {k:'pe', h:'KGV TTM', get:r => r.pe_ttm, show:r => de(r.pe_ttm)},
+  {k:'pef', h:'KGV fwd', get:r => r.pe_fwd, show:r => de(r.pe_fwd)},
+  {k:'g', h:'Wachstum (%)', get:r => r.growth, show:r => de(r.growth)},
+  {k:'gb', h:'Wachstumsbasis', get:r => r.growth_basis, show:r => r.growth_basis},
+  {k:'div', h:'Div. (%)', get:r => r.div_yield, show:r => de(r.div_yield)},
+  {k:'ev', h:'EV/FCF', get:r => r.ev_fcf, show:r => de(r.ev_fcf)},
+  {k:'flags', h:'Hinweise', get:r => r.flags.length, show:r => r.flags.join(' · ')}
+];
+let sortKey = 'pass', sortDir = -1;
+function renderTable() {
+  const thead = document.querySelector('#dataTable thead'), tbody = document.querySelector('#dataTable tbody');
+  thead.innerHTML = ''; const hr = document.createElement('tr');
+  COLS.forEach(c => {
+    const th = document.createElement('th'); th.textContent = c.h; th.dataset.arrow = sortDir === 1 ? '▲' : '▼';
+    if (c.k === sortKey) th.classList.add('sorted');
+    th.addEventListener('click', () => { if (sortKey === c.k) sortDir = -sortDir; else { sortKey = c.k; sortDir = 1; } renderTable(); });
+    hr.appendChild(th);
+  });
+  thead.appendChild(hr);
+  const col = COLS.find(c => c.k === sortKey);
+  const sorted = rows.slice().sort((a, b) => {
+    const va = col.get(a), vb = col.get(b);
+    if (va == null && vb == null) return 0; if (va == null) return 1; if (vb == null) return -1;
+    return typeof va === 'string' ? sortDir * va.localeCompare(vb, 'de') : sortDir * (va - vb);
+  });
+  tbody.innerHTML = '';
+  sorted.forEach(r => {
+    const tr = document.createElement('tr');
+    COLS.forEach(c => { const td = document.createElement('td'); td.textContent = c.show(r); if (c.k === 'flags') td.className = 'tag'; tr.appendChild(td); });
+    tbody.appendChild(tr);
+  });
+}
+fetch('lynch.json', {cache:'no-store'}).then(r => r.json()).then(d => {
+  rows = d.stocks;
+  document.getElementById('sub').innerHTML = 'Datenstand: <b>' + d.as_of + '</b> (Yahoo Finance via yfinance, automatisch aktualisiert). Chip: erfüllte (✓) und verfehlte (✗) Prüfpunkte / Zahl bewertbarer Tests. Maus über einen Chip zeigt jeden Test.';
+  const miss = Object.keys(d.errors || {}).concat(d.missing || []);
+  document.getElementById('missing').textContent = miss.length ? 'Ohne Daten: ' + [...new Set(miss)].join(', ') : '';
+  renderMatrix(); renderTable();
+}).catch(e => { document.getElementById('sub').textContent = 'lynch.json konnte nicht geladen werden (' + e.message + '). Lokal bitte über einen Webserver öffnen, z. B. python3 -m http.server -d docs.'; });
+</script>
+</body>
+</html>

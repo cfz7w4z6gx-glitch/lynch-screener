@@ -1,0 +1,49 @@
+ticker,yahoo,name,category_override
+NVDA,NVDA,NVIDIA,
+AAPL,AAPL,Apple,
+GOOGL,GOOGL,Alphabet,
+MSFT,MSFT,Microsoft,
+AMZN,AMZN,Amazon,
+TSM,TSM,TSMC,
+AVGO,AVGO,Broadcom,
+META,META,Meta Platforms,
+TSLA,TSLA,Tesla,
+BRK.B,BRK-B,Berkshire Hathaway,asset_play
+LLY,LLY,Eli Lilly,
+MU,MU,Micron,cyclical
+JPM,JPM,JPMorgan,cyclical
+WMT,WMT,Walmart,
+AMD,AMD,AMD,
+ASML,ASML,ASML,cyclical
+V,V,Visa,
+XOM,XOM,ExxonMobil,cyclical
+JNJ,JNJ,Johnson & Johnson,
+MA,MA,Mastercard,
+INTC,INTC,Intel,turnaround
+ABBV,ABBV,AbbVie,
+CSCO,CSCO,Cisco,
+BAC,BAC,Bank of America,cyclical
+AMAT,AMAT,Applied Materials,cyclical
+COST,COST,Costco,
+CAT,CAT,Caterpillar,cyclical
+CVX,CVX,Chevron,cyclical
+UNH,UNH,UnitedHealth,turnaround
+LRCX,LRCX,Lam Research,cyclical
+GE,GE,GE Aerospace,
+HSBC,HSBC,HSBC,cyclical
+KO,KO,Coca-Cola,
+PG,PG,Procter & Gamble,
+MS,MS,Morgan Stanley,cyclical
+HD,HD,Home Depot,
+ORCL,ORCL,Oracle,
+GS,GS,Goldman Sachs,cyclical
+MRK,MRK,Merck,
+PM,PM,Philip Morris Intl.,
+NVS,NVS,Novartis,
+PLTR,PLTR,Palantir,
+NFLX,NFLX,Netflix,
+RY,RY,Royal Bank of Canada,cyclical
+RTX,RTX,RTX,
+DELL,DELL,Dell Technologies,
+ARM,ARM,Arm Holdings,
+KLAC,KLAC,KLA,cyclical

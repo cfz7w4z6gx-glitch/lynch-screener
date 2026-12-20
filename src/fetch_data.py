@@ -1,0 +1,138 @@
+"""Lädt Rohdaten je Ticker von Yahoo Finance (yfinance) nach data/raw.json.
+
+Jedes Feld ist eine Zahl oder None. Fehlende Werte werden NICHT geschätzt.
+"""
+import csv, json, math, sys, time, datetime as dt
+from pathlib import Path
+
+import pandas as pd
+import yfinance as yf
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def num(x):
+    try:
+        v = float(x)
+    except (TypeError, ValueError):
+        return None
+    return None if math.isnan(v) or math.isinf(v) else v
+
+
+def row_val(df, names, col=0):
+    """Wert aus einer yfinance-Statement-Tabelle (Zeilen = Positionen, Spalten = Perioden, neueste zuerst)."""
+    if df is None or getattr(df, "empty", True):
+        return None
+    for n in names:
+        if n in df.index and col < df.shape[1]:
+            return num(df.loc[n].iloc[col])
+    return None
+
+
+def hist_cagr(vals):
+    """CAGR aus einer Liste [neueste, ..., älteste]; None wenn Anfang/Ende nicht positiv."""
+    v = [x for x in vals if x is not None]
+    if len(v) < 3 or v[0] <= 0 or v[-1] <= 0:
+        return None
+    return ((v[0] / v[-1]) ** (1 / (len(v) - 1)) - 1) * 100
+
+
+def fetch_one(sym):
+    t = yf.Ticker(sym)
+    info = t.get_info() or {}
+    out = {"yahoo": sym, "fetched": dt.datetime.utcnow().isoformat(timespec="seconds") + "Z"}
+    price = num(info.get("currentPrice") or info.get("regularMarketPrice"))
+    out.update(
+        currency=info.get("currency"), fin_currency=info.get("financialCurrency"),
+        sector=info.get("sector"), price=price, mcap=num(info.get("marketCap")),
+        pe_ttm=num(info.get("trailingPE")), pe_fwd=num(info.get("forwardPE")),
+        eps_ttm=num(info.get("trailingEps")), eps_fwd=num(info.get("forwardEps")),
+        sales_growth=None if info.get("revenueGrowth") is None else num(info.get("revenueGrowth")) * 100,
+        payout=None if info.get("payoutRatio") is None else num(info.get("payoutRatio")) * 100,
+        de=num(info.get("debtToEquity")),
+        inst_pct=None if info.get("heldPercentInstitutions") is None else num(info.get("heldPercentInstitutions")) * 100,
+        analysts=num(info.get("numberOfAnalystOpinions")),
+        cash=num(info.get("totalCash")), total_debt=num(info.get("totalDebt")),
+        shares=num(info.get("sharesOutstanding")),
+    )
+    # Dividendenrendite robust aus Jahresdividende / Kurs (yfinance-Einheit von dividendYield wechselte)
+    rate = num(info.get("dividendRate") or info.get("trailingAnnualDividendRate"))
+    out["div_yield"] = (rate / price * 100) if rate is not None and price else 0.0 if info.get("dividendRate") is None else None
+    ev, fcf = num(info.get("enterpriseValue")), num(info.get("freeCashflow"))
+    out["ev_fcf"] = ev / fcf if ev and fcf and fcf > 0 else None
+    out["fcf_negative"] = bool(fcf is not None and fcf <= 0)
+
+    # --- Wachstum: langfristiger Konsens (+5y), sonst nächstes GJ, sonst Historie
+    out["g_lt"] = out["g_1y"] = out["g_hist"] = None
+    try:
+        ge = t.growth_estimates
+        if ge is not None and "+5y" in ge.index:
+            out["g_lt"] = None if num(ge.loc["+5y"].iloc[0]) is None else num(ge.loc["+5y"].iloc[0]) * 100
+    except Exception:
+        pass
+    try:
+        ee = t.earnings_estimate
+        if ee is not None and "+1y" in ee.index and "growth" in ee.columns:
+            g = num(ee.loc["+1y", "growth"])
+            out["g_1y"] = None if g is None else g * 100
+    except Exception:
+        pass
+
+    # --- Statements: EPS-Historie, 5J-KGV-Näherung, Lager, Aktienzahl
+    try:
+        inc = t.income_stmt
+        eps_hist = [row_val(inc, ["Diluted EPS", "Basic EPS"], i) for i in range(inc.shape[1])] if inc is not None and not inc.empty else []
+        out["g_hist"] = hist_cagr(eps_hist)
+        hp = t.history(period="6y", interval="1mo")["Close"]
+        hp.index = pd.DatetimeIndex(hp.index).tz_localize(None)
+        pes = []
+        for i, e in enumerate(eps_hist):
+            if e and e > 0:
+                end = pd.Timestamp(inc.columns[i]).tz_localize(None)
+                s = hp[hp.index <= end]
+                if len(s):
+                    pes.append(float(s.iloc[-1]) / e)
+        out["pe_5y_avg"] = sum(pes) / len(pes) if len(pes) >= 3 else None
+        out["pe_avg_years"] = len(pes)
+        out["eps_history"] = [{"fy_end": str(inc.columns[i].date()), "eps": e} for i, e in enumerate(eps_hist) if e is not None]
+    except Exception as e:
+        out.update(pe_5y_avg=None, pe_avg_years=0, eps_history=[], note_income=str(e)[:120])
+    try:
+        bs = t.balance_sheet
+        inv0, inv1 = row_val(bs, ["Inventory"], 0), row_val(bs, ["Inventory"], 1)
+        out["inventory_growth"] = (inv0 / inv1 - 1) * 100 if inv0 and inv1 else None
+        out["lt_debt"] = row_val(bs, ["Long Term Debt", "Long Term Debt And Capital Lease Obligation"], 0)
+        sh0, sh1 = row_val(bs, ["Ordinary Shares Number", "Share Issued"], 0), row_val(bs, ["Ordinary Shares Number", "Share Issued"], 1)
+        out["share_change"] = (sh0 / sh1 - 1) * 100 if sh0 and sh1 else None
+    except Exception:
+        out.update(inventory_growth=None, lt_debt=None, share_change=None)
+    return out
+
+
+def main():
+    rows = list(csv.DictReader(open(ROOT / "tickers.csv", encoding="utf-8")))
+    only = set(sys.argv[1:])
+    data, errors = {}, {}
+    for r in rows:
+        if only and r["ticker"] not in only:
+            continue
+        for attempt in range(3):
+            try:
+                data[r["ticker"]] = fetch_one(r["yahoo"])
+                break
+            except Exception as e:  # Rate-Limit etc.
+                errors[r["ticker"]] = f"{type(e).__name__}: {e}"[:200]
+                time.sleep(5 * (attempt + 1))
+        else:
+            continue
+        errors.pop(r["ticker"], None)
+        time.sleep(1.0)
+    (ROOT / "data").mkdir(exist_ok=True)
+    (ROOT / "data" / "raw.json").write_text(json.dumps({"as_of": dt.date.today().isoformat(), "stocks": data, "errors": errors}, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"{len(data)} geladen, {len(errors)} Fehler", errors if errors else "")
+    if not data:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

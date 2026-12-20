@@ -1,0 +1,32 @@
+name: Lynch Screener
+
+on:
+  schedule:
+    - cron: "17 5 * * 1-5"   # werktags früh (UTC), nach US-Börsenschluss des Vortags
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m pytest -q tests
+      - name: Rohdaten laden
+        run: python src/fetch_data.py
+      - name: Lynch-Tests rechnen
+        run: python src/lynch.py
+      - name: Ergebnis committen
+        run: |
+          git config user.name "lynch-screener-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data docs/lynch.json
+          git diff --staged --quiet || git commit -m "Daten aktualisiert $(date -u +%F)"
+          git push
