@@ -1,32 +1,32 @@
 ticker,g_low,g_high,g_point,horizon,sources,analysts,as_of,not_rated,customer_conc_pct,note
-NVDA,64,64,,3J,Recherche Jul 2026,,2026-07-31,,,Keine 3J-Rate verfügbar: 2J-CAGR FY27e-FY28e (ca. 64 %)
-AAPL,9.7,9.7,,3J,Recherche Jul 2026,,2026-07-31,,,
-GOOGL,10.4,10.4,,3J,Recherche Jul 2026,,2026-07-31,,,"Basiseffekt: US-Seite -2,5 %, GOOG-Seite +10,4 % verwendet"
-MSFT,14.1,14.1,,3J,Recherche Jul 2026,,2026-07-31,,,
-AMZN,15.0,15.0,,3J,Recherche Jul 2026,,2026-07-31,,,
-TSM,17.8,17.8,,3J,Recherche Jul 2026,,2026-07-31,,,
+NVDA,29.1,32.0,,1J,"TIKR (zwei Stände), GNG Research",56,2026-12-21,,,FY+1→FY+2 (FY2028→FY2029); keine FY+3-Schätzung gefunden
+AAPL,10.9,11.0,,1J,"GNG Research/TIKR, S&P Global via PrimeXBT",35,2026-12-21,,,FY+1→FY+2 (FY2028→FY2029)
+GOOGL,21.5,21.6,,1J,TIKR (zwei Stände),60,2026-12-21,,,"FY+1→FY+2 (2027→2028); zwei TIKR-Stände, keine unabhängige Zweitquelle"
+MSFT,22.9,22.9,,1J,"tenetinvesting (Konsens FY28/FY29), TIKR FY28 24,26",30,2026-12-21,,,FY+1→FY+2 (FY2028→FY2029); Einzelquelle für die Rate
+AMZN,28.0,31.3,,1J,"TIKR (Mahaney), GNG Research",59,2026-12-21,,,"FY+1→FY+2 (2027→2028); 2026 durch Anthropic-Gewinne aufgebläht, FY0→FY+1 deshalb nicht verwendbar"
+TSM,27.5,27.7,,1J,"TIKR, TradingKey",21,2026-12-21,,,"FY+1→FY+2 (2027→2028); ADR-Umrechnung NT$/USD beachten; ersetzt 17,8 (Jul 2026)"
 AVGO,28.9,44.8,,2-3J,"SWS 3J 28,9 · TIKR/QDD 1J 55-56 · FY29-Konsens → 2J ca. 45",45,2026-12-20,,,1J FY27→FY28 +55 %; Management: >$30 EPS FY28; Bandbreite = Definitionsunterschied (3J inkl. lfd. GJ vs. 2J ab FY27)
-META,15.4,15.4,,3J,Recherche Jul 2026,,2026-07-31,,,
-TSLA,34.5,34.5,,3J,Recherche Jul 2026,,2026-07-31,,,Wachstum von gedrückter Basis
+META,18.8,19.2,,1J,TIKR (zwei Stände),62,2026-12-21,,,"FY+1→FY+2 (2027→2028); normalisiert, GAAP-EPS laut JPMorgan ca. 8-9 % tiefer"
+TSLA,57.7,57.7,,2J,TIKR (31 EPS-Schätzer),31,2026-12-21,,,"2J-CAGR 2027→2029 (2,17→5,40); 1J-Raten 47,9-50,9 %; sehr niedrige Basis, wenige Schätzer für 2029"
 BRK.B,3.5,4.1,,2J,chartmill/TIKR: operativer Gewinn je B-Aktie,3,2026-12-20,1,,"GAAP-Wert von SWS (−9,2 %) verworfen (Investmentgewinne); PEG für Holding nicht sinnvoll → P/B"
 LLY,8.9,14.3,,1-2J,"therighttrader 2J 8,9 · TIKR 1J 14,3 (SWS 3J 19,7 verworfen: Basis 2026 durch IPR&D gedrückt)",2,2026-12-20,,,"FY2029 nur 2 Analysten; 2026 enthält $4,57 IPR&D-Kosten je Aktie"
 MU,-19.9,19.0,15.3,1J/3J,"Yahoo/TIKR 1J 14-16 · SWS 3J 19,0 · TIKR FY28→FY30 −19,9 (wenige Schätzungen)",38,2026-12-20,,,"Zykliker: Peak laut Konsens FY2028, 1J-Rate nicht hochrechnen; Wachstum nur Anzeige, keine PEG-Bewertung"
-JPM,7.4,7.4,,3J,Recherche Jul 2026,,2026-07-31,,,
-WMT,8.7,8.7,,3J,Recherche Jul 2026,,2026-07-31,,,
-AMD,30.4,30.4,,3J,Recherche Jul 2026,,2026-07-31,,,
+JPM,6.5,7.2,,1J,TIKR (zwei Stände),,2026-12-21,,,"FY+1→FY+2 (2027→2028); ersetzt 7,4 (Jul 2026)"
+WMT,9.9,12.4,,1-2J,"GNG Research, TIKR, Motley Fool",43,2026-12-21,,,"2J-CAGR FY2028→FY2030 10,6 %; 1J 9,9-12,4 %; FY0 enthält 2,9 Mrd. USD Tarif-Rückerstattung"
+AMD,44.3,44.7,,1J,TIKR (zwei Stände),54,2026-12-21,,,FY+1→FY+2 (2027→2028); keine FY+3-Schätzung gefunden
 ASML,19.0,35.0,24.5,1-2J,"TipRanks 1J 35 · Benzinga/Cantor 1J 19 · SWS 3J 24,8 · implizit 2J ca. 24",27,2026-12-20,,,"Quellen widersprechen sich (FY28 €76,32 vs. €67,88)"
-V,13.0,13.0,,3J,Recherche Jul 2026,,2026-07-31,,,
-XOM,9.5,9.5,,3J,Recherche Jul 2026,,2026-07-31,,,EPS-Konsens-Quelle veraltet (Sep 2025)
-JNJ,2.7,2.7,,3J,Recherche Jul 2026,,2026-07-31,,,"EPS-Rate US-Seite 2,7 % vs. ca. 8,6 % Spiegelseite"
+V,13.9,14.0,,1J,"TIKR, Koyfin/Zacks via longtermpick (5J-Rate 14,0 %)",42,2026-12-21,,,FY+1→FY+2 (FY2028→FY2029)
+XOM,-17.3,-8.6,-17.3,1J,"TIKR, Seeking Alpha",28,2026-12-21,,,"Zykliker, Spitzenjahr 2026: 1J-Rate FY+1→FY+2 -17,3 %, FY0→FY+1 -8,6 bis -9,0 %; nur zur Anzeige. Quellen widersprechen sich teils (wallstsmart 2027: 10,65 statt 12,49)"
+JNJ,10.0,10.2,,1J,"Unternehmen (CFO 08.12.2026: ca. 10 % ohne Akquisitionskosten), eigene Rechnung",12,2026-12-21,,,"bereinigt; roher Konsens 21,7-22,8 % ist durch 1,43 USD Akquisitionsverwässerung 2027 verzerrt; ersetzt 2,7 (Jul 2026)"
 MA,13.7,16.3,,1-3J,"SWS 3J 13,7 · TIKR/WSZ 1J 16,1-16,3",40,2026-12-20,,,
-INTC,35.9,35.9,,3J,Recherche Jul 2026,,2026-07-31,,,Wachstum von Verlust-/Niedrigbasis
-ABBV,24.0,24.0,,3J,Recherche Jul 2026,,2026-07-31,,,Wachstum von gedrückter Post-Humira-Basis
-CSCO,11.8,11.8,,3J,Recherche Jul 2026,,2026-07-31,,,
+INTC,41.7,41.7,,2J,"TIKR (EPS 2026 1,49, 2028 2,99)",49,2026-12-21,,,"bereinigt: 2J-CAGR 2026→2028; roh 1J 64,6-67,0 % wegen Niedrigbasis; Einzelquelle"
+ABBV,8.0,8.0,,1J,"TIKR, Substack (29 Schätzungen)",29,2026-12-21,,,"bereinigt um ca. 0,46 USD Apogee-Verwässerung 2027 (eigene Rechnung); roh 11,0-11,4 %"
+CSCO,7.6,8.3,,1J,"TIKR, GNG Research",28,2026-12-21,,,FY+1→FY+2 (FY2028→FY2029)
 BAC,10.7,10.7,,3J,Recherche Jul 2026,,2026-07-31,,,EPS-Konsens-Quelle veraltet (Okt 2025)
 AMAT,19.6,29.3,,1-3J,"SWS 3J 19,6 · TIKR 1J 27,2-29,3",35,2026-12-20,,,Zykliker; Substack sieht FY28 20 % unter Konsens
-COST,8.8,8.8,,3J,Recherche Jul 2026,,2026-07-31,,,
+COST,10.1,10.1,,1J,GNG Research,34,2026-12-21,,,"nur FY0→FY+1 (FY2027→FY2028), Einzelquelle"
 CAT,16.1,20.3,,1-3J,"SWS 3J 16,1 · TIKR 1J 19,7-20,3",17,2026-12-20,,,Zykliker; Schätzungen vor Nscale-Pause
-CVX,14.1,14.1,,3J,Recherche Jul 2026,,2026-07-31,,,
+CVX,-11.1,-10.0,-11.1,1J,"GNG Research, TIKR",27,2026-12-21,,,"Zykliker, Spitzenjahr 2026: nur FY0→FY+1; Spanne 12,45-22,50 USD EPS 2027; nur zur Anzeige"
 UNH,4.4,4.4,,3J,Recherche Jul 2026,,2026-07-31,,,EPS-Konsens-Quelle veraltet (Okt 2025)
 LRCX,20.1,26.5,,1-3J,"SWS 3J 20,1 · 24/7 Wall St./Stocklytics 1J 25,5-26,5",31,2026-12-20,,,Zykliker; FY27 schon halb vorbei
 GE,9.6,9.6,,3J,Recherche Jul 2026,,2026-07-31,,,
@@ -41,7 +41,7 @@ MRK,0.7,8.3,,1J/3J,"Synthos 3J FY27→FY30 0,7 · WSZ 1J 8,3 (SWS 3J 37,1 verwor
 PM,9.6,11.3,,1-3J,"SWS 3J 11,3 · Synthos/mrtnz 1J 9,6-10,5",5,2026-12-20,,,FY2029+ nur 1 Analyst
 NVS,9.1,16.9,,1-3J,"TIKR/metirai 1J Core-EPS 9,1 · SWS 3J 16,9 (vermutlich IFRS-Basis)",4,2026-12-20,,,FY28 nur 4 Analysten; USD-Wert wechselkursabhängig
 PLTR,28.7,28.7,,3J,Recherche Jul 2026,,2026-07-31,,,
-NFLX,15.8,15.8,,3J,Recherche Jul 2026,,2026-07-31,,,
+NFLX,19.0,19.4,,1J,"TIKR, GNG Research",44,2026-12-21,,,FY+1→FY+2 (2027→2028)
 RY,7.3,10.6,,1-3J,"SWS 3J 7,3 · Yahoo 1J 10,6",12,2026-12-20,,,Bank; Gewinnbasis (bereinigt/berichtet) unbestätigt
 RTX,10.3,11.6,,1-3J,"SWS 3J 10,3 · TIKR/FMP 1J 10,8-11,6",23,2026-12-20,,,
 DELL,11.9,13.8,,1-3J,"SWS 3J 13,8 · TIKR 1J 11,9",26,2026-12-20,,,"FY28-Konsens streut stark (28,48-34,78)"
