@@ -325,6 +325,9 @@ def propose(cfg, stocks, trades, stories=None, as_of=None):
                 st = story(k)
                 (cands if st and st["status"] == "intakt" else tstory).append(s)
         elif eligible(cfg, s)[0]:
+            st = story(k)
+            if st and st["status"] in ("dubios", "gebrochen"):
+                continue                      # Story-Check hat den Kauf ausgeschlossen
             cands.append(s)
     cands.sort(key=rank_key)
     for s in sorted(tstory, key=rank_key):
@@ -404,7 +407,8 @@ def skipped_candidates(cfg, stocks, trades, stories=None, as_of=None):
     held = set(positions_from(trades))
     res = propose(cfg, stocks, trades, stories, as_of)
     bought = {p["ticker"] for p in res["proposals"] if p["action"] == "BUY"}
-    return [k for k, s in stocks.items() if k not in held and k not in bought and s.get("category") != "turnaround" and eligible(cfg, s)[0]]
+    blocked = lambda k: (story_of(stories, k, as_of or dt.date.today().isoformat(), cfg["story_max_age_days"]) or {}).get("status") in ("dubios", "gebrochen")
+    return [k for k, s in stocks.items() if k not in held and k not in bought and s.get("category") != "turnaround" and eligible(cfg, s)[0] and not blocked(k)]
 
 
 # ------------------------------------------------------------------ Ausführung

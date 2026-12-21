@@ -390,3 +390,13 @@ def test_repo_config_has_all_current_params():
     import json
     cfg = json.loads((Path(P.PDIR) / "config.json").read_text(encoding="utf-8"))
     assert set(P.PARAMS) <= set(cfg) and cfg["buy_categories"] == P.PARAMS["buy_categories"]
+
+
+def test_story_dubious_or_broken_blocks_new_buys_but_intact_and_old_do_not():
+    S = stocks(st("AAA"))
+    assert [p["ticker"] for p in props(S, stories=story("intakt")) if p["action"] == "BUY"] == ["AAA"]
+    assert [p for p in props(S, stories=story("dubios")) if p["action"] == "BUY"] == []
+    assert [p for p in props(S, stories=story("gebrochen")) if p["action"] == "BUY"] == []
+    assert [p["ticker"] for p in props(S, stories=story("dubios", date="2026-01-01")) if p["action"] == "BUY"] == ["AAA"]        # veralteter Zweifel = offen
+    assert [p for p in props(S, stories=story("gebrochen", date="2026-01-01")) if p["action"] == "BUY"] == []                    # „gebrochen“ bleibt bestehen
+    assert P.skipped_candidates(CFG, S, [], story("gebrochen"), "2026-12-20") == []
