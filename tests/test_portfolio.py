@@ -399,5 +399,5 @@ def test_only_broken_story_blocks_buys_dubious_is_review_only():
     assert buys(stories=story("dubios")) == ["AAA"]                                    # dubios sperrt nicht
     assert buys(stories=story("gebrochen")) == []
     assert buys(stories=story("gebrochen", date="2026-01-01")) == []                   # „gebrochen“ bleibt bestehen
-    assert P.skipped_candidates(CFG, S, [], story("dubios"), "2026-12-20") == ["AAA"]
+    assert P.skipped_candidates(CFG, S, [], story("dubios"), "2026-12-20") == []                 # wird gekauft, also nicht „übersprungen“
     assert P.skipped_candidates(CFG, S, [], story("gebrochen"), "2026-12-20") == []
