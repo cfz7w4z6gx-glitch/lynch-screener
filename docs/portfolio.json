@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-20",
+ "as_of": "2026-12-21",
  "params": {
   "start_cash": 30000.0,
   "currency": "USD",
@@ -82,9 +82,9 @@
    "quality": "B",
    "peg": 0.8086373877992515,
    "growth": 29.908938623060767,
-   "story_check": "offen",
-   "story_status": "offen",
-   "story_note": "",
+   "story_check": "intakt: Intakt: Q3 AWS +39 % (Backlog 578 Mrd.), operative Marge 13,9 % Rekord; Hauptrisiko: Capex ca. 220 Mrd. 2026 und Free Cashflow TTM −42,4 Mrd. USD, Q3-EPS unter Konsens. Quellen: Constellation Research 29.10.2026, aiweekly.co, unite.ai",
+   "story_status": "intakt",
+   "story_note": "Intakt: Q3 AWS +39 % (Backlog 578 Mrd.), operative Marge 13,9 % Rekord; Hauptrisiko: Capex ca. 220 Mrd. 2026 und Free Cashflow TTM −42,4 Mrd. USD, Q3-EPS unter Konsens. Quellen: Constellation Research 29.10.2026, aiweekly.co, unite.ai",
    "flags": [
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
@@ -111,9 +111,9 @@
    "quality": "B",
    "peg": 0.34581156037991867,
    "growth": 36.849999999999994,
-   "story_check": "offen",
-   "story_status": "offen",
-   "story_note": "",
+   "story_check": "intakt: Intakt: Q4 FY26 Umsatz 35,4 Mrd. +97 %, KI-Chips 22,3 Mrd. +245 %, FY27-KI-Umsatzziel auf 125 Mrd. angehoben, Q1-Guide 38,7 Mrd.; Hauptrisiko: Kundenkonzentration bei Hyperscaler-XPUs. Quellen: Broadcom Release 09.12.2026, GuruFocus, stockanalysis.com",
+   "story_status": "intakt",
+   "story_note": "Intakt: Q4 FY26 Umsatz 35,4 Mrd. +97 %, KI-Chips 22,3 Mrd. +245 %, FY27-KI-Umsatzziel auf 125 Mrd. angehoben, Q1-Guide 38,7 Mrd.; Hauptrisiko: Kundenkonzentration bei Hyperscaler-XPUs. Quellen: Broadcom Release 09.12.2026, GuruFocus, stockanalysis.com",
    "flags": [
     "1J FY27→FY28 +55 %; Management: >$30 EPS FY28; Bandbreite = Definitionsunterschied (3J inkl. lfd. GJ vs. 2J ab FY27)",
     "Trailing-KGV 42 vs. Forward 13: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
@@ -140,9 +140,9 @@
    "quality": "A",
    "peg": 0.7892367315175097,
    "growth": 12.850000000000001,
-   "story_check": "offen",
-   "story_status": "offen",
-   "story_note": "",
+   "story_check": "intakt: Intakt: Q3 FY27 Umsatz 54,9 Mrd. +103 %, Non-GAAP-EPS 9,45, FY27-Umsatzziel auf 202 Mrd. angehoben, KI-Backlog 132,3 Mrd.; Hauptrisiko: margenarmes KI-Servergeschäft und Komponentenknappheit. Quellen: Dell 8-K 24.11.2026, Futurum, Zacks",
+   "story_status": "intakt",
+   "story_note": "Intakt: Q3 FY27 Umsatz 54,9 Mrd. +103 %, Non-GAAP-EPS 9,45, FY27-Umsatzziel auf 202 Mrd. angehoben, KI-Backlog 132,3 Mrd.; Hauptrisiko: margenarmes KI-Servergeschäft und Komponentenknappheit. Quellen: Dell 8-K 24.11.2026, Futurum, Zacks",
    "flags": [
     "FY28-Konsens streut stark (28,48-34,78)"
    ]
@@ -166,9 +166,9 @@
    "quality": "B",
    "peg": 0.8552998001836936,
    "growth": 19.14577788569931,
-   "story_check": "offen",
-   "story_status": "offen",
-   "story_note": "",
+   "story_check": "dubios: Dubios (geringe Überzeugung): Werbesäule gekürzt (2026-Ziel 3,0 auf 2,7 Mrd. USD), Q4-EPS-Guide 0,67 unter Konsens 0,73, Abo-Zahlen entfallen; Umsatz +12 % und Marge 34,6 % weiter intakt, Screener rechnet mit 19 % EPS-Wachstum. Quellen: Zacks 21.10.2026, 24/7 Wall St 20.10.2026, Morningstar",
+   "story_status": "dubios",
+   "story_note": "Dubios (geringe Überzeugung): Werbesäule gekürzt (2026-Ziel 3,0 auf 2,7 Mrd. USD), Q4-EPS-Guide 0,67 unter Konsens 0,73, Abo-Zahlen entfallen; Umsatz +12 % und Marge 34,6 % weiter intakt, Screener rechnet mit 19 % EPS-Wachstum. Quellen: Zacks 21.10.2026, 24/7 Wall St 20.10.2026, Morningstar",
    "flags": [
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Kategorie unsicher: Stalwart bis Fast Grower je nach Quelle"
@@ -193,9 +193,9 @@
    "quality": "B",
    "peg": 0.2740201836675442,
    "growth": 31.004099356080616,
-   "story_check": "offen",
-   "story_status": "offen",
-   "story_note": "",
+   "story_check": "intakt: Intakt: Huang wurde am 23.11.2026 einstimmig als CEO wieder eingesetzt (Kress zurück als CFO); interne Untersuchung läuft weiter (Governance-Risiko). Geschäft: Q3 FY27 Umsatz 115,8 Mrd. USD +103 %, FY28-Wachstumsprognose angehoben, Bruttomarge-Guide Q4 71–72 % (Speicherkosten). Quellen: NVIDIA 8-K 23.11.2026, ITV 23.11.2026, Benzinga 17.11.2026",
+   "story_status": "intakt",
+   "story_note": "Intakt: Huang wurde am 23.11.2026 einstimmig als CEO wieder eingesetzt (Kress zurück als CFO); interne Untersuchung läuft weiter (Governance-Risiko). Geschäft: Q3 FY27 Umsatz 115,8 Mrd. USD +103 %, FY28-Wachstumsprognose angehoben, Bruttomarge-Guide Q4 71–72 % (Speicherkosten). Quellen: NVIDIA 8-K 23.11.2026, ITV 23.11.2026, Benzinga 17.11.2026",
    "flags": [
     "Keine 3J-Rate verfügbar: 2J-CAGR FY27e-FY28e (ca. 64 %)",
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
@@ -222,9 +222,9 @@
    "quality": "B",
    "peg": 0.3457543302180685,
    "growth": 32.1,
-   "story_check": "offen",
-   "story_status": "offen",
-   "story_note": "",
+   "story_check": "dubios: Dubios: These hängt an der Finanzierung des Capex (90–95 Mrd. USD): Free Cashflow tief negativ, 20 Mrd. USD Aktien-/Anleiheemission, GAAP-EPS 1,58 nach 2,10, RPO 664 auf 638 Mrd. (laut Firma durch Ersatzverträge ausgeglichen, nicht gegengeprüft). Wachstum intakt: Umsatz +38 %, OCI +146 %. Quellen: stockanalysis.com 15.12.2026, Benzinga 14.12.2026",
+   "story_status": "dubios",
+   "story_note": "Dubios: These hängt an der Finanzierung des Capex (90–95 Mrd. USD): Free Cashflow tief negativ, 20 Mrd. USD Aktien-/Anleiheemission, GAAP-EPS 1,58 nach 2,10, RPO 664 auf 638 Mrd. (laut Firma durch Ersatzverträge ausgeglichen, nicht gegengeprüft). Wachstum intakt: Umsatz +38 %, OCI +146 %. Quellen: stockanalysis.com 15.12.2026, Benzinga 14.12.2026",
    "flags": [
     "Reihe folgt Managementziel $21 EPS FY2030; FCF negativ",
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
@@ -260,6 +260,21 @@
  "proposals": [
   {
    "action": "REVIEW",
+   "ticker": "NFLX",
+   "name": "Netflix",
+   "shares": 0,
+   "price": 61.53,
+   "value": 0.0,
+   "rule": "R4",
+   "reason": "Story-Check „dubios“: Dubios (geringe Überzeugung): Werbesäule gekürzt (2026-Ziel 3,0 auf 2,7 Mrd. USD), Q4-EPS-Guide 0,67 unter Konsens 0,73, Abo-Zahlen entfallen; Umsatz +12 % und Marge 34,6 % weiter intakt, Screener rechnet mit 19 % EPS-Wachstum. Quellen: Zacks 21.10.2026, 24/7 Wall St 20.10.2026, Morningstar",
+   "category": "fast_grower",
+   "row_label": "Günstig",
+   "peg": 0.8552998001836936,
+   "growth": 19.14577788569931,
+   "sector": "Communication Services"
+  },
+  {
+   "action": "REVIEW",
    "ticker": "NVDA",
    "name": "NVIDIA",
    "shares": 0,
@@ -280,6 +295,21 @@
    "shares": 0,
    "price": 120.46,
    "value": 0.0,
+   "rule": "R4",
+   "reason": "Story-Check „dubios“: Dubios: These hängt an der Finanzierung des Capex (90–95 Mrd. USD): Free Cashflow tief negativ, 20 Mrd. USD Aktien-/Anleiheemission, GAAP-EPS 1,58 nach 2,10, RPO 664 auf 638 Mrd. (laut Firma durch Ersatzverträge ausgeglichen, nicht gegengeprüft). Wachstum intakt: Umsatz +38 %, OCI +146 %. Quellen: stockanalysis.com 15.12.2026, Benzinga 14.12.2026",
+   "category": "fast_grower",
+   "row_label": "Sehr günstig",
+   "peg": 0.3457543302180685,
+   "growth": 32.1,
+   "sector": "Technology"
+  },
+  {
+   "action": "REVIEW",
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "shares": 0,
+   "price": 120.46,
+   "value": 0.0,
    "rule": "R5",
    "reason": "Bruttomarge -4.7 PP: Wettbewerb prüfen",
    "category": "fast_grower",
@@ -289,34 +319,19 @@
    "sector": "Technology"
   },
   {
-   "action": "STORY",
+   "action": "BUY",
    "ticker": "UNH",
    "name": "UnitedHealth",
-   "shares": 0,
+   "shares": 4,
    "price": 347.28,
-   "value": 0.0,
-   "rule": "B2",
-   "reason": "Turnaround-Kandidat (EV/FCF 13.8): Story-Check nötig (Plan, Überleben, Bilanz), dann ‚story UNH intakt …‘",
+   "value": 1389.12,
+   "rule": "B1",
+   "reason": "Turnaround, Sehr günstig (EV/FCF 13.8), Wachstum 15.0 % (12–18), 3✓ 3✗, Daten B",
    "category": "turnaround",
    "row_label": "Sehr günstig",
-   "peg": 0.9798350932730356,
+   "peg": 0.9798280880757347,
    "growth": 14.988871189478314,
    "sector": "Healthcare"
-  },
-  {
-   "action": "BUY",
-   "ticker": "AFYA",
-   "name": "Afya Limited",
-   "shares": 213,
-   "price": 11.72,
-   "value": 2496.36,
-   "rule": "B1",
-   "reason": "Stalwart, Sehr günstig (PEG 0.33), Wachstum 17.8 % (10–26), 8✓ 1✗, Daten B",
-   "category": "stalwart",
-   "row_label": "Sehr günstig",
-   "peg": 0.3319371457913314,
-   "growth": 17.78605249474366,
-   "sector": "Consumer Defensive"
   }
  ],
  "skipped_candidates": [
@@ -329,6 +344,17 @@
  "nav": [
   {
    "date": "2026-12-20",
+   "nav": 30000.0,
+   "cash": 15523.39,
+   "invested": 14476.61,
+   "n_positions": 6.0,
+   "bench_price": 727.39,
+   "port_idx": 100.0,
+   "bench_idx": 100.0,
+   "drawdown_pct": 0.0
+  },
+  {
+   "date": "2026-12-21",
    "nav": 30000.0,
    "cash": 15523.39,
    "invested": 14476.61,
@@ -352,7 +378,7 @@
    "row_label": "Günstig",
    "peg": "0.855",
    "growth": "19.15",
-   "story_check": "offen",
+   "story_check": "dubios: Dubios (geringe Überzeugung): Werbesäule gekürzt (2026-Ziel 3,0 auf 2,7 Mrd. USD), Q4-EPS-Guide 0,67 unter Konsens 0,73, Abo-Zahlen entfallen; Umsatz +12 % und Marge 34,6 % weiter intakt, Screener rechnet mit 19 % EPS-Wachstum. Quellen: Zacks 21.10.2026, 24/7 Wall St 20.10.2026, Morningstar",
    "note": "Startaufbau nach Regelwerk v1, Daten 2026-12-20"
   },
   {
@@ -367,7 +393,7 @@
    "row_label": "Günstig",
    "peg": "0.809",
    "growth": "29.91",
-   "story_check": "offen",
+   "story_check": "intakt: Intakt: Q3 AWS +39 % (Backlog 578 Mrd.), operative Marge 13,9 % Rekord; Hauptrisiko: Capex ca. 220 Mrd. 2026 und Free Cashflow TTM −42,4 Mrd. USD, Q3-EPS unter Konsens. Quellen: Constellation Research 29.10.2026, aiweekly.co, unite.ai",
    "note": "Startaufbau nach Regelwerk v1, Daten 2026-12-20"
   },
   {
@@ -382,7 +408,7 @@
    "row_label": "Günstig",
    "peg": "0.789",
    "growth": "12.85",
-   "story_check": "offen",
+   "story_check": "intakt: Intakt: Q3 FY27 Umsatz 54,9 Mrd. +103 %, Non-GAAP-EPS 9,45, FY27-Umsatzziel auf 202 Mrd. angehoben, KI-Backlog 132,3 Mrd.; Hauptrisiko: margenarmes KI-Servergeschäft und Komponentenknappheit. Quellen: Dell 8-K 24.11.2026, Futurum, Zacks",
    "note": "Startaufbau nach Regelwerk v1, Daten 2026-12-20"
   },
   {
@@ -397,7 +423,7 @@
    "row_label": "Sehr günstig",
    "peg": "0.346",
    "growth": "32.1",
-   "story_check": "offen",
+   "story_check": "dubios: Dubios: These hängt an der Finanzierung des Capex (90–95 Mrd. USD): Free Cashflow tief negativ, 20 Mrd. USD Aktien-/Anleiheemission, GAAP-EPS 1,58 nach 2,10, RPO 664 auf 638 Mrd. (laut Firma durch Ersatzverträge ausgeglichen, nicht gegengeprüft). Wachstum intakt: Umsatz +38 %, OCI +146 %. Quellen: stockanalysis.com 15.12.2026, Benzinga 14.12.2026",
    "note": "Startaufbau nach Regelwerk v1, Daten 2026-12-20"
   },
   {
@@ -412,7 +438,7 @@
    "row_label": "Sehr günstig",
    "peg": "0.346",
    "growth": "36.85",
-   "story_check": "offen",
+   "story_check": "intakt: Intakt: Q4 FY26 Umsatz 35,4 Mrd. +97 %, KI-Chips 22,3 Mrd. +245 %, FY27-KI-Umsatzziel auf 125 Mrd. angehoben, Q1-Guide 38,7 Mrd.; Hauptrisiko: Kundenkonzentration bei Hyperscaler-XPUs. Quellen: Broadcom Release 09.12.2026, GuruFocus, stockanalysis.com",
    "note": "Startaufbau nach Regelwerk v1, Daten 2026-12-20"
   },
   {
@@ -427,7 +453,7 @@
    "row_label": "Sehr günstig",
    "peg": "0.274",
    "growth": "31.0",
-   "story_check": "offen",
+   "story_check": "intakt: Intakt: Huang wurde am 23.11.2026 einstimmig als CEO wieder eingesetzt (Kress zurück als CFO); interne Untersuchung läuft weiter (Governance-Risiko). Geschäft: Q3 FY27 Umsatz 115,8 Mrd. USD +103 %, FY28-Wachstumsprognose angehoben, Bruttomarge-Guide Q4 71–72 % (Speicherkosten). Quellen: NVIDIA 8-K 23.11.2026, ITV 23.11.2026, Benzinga 17.11.2026",
    "note": "Startaufbau nach Regelwerk v1, Daten 2026-12-20"
   }
  ]
