@@ -392,11 +392,12 @@ def test_repo_config_has_all_current_params():
     assert set(P.PARAMS) <= set(cfg) and cfg["buy_categories"] == P.PARAMS["buy_categories"]
 
 
-def test_story_dubious_or_broken_blocks_new_buys_but_intact_and_old_do_not():
+def test_only_broken_story_blocks_buys_dubious_is_review_only():
     S = stocks(st("AAA"))
-    assert [p["ticker"] for p in props(S, stories=story("intakt")) if p["action"] == "BUY"] == ["AAA"]
-    assert [p for p in props(S, stories=story("dubios")) if p["action"] == "BUY"] == []
-    assert [p for p in props(S, stories=story("gebrochen")) if p["action"] == "BUY"] == []
-    assert [p["ticker"] for p in props(S, stories=story("dubios", date="2026-01-01")) if p["action"] == "BUY"] == ["AAA"]        # veralteter Zweifel = offen
-    assert [p for p in props(S, stories=story("gebrochen", date="2026-01-01")) if p["action"] == "BUY"] == []                    # „gebrochen“ bleibt bestehen
+    buys = lambda **kw: [p["ticker"] for p in props(S, **kw) if p["action"] == "BUY"]
+    assert buys(stories=story("intakt")) == ["AAA"]
+    assert buys(stories=story("dubios")) == ["AAA"]                                    # dubios sperrt nicht
+    assert buys(stories=story("gebrochen")) == []
+    assert buys(stories=story("gebrochen", date="2026-01-01")) == []                   # „gebrochen“ bleibt bestehen
+    assert P.skipped_candidates(CFG, S, [], story("dubios"), "2026-12-20") == ["AAA"]
     assert P.skipped_candidates(CFG, S, [], story("gebrochen"), "2026-12-20") == []

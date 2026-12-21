@@ -109,6 +109,8 @@ Start 20.12.2026, 30.000 USD, Benchmark SPY (S&P 500), nur Long, ganze Stücke, 
 - **Alle:** S2 ≥ 5 verfehlte Tests · S3 Kategoriewechsel mit Bewertung ab „Fair“ · S5 Story-Status „gebrochen“ (Memo: bei geänderten Fundamentaldaten Fehler verkaufen).
 - **Prüfungen (`REVIEW`):** fehlende Daten (R1), nicht bewertbar (R2), Datenqualität C (R3), Story „dubios“ (R4), Fast Grower mit Bruttomarge −3 PP oder schlechter (R5), Turnaround über +100 % (R6). Kürzung auf 10 % bei Gewicht > 12 %. Kein Stoppkurs; Drawdown ab −20 % löst nur einen Alarm aus.
 
+**Story-Status (feste Definitionen):** `intakt` = der Kaufgrund gilt unverändert, Risiken stehen nur als Notiz. `dubios` = eine konkrete, messbare Säule der These ist belegbar geschwächt (z. B. Prognosesenkung, fehlende Finanzierung); das löst nur einen Review-Punkt (R4) und bei Fast Growern ab +50 % den Verkauf (S6) aus, sperrt aber keinen Kauf. `gebrochen` = die These ist widerlegt; das löst Verkauf (S5) und Kaufsperre aus. Governance- oder Personalrisiken allein sind kein „dubios“.
+
 **Story-Check je Kategorie** (Review, Websuche, Ergebnis in `data/portfolio/stories.csv` mit Status `intakt / dubios / gebrochen / offen` und Quelle):
 - *Fast Grower:* Wachstumsspielraum (Marktsättigung, Marktanteil), Same-Store-Sales/Neuaufträge, Verwässerung durch Übernahmen, Abgang von Führungskräften, Marktstimmung (Analysten, Institutionelle, Presse).
 - *Stalwart:* neue Produkte der letzten 2 Jahre, Division über 25 % des Umsatzes konjunkturabhängig, Gewinnwachstum nur durch Kostensenkung, Insiderkäufe im letzten Jahr.
