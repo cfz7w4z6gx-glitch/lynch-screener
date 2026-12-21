@@ -50,20 +50,48 @@
   "bench_start_price": 716.97
  },
  "summary": {
-  "nav": 29948.760000000002,
-  "cash": 16285.100000000002,
-  "cash_pct": 54.376541800061176,
-  "invested_pct": 45.623458199938824,
-  "return_pct": -0.17079999999999984,
+  "nav": 29974.600000000002,
+  "cash": 14259.580000000002,
+  "cash_pct": 47.57221113876415,
+  "invested_pct": 52.42778886123585,
+  "return_pct": -0.08466666666664935,
   "bench_return_pct": 1.453000000000003,
-  "excess_pct": -1.6238000000000028,
+  "excess_pct": -1.5376666666666523,
   "drawdown_pct": 0.0,
-  "n_positions": 6,
+  "n_positions": 7,
   "drawdown_alarm": false,
   "target_weight_pct": 8.333333333333334,
-  "n_candidates": 3
+  "n_candidates": 4
  },
  "positions": [
+  {
+   "ticker": "AMD",
+   "name": "AMD",
+   "sector": "Technology",
+   "shares": 4,
+   "avg_cost": 506.38,
+   "price": 512.84,
+   "value": 2051.36,
+   "weight_pct": 6.843660966284788,
+   "pnl_pct": 1.2757217899601159,
+   "pnl_usd": 25.840000000000146,
+   "buy_date": "2026-12-21",
+   "category_buy": "fast_grower",
+   "category_now": "Fast Grower",
+   "row_now": "Günstig",
+   "range_now": "Günstig",
+   "quality": "A",
+   "peg": 0.7040893646205502,
+   "growth": 41.37040191723105,
+   "story_check": "intakt: Intakt: Q3 2026 Umsatz 13,4 Mrd. USD (+45 %), Data Center 8,5 Mrd. (+97 %), Non-GAAP-EPS 2,09 (+74 %), Q4-Guide ca. 17 Mrd. über Erwartung 16,3 Mrd. Risiken: Client/Gaming −8 %, Q4-Bruttomarge 55 % leicht unter Erwartung, hohes Wachstum (>25 %) Playbook-Warnzone. Quellen: Constellation Research 03.11.2026, 24/7 Wall St 03.11.2026, Guru3D",
+   "story_status": "intakt",
+   "story_note": "Intakt: Q3 2026 Umsatz 13,4 Mrd. USD (+45 %), Data Center 8,5 Mrd. (+97 %), Non-GAAP-EPS 2,09 (+74 %), Q4-Guide ca. 17 Mrd. über Erwartung 16,3 Mrd. Risiken: Client/Gaming −8 %, Q4-Bruttomarge 55 % leicht unter Erwartung, hohes Wachstum (>25 %) Playbook-Warnzone. Quellen: Constellation Research 03.11.2026, 24/7 Wall St 03.11.2026, Guru3D",
+   "flags": [
+    "FY+1→FY+2 (2027→2028); keine FY+3-Schätzung gefunden",
+    "Trailing-KGV 110 vs. Forward 29: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
+    "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer"
+   ]
+  },
   {
    "ticker": "AVGO",
    "name": "Broadcom",
@@ -72,7 +100,7 @@
    "avg_cost": 393.8,
    "price": 391.05,
    "value": 2346.3,
-   "weight_pct": 7.834381122958012,
+   "weight_pct": 7.827627391191208,
    "pnl_pct": -0.6983240223463638,
    "pnl_usd": -16.5,
    "buy_date": "2026-12-21",
@@ -101,7 +129,7 @@
    "avg_cost": 344.39,
    "price": 354.25,
    "value": 2479.75,
-   "weight_pct": 8.279975531541204,
+   "weight_pct": 8.272837669226611,
    "pnl_pct": 2.8630331891170036,
    "pnl_usd": 69.01999999999998,
    "buy_date": "2026-12-21",
@@ -127,7 +155,7 @@
    "avg_cost": 12.99,
    "price": 12.855,
    "value": 2493.87,
-   "weight_pct": 8.32712272561535,
+   "weight_pct": 8.319944219439124,
    "pnl_pct": -1.0392609699769073,
    "pnl_usd": -26.190000000000055,
    "buy_date": "2026-12-21",
@@ -154,7 +182,7 @@
    "avg_cost": 45.47,
    "price": 45.2,
    "value": 2486.0,
-   "weight_pct": 8.300844509088188,
+   "weight_pct": 8.293688656395748,
    "pnl_pct": -0.593798108643051,
    "pnl_usd": -14.849999999999909,
    "buy_date": "2026-12-21",
@@ -183,7 +211,7 @@
    "avg_cost": 349.24,
    "price": 347.28,
    "value": 1389.12,
-   "weight_pct": 4.638322254410532,
+   "weight_pct": 4.634323727422551,
    "pnl_pct": -0.5612186462031987,
    "pnl_usd": -7.8400000000001455,
    "buy_date": "2026-12-21",
@@ -211,7 +239,7 @@
    "avg_cost": 51.5,
    "price": 50.38,
    "value": 2468.6200000000003,
-   "weight_pct": 8.242812056325539,
+   "weight_pct": 8.235706231275815,
    "pnl_pct": -2.1747572815533966,
    "pnl_usd": -54.879999999999654,
    "buy_date": "2026-12-21",
@@ -235,33 +263,33 @@
  "sectors": [
   {
    "sector": "Technology",
-   "weight_pct": 24.44147938011457
+   "weight_pct": 31.264070246141728
   },
   {
    "sector": "Consumer Defensive",
-   "weight_pct": 8.300844509088188
+   "weight_pct": 8.293688656395748
   },
   {
    "sector": "Energy",
-   "weight_pct": 8.242812056325539
+   "weight_pct": 8.235706231275815
   },
   {
    "sector": "Healthcare",
-   "weight_pct": 4.638322254410532
+   "weight_pct": 4.634323727422551
   }
  ],
  "categories": [
   {
    "category": "Fast Grower",
-   "weight_pct": 32.70516041398709
+   "weight_pct": 39.52062746458668
   },
   {
    "category": "Stalwart",
-   "weight_pct": 8.279975531541204
+   "weight_pct": 8.272837669226611
   },
   {
    "category": "Turnaround",
-   "weight_pct": 4.638322254410532
+   "weight_pct": 4.634323727422551
   }
  ],
  "proposals": [
@@ -282,30 +310,32 @@
   }
  ],
  "skipped_candidates": [
+  "GOOGL",
   "MSFT",
+  "TSM",
   "NFLX"
  ],
  "nav": [
   {
    "date": "2026-12-21",
-   "nav": 29948.76,
-   "cash": 16285.1,
-   "invested": 13663.66,
-   "n_positions": 6.0,
+   "nav": 29974.6,
+   "cash": 14259.58,
+   "invested": 15715.02,
+   "n_positions": 7.0,
    "bench_price": 727.39,
-   "port_idx": 99.829,
+   "port_idx": 99.915,
    "bench_idx": 101.453,
    "drawdown_pct": 0.0
   }
  ],
- "pending_orders": [
+ "pending_orders": [],
+ "trades": [
   {
-   "order_date": "2026-12-21",
-   "data_ts": "2026-12-21T13:07:13+00:00",
+   "date": "2026-12-21",
    "ticker": "AMD",
    "action": "BUY",
    "shares": 4,
-   "decision_price": 512.84,
+   "price": 506.38,
    "reason": "Fast Grower, Günstig (PEG 0.76), Wachstum 38.2 % (31–46), 7✓ 3✗, Daten B",
    "rule": "B1",
    "category": "fast_grower",
@@ -313,13 +343,8 @@
    "peg": "0.762",
    "growth": "38.24",
    "story_check": "intakt: Intakt: Q3 2026 Umsatz 13,4 Mrd. USD (+45 %), Data Center 8,5 Mrd. (+97 %), Non-GAAP-EPS 2,09 (+74 %), Q4-Guide ca. 17 Mrd. über Erwartung 16,3 Mrd. Risiken: Client/Gaming −8 %, Q4-Bruttomarge 55 % leicht unter Erwartung, hohes Wachstum (>25 %) Playbook-Warnzone. Quellen: Constellation Research 03.11.2026, 24/7 Wall St 03.11.2026, Guru3D",
-   "note": "Neustart 21.12.2026, Ausführung zum Eröffnungskurs",
-   "status": "pending",
-   "fill_date": "",
-   "fill_price": ""
-  }
- ],
- "trades": [
+   "note": "Neustart 21.12.2026, Ausführung zum Eröffnungskurs | Eröffnungskurs 2026-12-21 506.38 (Entscheidungskurs 512.84, -1.3 %)"
+  },
   {
    "date": "2026-12-21",
    "ticker": "DELL",
