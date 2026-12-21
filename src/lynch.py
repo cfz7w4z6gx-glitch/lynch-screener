@@ -503,7 +503,7 @@ def build(raw=None, tickers=None, overrides=None, ref=None):
         if r.get("sector") in med:
             r = dict(r, peer_pe=med[r["sector"]][0], peer_n=med[r["sector"]][1])
         out.append(evaluate(m["ticker"], m, r, ref))
-    return {"as_of": raw.get("as_of"), "missing": missing, "errors": raw.get("errors", {}), "warnings": warnings_for(out), "stocks": out}
+    return {"as_of": raw.get("as_of"), "generated_utc": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "missing": missing, "errors": raw.get("errors", {}), "warnings": warnings_for(out), "stocks": out}
 
 
 def write_history(res, path=None):

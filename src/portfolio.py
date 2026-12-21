@@ -3,20 +3,25 @@
 Aufteilung der Arbeit:
 - `mark`    läuft täglich in der GitHub Action: bewertet das Depot, schreibt NAV, Benchmark, Vorschläge. Handelt NIE.
 - `propose` berechnet die regelbasierten Vorschläge (Käufe, Verkäufe, Kürzungen, Prüfungen).
-- `apply`   führt ausgewählte Vorschläge im Ledger aus (data/portfolio/trades.csv). Das macht die monatliche Review (Claude),
+- `order`   legt ausgewählte Vorschläge als offene Orders an (data/portfolio/orders.csv). Das macht die monatliche Review (Claude),
             nachdem die Story der Kandidaten qualitativ geprüft wurde.
+- `fill`    bucht offene Orders zum ERÖFFNUNGSKURS der ersten US-Börsensitzung, die nach dem Zeitstempel der Daten beginnt
+            (läuft in der GitHub Action, holt den Open per yfinance). Ergebnis: data/portfolio/trades.csv.
+- `apply`   bucht Vorschläge sofort zum Datenlauf-Kurs (nur für Tests/Notfälle; die Review nutzt `order`).
 - `init`    legt Konfiguration und Ledger an.
 
-Ausführung: zum Kurs des letzten Datenlaufs (Vortagesschluss), ganze Stücke, keine Gebühren, kein Slippage, nur Long, kein Hebel.
+Ausführung: Eröffnungskurs der ersten Börsensitzung nach den Entscheidungsdaten, ganze Stücke, keine Gebühren, kein Slippage, nur Long, kein Hebel.
 Alle Regeln stehen in PARAMS und in data/portfolio/config.json (dort änderbar, ohne Code).
 """
 import argparse, csv, datetime as dt, json, math
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 PDIR = ROOT / "data" / "portfolio"
 VAL_LABEL = ["Sehr günstig", "Günstig", "Fair", "Teuer", "Sehr teuer", "Nicht bewertbar"]
 TRADE_COLS = ["date", "ticker", "action", "shares", "price", "reason", "rule", "category", "row_label", "peg", "growth", "story_check", "note"]
+ORDER_COLS = ["order_date", "data_ts", "ticker", "action", "shares", "decision_price", "reason", "rule", "category", "row_label", "peg", "growth", "story_check", "note", "status", "fill_date", "fill_price"]
 NAV_COLS = ["date", "nav", "cash", "invested", "n_positions", "bench_price", "port_idx", "bench_idx", "drawdown_pct"]
 
 PARAMS = {
@@ -122,6 +127,121 @@ def cash_from(cfg, trades):
 def price_of(stocks, ticker, fallback):
     s = stocks.get(ticker)
     return s["price"] if s and ok(s.get("price")) else fallback
+
+
+# ------------------------------------------------------------------ Orders (Ausführung zum Eröffnungskurs)
+NY = ZoneInfo("America/New_York")
+
+
+def session_open_utc(day):
+    """Beginn der US-Börsensitzung (9:30 Uhr New York) am Kalendertag `day` als UTC-Zeitpunkt."""
+    return dt.datetime.combine(day, dt.time(9, 30), tzinfo=NY).astimezone(dt.timezone.utc)
+
+
+def parse_ts(ts):
+    t = dt.datetime.fromisoformat(str(ts).replace("Z", "+00:00"))
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+
+
+def fill_day(data_ts, bar_days):
+    """Erster Handelstag aus bar_days (sortierte Kalendertage mit Kursbalken), dessen Eröffnung NACH dem Daten-Zeitstempel liegt."""
+    ts = parse_ts(data_ts)
+    for d in bar_days:
+        if session_open_utc(d) > ts:
+            return d
+    return None
+
+
+def read_orders(pdir=None):
+    p = Path(pdir or PDIR) / "orders.csv"
+    if not p.exists():
+        return []
+    rows = []
+    for r in csv.DictReader(open(p, encoding="utf-8")):
+        r["shares"] = int(float(r["shares"]))
+        r["decision_price"] = float(r["decision_price"])
+        rows.append(r)
+    return rows
+
+
+def write_orders(rows, pdir=None):
+    pdir = Path(pdir or PDIR)
+    pdir.mkdir(parents=True, exist_ok=True)
+    with open(pdir / "orders.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=ORDER_COLS, extrasaction="ignore")
+        w.writeheader()
+        w.writerows(rows)
+
+
+def pending_as_trades(orders):
+    """Offene Orders als Pseudo-Trades zum Entscheidungskurs: reserviert Cash und Bestände, damit nichts doppelt bestellt wird."""
+    return [{"date": o["order_date"], "ticker": o["ticker"], "action": o["action"], "shares": o["shares"], "price": o["decision_price"],
+             "reason": o["reason"], "rule": o["rule"], "category": o["category"], "row_label": o["row_label"], "peg": o["peg"],
+             "growth": o["growth"], "story_check": o["story_check"], "note": o["note"]} for o in orders if o["status"] == "pending"]
+
+
+def create_orders(cfg, stocks, trades, orders, proposals, tickers, order_date, data_ts, note="", story="offen"):
+    """Legt die gewählten Vorschläge als offene Orders an. `proposals` müssen mit trades + offenen Orders berechnet sein."""
+    eff = list(trades) + pending_as_trades(orders)
+    new = apply_trades(cfg, stocks, eff, proposals, tickers, order_date, note, story)[len(eff):]
+    out = list(orders)
+    for t in new:
+        out.append({"order_date": order_date, "data_ts": parse_ts(data_ts).isoformat(), "ticker": t["ticker"], "action": t["action"],
+                    "shares": t["shares"], "decision_price": t["price"], "reason": t["reason"], "rule": t["rule"], "category": t["category"],
+                    "row_label": t["row_label"], "peg": t["peg"], "growth": t["growth"], "story_check": t["story_check"], "note": t["note"],
+                    "status": "pending", "fill_date": "", "fill_price": ""})
+    return out
+
+
+def fill_orders(cfg, trades, orders, get_bars):
+    """Bucht offene Orders. get_bars(ticker) -> {Kalendertag(date): Eröffnungskurs} der bisher vorhandenen Handelstage.
+    Rückgabe: (trades, orders, Meldungen). Eine Order bleibt offen, solange die Sitzung nach dem Daten-Zeitstempel noch keinen Kurs hat."""
+    trades = list(trades)
+    orders = [dict(o) for o in orders]
+    msgs = []
+    for o in sorted([o for o in orders if o["status"] == "pending"], key=lambda o: (o["order_date"], o["action"] != "SELL")):
+        bars = get_bars(o["ticker"]) or {}
+        day = fill_day(o["data_ts"], sorted(bars))
+        if day is None or not ok(bars.get(day)):
+            continue
+        price = round(float(bars[day]), 2)
+        shares = o["shares"]
+        if o["action"] == "BUY":
+            cash = cash_from(cfg, trades)
+            while shares > 0 and shares * price > cash + 1e-9:
+                shares -= 1
+        else:
+            held = positions_from(trades).get(o["ticker"], {}).get("shares", 0)
+            shares = min(shares, held)
+        dev = (price / o["decision_price"] - 1) * 100
+        if shares <= 0:
+            o.update(status="cancelled", fill_date=day.isoformat(), fill_price=price)
+            msgs.append(f"{o['ticker']}: Order gestrichen (kein Cash bzw. kein Bestand bei Open {price})")
+            continue
+        extra = f"Eröffnungskurs {day.isoformat()} {price:.2f} (Entscheidungskurs {o['decision_price']:.2f}, {dev:+.1f} %)"
+        if shares != o["shares"]:
+            extra += f"; Stückzahl {o['shares']} auf {shares} gekürzt (Cash)"
+        trades.append({"date": day.isoformat(), "ticker": o["ticker"], "action": o["action"], "shares": shares, "price": price,
+                       "reason": o["reason"], "rule": o["rule"], "category": o["category"], "row_label": o["row_label"], "peg": o["peg"],
+                       "growth": o["growth"], "story_check": o["story_check"], "note": (o["note"] + " | " if o["note"] else "") + extra})
+        o.update(status="filled", fill_date=day.isoformat(), fill_price=price)
+        msgs.append(f"{o['action']} {o['ticker']} {shares} × {price:.2f} ({dev:+.1f} % ggü. Entscheidungskurs)")
+    positions_from(trades)
+    return trades, orders, msgs
+
+
+def yf_open_bars(tickers, start):
+    """Eröffnungskurse der Handelstage ab `start` per yfinance: {ticker: {date: open}}. Nur auf dem Runner nutzbar."""
+    import yfinance as yf
+    res = {}
+    for t in sorted(set(tickers)):
+        try:
+            h = yf.Ticker(t).history(start=str(start), interval="1d", auto_adjust=False)
+            res[t] = {i.date(): float(v) for i, v in h["Open"].dropna().items()}
+        except Exception as e:
+            print(f"WARN Open {t}: {e}")
+            res[t] = {}
+    return res
 
 
 # ------------------------------------------------------------------ Story-Status
@@ -461,7 +581,7 @@ def mark(cfg, stocks, trades, as_of, bench_price, nav_rows):
     invested = sum(p["shares"] * price_of(stocks, k, p["avg_cost"]) for k, p in pos.items())
     nav = cash + invested
     rows = [r for r in nav_rows if r["date"] != as_of]
-    base = next((float(r["bench_price"]) for r in rows if r.get("bench_price")), None)
+    base = cfg.get("bench_start_price") or next((float(r["bench_price"]) for r in rows if r.get("bench_price")), None)
     if base is None and ok(bench_price):
         base = bench_price
     peak = max([float(r["nav"]) for r in rows] + [nav])
@@ -475,9 +595,11 @@ def mark(cfg, stocks, trades, as_of, bench_price, nav_rows):
     return rows, row
 
 
-def build_output(cfg, stocks, trades, nav_rows, as_of, stories=None):
+def build_output(cfg, stocks, trades, nav_rows, as_of, stories=None, orders=None):
     pos = positions_from(trades)
     res = propose(cfg, stocks, trades, stories, as_of)
+    eff = list(trades) + pending_as_trades(orders or [])          # offene Orders sind für neue Vorschläge schon reserviert
+    res_p = propose(cfg, stocks, eff, stories, as_of) if len(eff) != len(trades) else res
     nav = res["nav"]
     plist, sectors, cats = [], {}, {}
     for k, p in sorted(pos.items()):
@@ -506,8 +628,9 @@ def build_output(cfg, stocks, trades, nav_rows, as_of, stories=None):
     return {"as_of": as_of, "params": cfg, "summary": summary, "positions": plist,
             "sectors": [{"sector": k, "weight_pct": v} for k, v in sorted(sectors.items(), key=lambda x: -x[1])],
             "categories": [{"category": k, "weight_pct": v} for k, v in sorted(cats.items(), key=lambda x: -x[1])],
-            "proposals": res["proposals"], "skipped_candidates": skipped_candidates(cfg, stocks, trades, stories, as_of),
+            "proposals": res_p["proposals"], "skipped_candidates": skipped_candidates(cfg, stocks, eff, stories, as_of),
             "nav": [{k: (None if v == "" else (v if k == "date" else float(v))) for k, v in r.items()} for r in nav_rows],
+            "pending_orders": [o for o in (orders or []) if o["status"] == "pending"],
             "trades": trades[-60:][::-1]}
 
 
@@ -538,10 +661,71 @@ def cmd_init(args):
     print("Depot angelegt:", cfg["start_cash"], cfg["currency"], "ab", cfg["start_date"])
 
 
+def data_timestamp(args=None):
+    """Zeitstempel der Daten, auf denen die Entscheidung beruht: --data-ts oder generated_utc aus docs/lynch.json."""
+    ts = getattr(args, "data_ts", None)
+    if ts:
+        return parse_ts(ts).isoformat()
+    d = json.loads((ROOT / "docs" / "lynch.json").read_text(encoding="utf-8"))
+    if not d.get("generated_utc"):
+        raise SystemExit("docs/lynch.json hat kein generated_utc: --data-ts angeben (Zeitpunkt des Datenlaufs, UTC)")
+    return parse_ts(d["generated_utc"]).isoformat()
+
+
+def cmd_order(args):
+    cfg = load_config()
+    stocks, as_of = load_stocks()
+    trades, orders = read_trades(), read_orders()
+    eff = trades + pending_as_trades(orders)
+    order_date = args.date or dt.datetime.now(dt.timezone.utc).date().isoformat()
+    res = propose(cfg, stocks, eff, read_stories(), as_of)
+    tickers = args.tickers or [p["ticker"] for p in res["proposals"] if p["action"] in ("BUY", "ADD", "SELL", "TRIM")]
+    ts = data_timestamp(args)
+    new = create_orders(cfg, stocks, trades, orders, res["proposals"], tickers, order_date, ts, args.note or "", args.story or "offen")
+    stories = read_stories()
+    for o in new[len(orders):]:
+        st = story_of(stories, o["ticker"], as_of, cfg["story_max_age_days"])
+        if st and o["action"] == "BUY":
+            o["story_check"] = f"{st['status']}: {st['note']}"
+    write_orders(new)
+    d0 = parse_ts(ts).date()
+    first = fill_day(ts, [d for d in (d0 + dt.timedelta(days=i) for i in range(6)) if d.weekday() < 5])
+    print(f"{len(new) - len(orders)} Orders angelegt (Ausführung zum Eröffnungskurs, frühestens {first}):", ", ".join(tickers))
+
+
+def cmd_fill(args):
+    cfg = load_config()
+    orders = read_orders()
+    pend = [o for o in orders if o["status"] == "pending"]
+    if not pend:
+        print("keine offenen Orders")
+        return
+    start = min(parse_ts(o["data_ts"]).date() for o in pend) - dt.timedelta(days=1)
+    bench = cfg.get("benchmark", "SPY")
+    bars = yf_open_bars([o["ticker"] for o in pend] + [bench], start)
+    trades = read_trades()
+    new_trades, new_orders, msgs = fill_orders(cfg, trades, orders, lambda t: bars.get(t, {}))
+    for m in msgs:
+        print(m)
+    if not msgs:
+        print(f"{len(pend)} Orders weiter offen (Sitzung noch nicht eröffnet oder keine Kurse)")
+        return
+    write_trades(new_trades)
+    write_orders(new_orders)
+    if not cfg.get("bench_start_price"):
+        day = next((dt.date.fromisoformat(o["fill_date"]) for o in new_orders if o["status"] == "filled"), None)
+        b = bars.get(bench, {}).get(day) if day else None
+        if ok(b):
+            raw = json.loads((PDIR / "config.json").read_text(encoding="utf-8"))
+            raw["bench_start_price"] = round(float(b), 4)
+            (PDIR / "config.json").write_text(json.dumps(raw, indent=1, ensure_ascii=False), encoding="utf-8")
+            print(f"Benchmark-Start {bench}: Open {day} {b:.2f}")
+
+
 def cmd_propose(args):
     cfg = load_config()
     stocks, as_of = load_stocks()
-    res = propose(cfg, stocks, read_trades(), read_stories(), as_of)
+    res = propose(cfg, stocks, read_trades() + pending_as_trades(read_orders()), read_stories(), as_of)
     print(f"NAV {res['nav']:.2f} | Cash {res['cash']:.2f} | Sollgewicht {res['target_weight_pct']:.2f} % | Kandidaten {res['n_candidates']}")
     for p in res["proposals"]:
         print(f"{p['action']:6} {p['ticker']:6} {p['shares']:4} × {p['price']:.2f} = {p['value']:>9.2f}  [{p['rule']}] {p['reason']}")
@@ -584,7 +768,7 @@ def cmd_mark(args):
     trades = read_trades()
     rows, row = mark(cfg, stocks, trades, as_of, bench, read_nav())
     write_nav(rows)
-    out = build_output(cfg, stocks, trades, rows, as_of, read_stories())
+    out = build_output(cfg, stocks, trades, rows, as_of, read_stories(), read_orders())
     (ROOT / "docs" / "portfolio.json").write_text(json.dumps(out, indent=1, ensure_ascii=False), encoding="utf-8")
     s = out["summary"]
     print(f"NAV {s['nav']:.2f} ({s['return_pct']:+.2f} %), Benchmark {s['bench_return_pct'] if s['bench_return_pct'] is None else round(s['bench_return_pct'], 2)} %, Cash {s['cash_pct']:.0f} %, Drawdown {s['drawdown_pct']:.1f} %")
@@ -599,6 +783,8 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     i = sub.add_parser("init"); i.add_argument("--cash"); i.add_argument("--date"); i.set_defaults(f=cmd_init)
     sub.add_parser("propose").set_defaults(f=cmd_propose)
+    o = sub.add_parser("order"); o.add_argument("tickers", nargs="*"); o.add_argument("--date"); o.add_argument("--data-ts", dest="data_ts"); o.add_argument("--note"); o.add_argument("--story"); o.set_defaults(f=cmd_order)
+    sub.add_parser("fill").set_defaults(f=cmd_fill)
     a = sub.add_parser("apply"); a.add_argument("tickers", nargs="*"); a.add_argument("--date"); a.add_argument("--note"); a.add_argument("--story"); a.set_defaults(f=cmd_apply)
     sub.add_parser("mark").set_defaults(f=cmd_mark)
     sc = sub.add_parser("story"); sc.add_argument("ticker"); sc.add_argument("text"); sc.add_argument("--status", choices=STORY_STATES); sc.add_argument("--date"); sc.set_defaults(f=cmd_story)

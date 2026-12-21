@@ -10,7 +10,7 @@ overrides.csv        manuell recherchierter EPS-Konsens (Spanne, Quellen, Analys
 src/fetch_data.py    Rohdaten (Yahoo, FMP, Insider)      -> data/raw.json, data/fmp_status.csv
 src/lynch.py         Tests und Urteil                    -> data/lynch.csv, docs/lynch.json, data/history.csv
 src/track.py         Out-of-sample-Auswertung            -> data/track.csv
-src/portfolio.py     Musterdepot (init, propose, apply, mark) -> data/portfolio/*, docs/portfolio.json
+src/portfolio.py     Musterdepot (init, propose, order, fill, apply, mark) -> data/portfolio/*, docs/portfolio.json
 docs/portfolio.html  Depot-Dashboard
 docs/index.html      Dashboard (liest docs/lynch.json), per GitHub Pages
 .github/workflows/lynch.yml   werktags automatisch, committet die Ergebnisse
@@ -87,9 +87,9 @@ Lynchs Vorteil lag bei vernachlässigten Werten. Deshalb gibt es zwei Ebenen:
 Hinweis: Yahoo liefert nur etwa 4 Jahresabschlüsse, „5 Jahre Konsistenz“ ist damit nicht prüfbar.
 
 ## Musterdepot (Papierdepot, streng nach Lynch)
-Start 20.12.2026, 30.000 USD, Benchmark SPY (S&P 500), nur Long, ganze Stücke, ohne Gebühren/Slippage, Ausführung zum Kurs des Datenlaufs (Vortagesschluss). Dashboard: `docs/portfolio.html`.
+Neustart 21.12.2026, 30.000 USD, Benchmark SPY (S&P 500), nur Long, ganze Stücke, ohne Gebühren/Slippage. **Ausführung immer zum Eröffnungskurs der ersten US-Börsensitzung, die nach dem Zeitstempel der Entscheidungsdaten (`generated_utc` in `docs/lynch.json`) beginnt** (9:30 Uhr New York). Der Benchmark startet am SPY-Open des ersten Handelstags. Dashboard: `docs/portfolio.html`.
 
-**Arbeitsteilung.** Die GitHub Action bewertet das Depot werktags (`portfolio.py mark`: NAV, Benchmark, Drawdown, Vorschläge) und **handelt nie**. Die monatliche Review (Claude, geplante Aufgabe) prüft die Story der Kandidaten und führt Trades mit `portfolio.py apply` im Ledger `data/portfolio/trades.csv` aus. Parameter stehen in `data/portfolio/config.json`.
+**Arbeitsteilung.** Die GitHub Action bewertet das Depot werktags (`portfolio.py mark`: NAV, Benchmark, Drawdown, Vorschläge) und **handelt nie**. Die monatliche Review (Claude, geplante Aufgabe) prüft die Story der Kandidaten und legt Trades mit `portfolio.py order` als offene Orders an (`data/portfolio/orders.csv`, Stückzahl und Entscheidungskurs fest, Cash reserviert). Der Workflow „Orders zum Eröffnungskurs“ (`fill.yml`, werktags 13:50/14:50/15:20 UTC, idempotent) bucht sie mit `portfolio.py fill` zum Open der Sitzung ins Ledger `data/portfolio/trades.csv`; reicht das Cash zum Open nicht, wird die Stückzahl gekürzt, Verkäufe laufen vor Käufen. `apply` bucht sofort zum Datenlauf-Kurs und ist nur für Tests und Notfälle gedacht. Archiv des ersten Starts: `data/portfolio/archive/`. Parameter stehen in `data/portfolio/config.json`.
 
 **Regelwerk v2 (Playbook).** Grundlage sind das „Peter Lynch Playbook“ (Notizen zu „One Up on Wall Street“ und „Beating the Street“, Sekundärquelle) und Lynchs Memo „Ways to improve investment performance“. Schwellen, die dort nicht stehen, sind als *eigene Annahme* markiert.
 

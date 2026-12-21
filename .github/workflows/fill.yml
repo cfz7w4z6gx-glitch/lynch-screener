@@ -1,0 +1,41 @@
+name: Orders zum Eröffnungskurs
+
+# Bucht offene Orders (data/portfolio/orders.csv) zum Eröffnungskurs der ersten US-Sitzung nach dem Daten-Zeitstempel.
+# Zwei Zeitpunkte, weil sich die Eröffnung mit der Sommerzeit verschiebt (14:30 UTC im Winter, 13:30 UTC im Sommer);
+# ein Lauf vor der Eröffnung ändert nichts, `fill` ist idempotent.
+on:
+  schedule:
+    - cron: "50 13 * * 1-5"
+    - cron: "50 14 * * 1-5"
+    - cron: "20 15 * * 1-5"      # Nachholer, falls ein Lauf ausfällt oder Yahoo verzögert
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lynch-ledger
+  cancel-in-progress: false
+
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Offene Orders buchen
+        run: python src/portfolio.py fill
+      - name: Depot bewerten
+        run: python src/portfolio.py mark
+      - name: Ergebnis committen
+        run: |
+          git config user.name "lynch-screener-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/portfolio docs/portfolio.json
+          git diff --staged --quiet || git commit -m "Orders zum Eröffnungskurs gebucht $(date -u +%F)"
+          git pull --rebase -q
+          git push

@@ -401,3 +401,62 @@ def test_only_broken_story_blocks_buys_dubious_is_review_only():
     assert buys(stories=story("gebrochen", date="2026-01-01")) == []                   # „gebrochen“ bleibt bestehen
     assert P.skipped_candidates(CFG, S, [], story("dubios"), "2026-12-20") == []                 # wird gekauft, also nicht „übersprungen“
     assert P.skipped_candidates(CFG, S, [], story("gebrochen"), "2026-12-20") == []
+
+
+# ---- Orders: Ausführung zum Eröffnungskurs nach den Daten
+D = __import__("datetime").date
+
+
+def test_session_open_winter_and_summer():
+    assert P.session_open_utc(D(2026, 12, 21)).isoformat() == "2026-12-21T14:30:00+00:00"
+    assert P.session_open_utc(D(2026, 7, 1)).isoformat() == "2026-07-01T13:30:00+00:00"
+
+
+@pytest.mark.parametrize("ts,expected", [
+    ("2026-12-21T13:07:13+00:00", D(2026, 12, 21)),      # Daten vor der Eröffnung: Open desselben Tages
+    ("2026-12-21T14:31:00+00:00", D(2026, 12, 22)),      # Daten nach der Eröffnung: Open des nächsten Handelstags
+    ("2026-12-19T10:00:00+00:00", D(2026, 12, 21)),      # Samstag: nächster Handelstag Montag (nur Tage mit Kursbalken)
+])
+def test_fill_day(ts, expected):
+    assert P.fill_day(ts, [D(2026, 12, 21), D(2026, 12, 22)]) == expected
+
+
+def mk_order(ticker="AAA", shares=10, price=100.0, ts="2026-12-21T13:07:13+00:00", action="BUY"):
+    return {"order_date": "2026-12-21", "data_ts": ts, "ticker": ticker, "action": action, "shares": shares, "decision_price": price, "reason": "r", "rule": "B1",
+            "category": "fast_grower", "row_label": "Günstig", "peg": "", "growth": "", "story_check": "intakt: x", "note": "", "status": "pending", "fill_date": "", "fill_price": ""}
+
+
+def test_fill_books_at_open_not_at_decision_price():
+    t, o, m = P.fill_orders(CFG, [], [mk_order()], lambda k: {D(2026, 12, 21): 103.456})
+    assert o[0]["status"] == "filled" and o[0]["fill_price"] == 103.46
+    assert t[0]["price"] == 103.46 and t[0]["date"] == "2026-12-21" and "Eröffnungskurs" in t[0]["note"] and "+3.5" in t[0]["note"]
+
+
+def test_fill_waits_when_session_has_no_bar_yet():
+    t, o, m = P.fill_orders(CFG, [], [mk_order()], lambda k: {D(2026, 12, 18): 99.0})     # nur Vortag vorhanden: Open vor den Daten zählt nicht
+    assert t == [] and o[0]["status"] == "pending"
+
+
+def test_fill_cuts_shares_to_available_cash():
+    t, o, m = P.fill_orders(dict(CFG, start_cash=1000.0), [], [mk_order(shares=10, price=95.0)], lambda k: {D(2026, 12, 21): 110.0})
+    assert t[0]["shares"] == 9 and "gekürzt" in t[0]["note"]
+
+
+def test_fill_sell_limited_to_holding_and_sells_before_buys_get_cash():
+    held = [trade("2026-12-01", "BBB", "BUY", 5, 50.0)]
+    cfg = dict(CFG, start_cash=300.0)                          # Cash 50: Kauf nur mit dem Verkaufserlös möglich
+    orders = [mk_order("AAA", 3, 100.0), mk_order("BBB", 5, 50.0, action="SELL")]
+    t, o, m = P.fill_orders(cfg, held, orders, lambda k: {D(2026, 12, 21): 100.0 if k == "AAA" else 60.0})
+    assert [x["ticker"] for x in t[1:]] == ["BBB", "AAA"] and t[-1]["shares"] == 3
+
+
+def test_create_orders_reserves_cash_so_nothing_is_ordered_twice():
+    S = stocks(st("AAA"), st("BBB"))
+    cfg = dict(FREE, start_cash=2000.0)
+    res = P.propose(cfg, S, [], None, "2026-12-21")
+    first = P.create_orders(cfg, S, [], [], res["proposals"], ["AAA"], "2026-12-21", "2026-12-21T13:07:13+00:00")
+    assert first[0]["status"] == "pending" and first[0]["decision_price"] == 100.0
+    eff = P.pending_as_trades(first)
+    again = P.propose(cfg, S, eff, None, "2026-12-21")
+    assert "AAA" not in [p["ticker"] for p in again["proposals"] if p["action"] == "BUY"]
+    assert P.cash_from(cfg, eff) == 2000.0 - first[0]["shares"] * 100.0
