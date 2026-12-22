@@ -356,3 +356,30 @@ def test_fetch_helpers_gross_margin_debt_and_perf():
     assert fd.quarterly_debt(qb) == [10.0, 12.0]
     assert abs(fd.price_perf([100.0, 105.0, 110.0, 120.0], 3) - 20.0) < 1e-9
     assert fd.price_perf([100.0, 105.0], 3) is None
+
+
+# ---- Lynch-Chart (Kurs gegen 15 × EPS)
+def test_monthly_closes_keeps_order_and_drops_gaps():
+    import pandas as pd
+    hp = pd.Series([10.0, float("nan"), 12.345, 0.0], index=pd.to_datetime(["2024-01-01", "2024-02-01", "2024-03-01", "2024-04-01"]))
+    assert fd.monthly_closes(hp) == [{"m": "2024-01", "c": 10.0}, {"m": "2024-03", "c": 12.35}]
+
+
+def test_chart_data_sorts_eps_ascending_and_passes_prices():
+    r = rec(eps_history=[{"fy_end": "2025-09-30", "eps": 3.0}, {"fy_end": "2023-09-30", "eps": 1.0}, {"fy_end": "2024-09-30", "eps": None}],
+            price_history=[{"m": "2024-01", "c": 50.0}, {"m": "2024-02", "c": 52.5}])
+    c = ev(r)["chart"]
+    assert c["eps"] == [{"m": "2023-09", "eps": 1.0}, {"m": "2025-09", "eps": 3.0}]
+    assert c["px"] == [{"m": "2024-01", "c": 50.0}, {"m": "2024-02", "c": 52.5}]
+    assert c["eps_ccy_mismatch"] is None
+
+
+def test_chart_data_drops_earnings_line_on_currency_mismatch():
+    r = rec(currency="USD", fin_currency="EUR", eps_history=[{"fy_end": "2025-12-31", "eps": 20.0}], price_history=[{"m": "2025-12", "c": 700.0}])
+    c = ev(r)["chart"]
+    assert c["eps"] == [] and c["eps_ccy_mismatch"] == "EUR" and len(c["px"]) == 1
+
+
+def test_chart_data_without_history_is_empty_not_invented():
+    c = ev(rec())["chart"]
+    assert c == {"px": [], "eps": [], "eps_ccy_mismatch": None}

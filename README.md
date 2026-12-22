@@ -14,7 +14,7 @@ src/portfolio.py     Musterdepot (init, propose, order, fill, apply, mark) -> da
 docs/portfolio.html  Depot-Dashboard
 docs/index.html      Dashboard (liest docs/lynch.json), per GitHub Pages
 .github/workflows/lynch.yml   werktags automatisch, committet die Ergebnisse
-tests/               pytest (84 Tests)
+tests/               pytest (129 Tests)
 ```
 
 ## Einrichtung
@@ -38,6 +38,13 @@ Offen: Yahoos `forwardPE` bezieht sich laut Doku auf das nächste Geschäftsjahr
 **Nicht per PEG bewertbar** (`not_rated=1` in `overrides.csv`, z. B. BRK.B): Zeile „Nicht bewertbar“, Anzeige P/B.
 
 **Datenqualität A/B/C.** Je ein Punkt für: FMP vorhanden · manuelle Datei frisch · ≥ 10 Analysten · Spanne ≤ 5 PP (nur bei mehreren Quellen). A ≥ 3, B = 2, sonst C. Ohne Mehrjahreskonsens immer C.
+
+## Lynch-Chart im Dashboard
+Ein Klick auf eine Zeile der Tabelle „Alle Werte“ (oder auf einen Chip in der Matrix) klappt den Lynch-Chart auf: Monatsschlusskurse der letzten 6 Jahre gegen die Gewinnlinie 15 × verwässertes EPS je Geschäftsjahr, gestrichelt bis heute verlängert, mit Abstand des aktuellen Kurses zur Linie.
+- Daten: `fetch_data.py` speichert die ohnehin geladenen Monatskurse als `price_history`, `lynch.py` gibt sie mit der EPS-Historie als `chart` je Titel in `docs/lynch.json` aus. Kein zusätzlicher Abruf.
+- Yahoo liefert meist nur 4 Geschäftsjahre EPS, die Gewinnlinie ist entsprechend kurz.
+- Weicht die Bilanzwährung von der Kurswährung ab (z. B. TSM, ASML, RY), entfällt die Gewinnlinie, weil sie sonst im falschen Maßstab läge.
+- Reine Ansicht: An Matrix, Tests und Urteil ändert der Chart nichts.
 
 ## Tests je Titel
 | Test | Regel |
