@@ -437,7 +437,19 @@ def evaluate(ticker, meta, r, ref=None):
         "pe_peer_ratio": r["pe_fwd"] / r["peer_pe"] if ok(r.get("pe_fwd")) and r["pe_fwd"] > 0 and ok(r.get("peer_pe")) and (r.get("peer_n") or 0) >= 4 else None,
         "insider_buys": r.get("insider_buys"), "perf_3m": r.get("perf_3m"), "perf_3y": r.get("perf_3y"), "inventory_growth": r.get("inventory_growth"), "sales_growth": r.get("sales_growth"),
         "price": r.get("price"), "mcap": r.get("mcap"), "sector": r.get("sector"), "currency": r.get("currency"), "tests": T, "flags": flags, "fetched": r.get("fetched"),
+        "chart": chart_data(r),
     }
+
+
+# ---------------------------------------------------------------- Lynch-Chart
+def chart_data(r):
+    """Daten für den Lynch-Chart im Dashboard: Monatskurse und Jahres-EPS (Gewinnlinie = 15 × EPS).
+    Weicht die Bilanzwährung von der Kurswährung ab, entfällt die Gewinnlinie (sonst falscher Maßstab)."""
+    same = not (r.get("currency") and r.get("fin_currency") and r["currency"] != r["fin_currency"])
+    eps = sorted(({"m": str(h["fy_end"])[:7], "eps": round(h["eps"], 4)}
+                  for h in (r.get("eps_history") or []) if ok(h.get("eps")) and h.get("fy_end")), key=lambda x: x["m"])
+    px = [{"m": p["m"], "c": p["c"]} for p in (r.get("price_history") or []) if p.get("m") and ok(p.get("c")) and p["c"] > 0]
+    return {"px": px, "eps": eps if same else [], "eps_ccy_mismatch": None if same else r.get("fin_currency")}
 
 
 # ---------------------------------------------------------------- Gesamtlauf
