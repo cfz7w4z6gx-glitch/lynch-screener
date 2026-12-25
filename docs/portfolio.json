@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-24",
+ "as_of": "2026-12-25",
  "params": {
   "start_cash": 30000.0,
   "currency": "USD",
@@ -50,18 +50,18 @@
   "bench_start_price": 716.97
  },
  "summary": {
-  "nav": 30039.2,
+  "nav": 30081.64,
   "cash": 14259.580000000002,
-  "cash_pct": 47.46990598950705,
-  "invested_pct": 52.53009401049295,
-  "return_pct": 0.13066666666668425,
-  "bench_return_pct": 2.4369999999999976,
-  "excess_pct": -2.3063333333333134,
+  "cash_pct": 47.40293414853712,
+  "invested_pct": 52.59706585146288,
+  "return_pct": 0.2721333333333291,
+  "bench_return_pct": 3.2439999999999998,
+  "excess_pct": -2.9718666666666707,
   "drawdown_pct": 0.0,
   "n_positions": 7,
   "drawdown_alarm": false,
   "target_weight_pct": 8.333333333333334,
-  "n_candidates": 3
+  "n_candidates": 2
  },
  "positions": [
   {
@@ -70,25 +70,25 @@
    "sector": "Technology",
    "shares": 4,
    "avg_cost": 506.38,
-   "price": 487.62,
-   "value": 1950.48,
-   "weight_pct": 6.49311566220139,
-   "pnl_pct": -3.7047276748686686,
-   "pnl_usd": -75.03999999999996,
+   "price": 481.1,
+   "value": 1924.4,
+   "weight_pct": 6.39725759632786,
+   "pnl_pct": -4.9922982740234545,
+   "pnl_usd": -101.11999999999989,
    "buy_date": "2026-12-21",
    "category_buy": "fast_grower",
    "category_now": "Fast Grower",
    "row_now": "Günstig",
    "range_now": "Günstig",
    "quality": "A",
-   "peg": 0.6656756950197691,
+   "peg": 0.6580615643201562,
    "growth": 41.52450390903802,
    "story_check": "intakt: Intakt: Q3 2026 Umsatz 13,4 Mrd. USD (+45 %), Data Center 8,5 Mrd. (+97 %), Non-GAAP-EPS 2,09 (+74 %), Q4-Guide ca. 17 Mrd. über Erwartung 16,3 Mrd. Risiken: Client/Gaming −8 %, Q4-Bruttomarge 55 % leicht unter Erwartung, hohes Wachstum (>25 %) Playbook-Warnzone. Quellen: Constellation Research 03.11.2026, 24/7 Wall St 03.11.2026, Guru3D",
    "story_status": "intakt",
    "story_note": "Intakt: Q3 2026 Umsatz 13,4 Mrd. USD (+45 %), Data Center 8,5 Mrd. (+97 %), Non-GAAP-EPS 2,09 (+74 %), Q4-Guide ca. 17 Mrd. über Erwartung 16,3 Mrd. Risiken: Client/Gaming −8 %, Q4-Bruttomarge 55 % leicht unter Erwartung, hohes Wachstum (>25 %) Playbook-Warnzone. Quellen: Constellation Research 03.11.2026, 24/7 Wall St 03.11.2026, Guru3D",
    "flags": [
     "FY+1→FY+2 (2027→2028); keine FY+3-Schätzung gefunden",
-    "Trailing-KGV 104 vs. Forward 28: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
+    "Trailing-KGV 103 vs. Forward 27: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer"
    ]
   },
@@ -98,18 +98,18 @@
    "sector": "Technology",
    "shares": 6,
    "avg_cost": 393.8,
-   "price": 399.65,
-   "value": 2397.8999999999996,
-   "weight_pct": 7.9825694425950084,
-   "pnl_pct": 1.4855256475368117,
-   "pnl_usd": 35.099999999999454,
+   "price": 398.38,
+   "value": 2390.2799999999997,
+   "weight_pct": 7.9459763496937,
+   "pnl_pct": 1.1630269172168584,
+   "pnl_usd": 27.479999999999563,
    "buy_date": "2026-12-21",
    "category_buy": "fast_grower",
    "category_now": "Fast Grower",
    "row_now": "Sehr günstig",
    "range_now": "Sehr günstig",
    "quality": "B",
-   "peg": 0.352023012211669,
+   "peg": 0.3509043690637721,
    "growth": 36.849999999999994,
    "story_check": "intakt: Intakt: Q4 FY26 Umsatz 35,4 Mrd. +97 %, KI-Chips 22,3 Mrd. +245 %, FY27-KI-Umsatzziel auf 125 Mrd. angehoben, Q1-Guide 38,7 Mrd.; Hauptrisiko: Kundenkonzentration bei Hyperscaler-XPUs. Quellen: Broadcom Release 09.12.2026, GuruFocus, stockanalysis.com",
    "story_status": "intakt",
@@ -127,18 +127,18 @@
    "sector": "Technology",
    "shares": 7,
    "avg_cost": 344.39,
-   "price": 360.77,
-   "value": 2525.39,
-   "weight_pct": 8.406981544115688,
-   "pnl_pct": 4.756235663056407,
-   "pnl_usd": 114.65999999999985,
+   "price": 369.71,
+   "value": 2587.97,
+   "weight_pct": 8.603154615240392,
+   "pnl_pct": 7.3521298527831735,
+   "pnl_usd": 177.23999999999978,
    "buy_date": "2026-12-21",
    "category_buy": "stalwart",
    "category_now": "Stalwart",
    "row_now": "Günstig",
    "range_now": "Günstig",
    "quality": "A",
-   "peg": 0.8037626459143968,
+   "peg": 0.823680194552529,
    "growth": 12.850000000000001,
    "story_check": "intakt: Intakt: Q3 FY27 Umsatz 54,9 Mrd. +103 %, Non-GAAP-EPS 9,45, FY27-Umsatzziel auf 202 Mrd. angehoben, KI-Backlog 132,3 Mrd.; Hauptrisiko: margenarmes KI-Servergeschäft und Komponentenknappheit. Quellen: Dell 8-K 24.11.2026, Futurum, Zacks",
    "story_status": "intakt",
@@ -153,18 +153,18 @@
    "sector": "Technology",
    "shares": 194,
    "avg_cost": 12.99,
-   "price": 12.92,
-   "value": 2506.48,
-   "weight_pct": 8.34403046685664,
-   "pnl_pct": -0.5388760585065433,
-   "pnl_usd": -13.579999999999927,
+   "price": 12.94,
+   "value": 2510.36,
+   "weight_pct": 8.345156713530248,
+   "pnl_pct": -0.38491147036182616,
+   "pnl_usd": -9.699999999999818,
    "buy_date": "2026-12-21",
    "category_buy": "fast_grower",
    "category_now": "Fast Grower",
    "row_now": "Sehr günstig",
    "range_now": "Sehr günstig bis Günstig",
    "quality": "B",
-   "peg": 0.4176812526247463,
+   "peg": 0.4183278297914219,
    "growth": 27.773947063940348,
    "story_check": "dubios: Dubios: TPV Q3 2026 18,3 Mrd. USD (+77 %), aber Umsatz 398 Mio. USD leicht unter Konsens, Take-Rate sinkt (Bruttogewinn/TPV von 1,20 % auf 0,72 % in zwei Jahren), Betriebsgewinn-Wachstum nur am unteren Ende der Prognose 27,5–32,5 %, neue 150-Mio.-USD-Kreditlinie. Wachstum intakt, Monetarisierung geschwächt. Quellen: 24/7 Wall St 12.11.2026, simianx.ai, Quartr 13.11.2026",
    "story_status": "dubios",
@@ -180,18 +180,18 @@
    "sector": "Consumer Defensive",
    "shares": 55,
    "avg_cost": 45.47,
-   "price": 45.4,
-   "value": 2497.0,
-   "weight_pct": 8.312471703640577,
-   "pnl_pct": -0.15394765779634945,
-   "pnl_usd": -3.849999999999909,
+   "price": 44.81,
+   "value": 2464.55,
+   "weight_pct": 8.192871133355762,
+   "pnl_pct": -1.4515064877941408,
+   "pnl_usd": -36.29999999999973,
    "buy_date": "2026-12-21",
    "category_buy": "fast_grower",
    "category_now": "Fast Grower",
    "row_now": "Sehr günstig",
    "range_now": "Sehr günstig bis Günstig",
    "quality": "B",
-   "peg": 0.30294295499202123,
+   "peg": 0.29647917293260295,
    "growth": 30.747478515370418,
    "story_check": "intakt: Intakt: FQ1 2027 Umsatz 1,87 Mrd. USD (+23,1 %, über Jahresziel +14–18 %), Operatives Ergebnis +20,5 %, Nettogewinn +13,5 %, Dividende 2 USD/ADS, Rückkauf 300 Mio. USD abgeschlossen. Risiken: Marge sinkt (Kosten +23,7 % durch East-Buy-Handel), China-Regulierung. Quellen: PR Newswire 28.10.2026, Grafa, Econotimes",
    "story_status": "intakt",
@@ -209,18 +209,18 @@
    "sector": "Healthcare",
    "shares": 4,
    "avg_cost": 349.24,
-   "price": 346.31,
-   "value": 1385.24,
-   "weight_pct": 4.611441050360861,
-   "pnl_pct": -0.8389646088649672,
-   "pnl_usd": -11.720000000000027,
+   "price": 350.35,
+   "value": 1401.4,
+   "weight_pct": 4.65865557861872,
+   "pnl_pct": 0.3178330088191572,
+   "pnl_usd": 4.440000000000055,
    "buy_date": "2026-12-21",
    "category_buy": "turnaround",
    "category_now": "Turnaround",
    "row_now": "Sehr günstig",
    "range_now": "Sehr günstig",
    "quality": "B",
-   "peg": 0.9758232375547566,
+   "peg": 0.9872071194287306,
    "growth": 15.015967478615998,
    "story_check": "intakt: Intakt: Dreijahresplan läuft, 2026-Ausblick angehoben (bereinigtes EPS ca. 20,75), 2027 über 23,50 (+13 %), DOJ-MA-Verfahren abgewiesen. Hauptrisiken: langfristige Commercial-Margenziele auf mittleres einstelliges Niveau gesenkt, MA flach bis minus 250.000, Commercial minus 1,2–1,5 Mio. Mitglieder, Optum unter Erwartung. Quellen: Becker's 16.12.2026, 24/7 Wall St 16.12.2026, stockanalysis.com",
    "story_status": "intakt",
@@ -237,18 +237,18 @@
    "sector": "Energy",
    "shares": 49,
    "avg_cost": 51.5,
-   "price": 51.37,
-   "value": 2517.1299999999997,
-   "weight_pct": 8.379484140722788,
-   "pnl_pct": -0.25242718446601975,
-   "pnl_usd": -6.370000000000346,
+   "price": 51.9,
+   "value": 2543.1,
+   "weight_pct": 8.453993864696207,
+   "pnl_pct": 0.7766990291262044,
+   "pnl_usd": 19.59999999999991,
    "buy_date": "2026-12-21",
    "category_buy": "fast_grower",
    "category_now": "Fast Grower",
    "row_now": "Sehr günstig",
    "range_now": "Sehr günstig",
    "quality": "B",
-   "peg": 0.19028508621863338,
+   "peg": 0.19045571281500123,
    "growth": 23.452381312072596,
    "story_check": "intakt: Intakt: Q3 2026 Produktion 169.023 boe/d (+33 %), adj. EBITDA 841,5 Mio. USD (+78 %), FCF 334 Mio. USD, 2027-Ziel 185.000 boe/d und 3,3 Mrd. USD EBITDA bei Brent 80 USD bestätigt. Risiken: Ölpreis (1 USD/bbl = 45–50 Mio. EBITDA), Argentinien-Länderrisiko, Kategorie nach Lynch eher Zykliker (Ölproduzent); EBITDA nur +4 % ggü. Q2 wegen niedrigerem Realpreis. Quellen: Quartr 29.10.2026, finsee.ai Q3 2026, Perfil 28.10.2026",
    "story_status": "intakt",
@@ -263,33 +263,33 @@
  "sectors": [
   {
    "sector": "Technology",
-   "weight_pct": 31.226697115768726
+   "weight_pct": 31.2915452747922
   },
   {
    "sector": "Energy",
-   "weight_pct": 8.379484140722788
+   "weight_pct": 8.453993864696207
   },
   {
    "sector": "Consumer Defensive",
-   "weight_pct": 8.312471703640577
+   "weight_pct": 8.192871133355762
   },
   {
    "sector": "Healthcare",
-   "weight_pct": 4.611441050360861
+   "weight_pct": 4.65865557861872
   }
  ],
  "categories": [
   {
    "category": "Fast Grower",
-   "weight_pct": 39.511671416016405
+   "weight_pct": 39.335255657603774
   },
   {
    "category": "Stalwart",
-   "weight_pct": 8.406981544115688
+   "weight_pct": 8.603154615240392
   },
   {
    "category": "Turnaround",
-   "weight_pct": 4.611441050360861
+   "weight_pct": 4.65865557861872
   }
  ],
  "proposals": [
@@ -298,21 +298,20 @@
    "ticker": "DLO",
    "name": "DLocal Limited",
    "shares": 0,
-   "price": 12.92,
+   "price": 12.94,
    "value": 0.0,
    "rule": "R4",
    "reason": "Story-Check „dubios“: Dubios: TPV Q3 2026 18,3 Mrd. USD (+77 %), aber Umsatz 398 Mio. USD leicht unter Konsens, Take-Rate sinkt (Bruttogewinn/TPV von 1,20 % auf 0,72 % in zwei Jahren), Betriebsgewinn-Wachstum nur am unteren Ende der Prognose 27,5–32,5 %, neue 150-Mio.-USD-Kreditlinie. Wachstum intakt, Monetarisierung geschwächt. Quellen: 24/7 Wall St 12.11.2026, simianx.ai, Quartr 13.11.2026",
    "category": "fast_grower",
    "row_label": "Sehr günstig",
-   "peg": 0.4176812526247463,
+   "peg": 0.4183278297914219,
    "growth": 27.773947063940348,
    "sector": "Technology"
   }
  ],
  "skipped_candidates": [
   "GOOGL",
-  "TSM",
-  "NFLX"
+  "TSM"
  ],
  "nav": [
   {
@@ -357,6 +356,17 @@
    "bench_price": 734.44,
    "port_idx": 100.131,
    "bench_idx": 102.437,
+   "drawdown_pct": 0.0
+  },
+  {
+   "date": "2026-12-25",
+   "nav": 30081.64,
+   "cash": 14259.58,
+   "invested": 15822.06,
+   "n_positions": 7.0,
+   "bench_price": 740.23,
+   "port_idx": 100.272,
+   "bench_idx": 103.244,
    "drawdown_pct": 0.0
   }
  ],
