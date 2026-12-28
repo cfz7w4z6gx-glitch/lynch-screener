@@ -13,9 +13,12 @@ Aufteilung der Arbeit:
 Ausführung: Eröffnungskurs der ersten Börsensitzung nach den Entscheidungsdaten, ganze Stücke, keine Gebühren, kein Slippage, nur Long, kein Hebel.
 Alle Regeln stehen in PARAMS und in data/portfolio/config.json (dort änderbar, ohne Code).
 """
-import argparse, csv, datetime as dt, json, math
+import argparse, csv, datetime as dt, json, math, sys
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from lynch import peg_row
 
 ROOT = Path(__file__).resolve().parent.parent
 PDIR = ROOT / "data" / "portfolio"
@@ -381,6 +384,20 @@ def sell_reason(cfg, pos, s, story=None, gain=None):
     return None
 
 
+def newly_cyclical(pos, s):
+    """Gehaltener Titel, den erst die Gewinnhistorie (nicht eine manuelle Vorgabe) nach dem Kauf zum Zykliker gemacht hat."""
+    return (s.get("category") == "cyclical" and s.get("category_source") == "Gewinnhistorie"
+            and pos.get("category") in ("fast_grower", "stalwart", "slow_grower"))
+
+
+def held_view(pos, s):
+    """Sicht für die Verkaufsregeln: neu erkannte Zykliker werden weiter nach ihrer Kaufkategorie (PEG) beurteilt, dazu kommt die Prüfung R7."""
+    if not newly_cyclical(pos, s):
+        return s
+    row = peg_row(s["peg"]) if ok(s.get("peg")) and s["peg"] > 0 else s["row"] if s["row"] < 3 else 2
+    return dict(s, category=pos["category"], row=row, row_lo=min(row, s["row_lo"]), metric=f"PEG {s['peg']:.2f}" if ok(s.get("peg")) else s["metric"])
+
+
 def propose(cfg, stocks, trades, stories=None, as_of=None):
     """Regelbasierte Vorschläge. stocks = {ticker: Eintrag aus lynch.json}; stories = Zeilen aus stories.csv."""
     as_of = as_of or dt.date.today().isoformat()
@@ -402,18 +419,25 @@ def propose(cfg, stocks, trades, stories=None, as_of=None):
             out.append(item("REVIEW", k, 0, p["avg_cost"], "R1", "keine Screener-Daten für diesen Titel"))
             keep[k] = p
             continue
-        if s["row"] == 5:
+        neu = newly_cyclical(p, s)
+        if s["row"] == 5 and not neu:
             out.append(item("REVIEW", k, 0, s["price"], "R2", "Urteil nicht mehr bewertbar", s))
             keep[k] = p
             continue
         gain = (s["price"] / p["avg_cost"] - 1) * 100 if ok(s.get("price")) and p["avg_cost"] else None
         st = story(k)
-        r = sell_reason(cfg, p, s, st, gain)
+        r = sell_reason(cfg, p, held_view(p, s), st, gain)
+        if not r and neu:                     # S9 beruht auf Konsens und Lager, nicht auf dem Mehrjahresschnitt, und gilt deshalb sofort
+            c = sell_reason(cfg, dict(p, category="cyclical"), dict(s, row=2, row_lo=2, flags=[]), st, gain)
+            r = c if c and c[0] == "S9" else None
         if r:
             out.append(item("SELL", k, p["shares"], s["price"], r[0], r[1], s))
             freed += p["shares"] * s["price"]
             continue
         keep[k] = p
+        if neu:
+            out.append(item("REVIEW", k, 0, s["price"], "R7", f"Neu als Zykliker erkannt (gekauft als {p['category']}), Zykliker-Sicht: {s['row_label']} ({s['metric']}). "
+                            "Prüfen: Zyklusphase, Lager, Gewinnausblick; ist die These widerlegt, Story auf ‚gebrochen‘ setzen", s))
         if s["quality"] == "C":
             out.append(item("REVIEW", k, 0, s["price"], "R3", "Datenqualität C: Wachstumsquelle prüfen", s))
         if st and st["status"] == "dubios":
