@@ -8,13 +8,14 @@ universe_ext.csv     Erweiterung (Mid/Small, vom Yahoo-Screener erzeugt, monatli
 src/build_universe.py  baut universe_ext.csv (yfinance.screen); src/universe.py lädt beide
 overrides.csv        manuell recherchierter EPS-Konsens (Spanne, Quellen, Analysten, Datum, not_rated, customer_conc_pct)
 src/fetch_data.py    Rohdaten (Yahoo, FMP, Insider)      -> data/raw.json, data/fmp_status.csv
+src/sec_history.py   Gewinn-/Umsatzhistorie bis 12 Jahre (SEC) -> data/sec_history.json
 src/lynch.py         Tests und Urteil                    -> data/lynch.csv, docs/lynch.json, data/history.csv
 src/track.py         Out-of-sample-Auswertung            -> data/track.csv
 src/portfolio.py     Musterdepot (init, propose, order, fill, apply, mark) -> data/portfolio/*, docs/portfolio.json
 docs/portfolio.html  Depot-Dashboard
 docs/index.html      Dashboard (liest docs/lynch.json), per GitHub Pages
 .github/workflows/lynch.yml   werktags automatisch, committet die Ergebnisse
-tests/               pytest (84 Tests)
+tests/               pytest (134 Tests)
 ```
 
 ## Einrichtung
@@ -33,7 +34,13 @@ tests/               pytest (84 Tests)
 **PEG und Urteil.** PEG = Forward-KGV ÷ Wachstum (trailing nur zur Anzeige, `peg_ttm`). Zeilen: ≤ 0,5 sehr günstig, ≤ 0,9 günstig, ≤ 1,2 fair, ≤ 2 teuer, darüber sehr teuer. Die Zeile gilt als **stabil**, wenn die gesamte Wachstumsspanne in derselben Zeile landet, sonst **unsicher** (gestrichelter Chip, Anzeige „Günstig bis Teuer“).
 Offen: Yahoos `forwardPE` bezieht sich laut Doku auf das nächste Geschäftsjahr. Das ließ sich ohne Live-Zugriff nicht verifizieren; `eps_fwd` in `raw.json` erlaubt die Gegenprobe.
 
-**Zykliker** (`category_override`): kein PEG als Urteil, sondern KGV auf normalisierten Gewinn (Mittel aus bis zu 5 Jahres-EPS plus Forward-EPS). ≤ 10 sehr günstig, ≤ 14 günstig, ≤ 20 fair, ≤ 28 teuer. Ist der letzte Jahresgewinn > 1,5 × Schnitt, wird auf „fair“ gedeckelt (Peak-Risiko). Die PEG-Sicht steht daneben; weichen beide ab, ist das Urteil unsicher. Schwäche: Bei strukturell steigendem Gewinn (Halbleiterausrüster) überzeichnet der Mehrjahresschnitt die Bewertung. Deshalb die Spanne statt eines Punktes. Bei abweichender Kurs-/Bilanzwährung (ASML, RY) nur Näherung über KGV × Letztjahres-EPS/Schnitt.
+**Zykliker-Erkennung.** Ein Titel wird automatisch zum Zykliker, wenn in den letzten 10 Geschäftsjahren mindestens zweimal der Jahresüberschuss um ≥ 30 % fiel **und** der Umsatz im selben Jahr höchstens 2 % wuchs. Die Umsatzbedingung trennt Nachfragezyklen von Übernahme-, Steuer- und Einmaleffekten (Broadcom 2019 und 2024 zählt nicht). Genau ein Treffer ergibt nur den Hinweis „Zyklik prüfen“.
+- **Eigene Annahmen:** Alle Schwellen (`CYC_*` in `src/lynch.py`) sind gesetzt, nicht von Lynch und nicht statistisch kalibriert.
+- `category_override` hat Vorrang; Finanzwerte und `not_rated` sind ausgenommen. Ohne SEC-Daten gilt die alte Einteilung nach Wachstum.
+- Quelle: SEC-Pflichtmeldungen, Jahresüberschuss statt EPS (keine Split-Probleme). Jahre direkt nach einem Verlust sind nicht bewertbar.
+- Der Test „Gewinnhistorie stetig“ und der normalisierte Gewinn nutzen weiterhin die etwa 4 Yahoo-Jahre.
+
+**Zykliker-Bewertung** (manuell oder erkannt): kein PEG als Urteil, sondern KGV auf normalisierten Gewinn (Mittel aus bis zu 5 Jahres-EPS plus Forward-EPS). ≤ 10 sehr günstig, ≤ 14 günstig, ≤ 20 fair, ≤ 28 teuer. Ist der letzte Jahresgewinn > 1,5 × Schnitt, wird auf „fair“ gedeckelt (Peak-Risiko). Die PEG-Sicht steht daneben; weichen beide ab, ist das Urteil unsicher. Schwäche: Bei strukturell steigendem Gewinn (Halbleiterausrüster) überzeichnet der Mehrjahresschnitt die Bewertung. Deshalb die Spanne statt eines Punktes. Bei abweichender Kurs-/Bilanzwährung (ASML, RY) nur Näherung über KGV × Letztjahres-EPS/Schnitt.
 
 **Nicht per PEG bewertbar** (`not_rated=1` in `overrides.csv`, z. B. BRK.B): Zeile „Nicht bewertbar“, Anzeige P/B.
 
@@ -128,7 +135,7 @@ Neustart 21.12.2026, 30.000 USD, Benchmark SPY (S&P 500), nur Long, ganze Stück
 - Der Benchmark wird ab dem ersten Datenlauf mit SPY-Kurs verglichen (Basis = erster Lauf mit Benchmarkkurs).
 
 ## Bekannte Grenzen
-- **Kategorie:** automatisch nach Wachstum (< 8 % / 8–18 % / ≥ 18 %), bei Spannen über Grenzen hinweg mit Flag „Kategorie unsicher“; Zykliker, Turnaround und Asset Play nur über `category_override`.
+- **Kategorie:** automatisch nach Wachstum (< 8 % / 8–18 % / ≥ 18 %), bei Spannen über Grenzen hinweg mit Flag „Kategorie unsicher“; Zykliker zusätzlich über die Gewinnhistorie, Turnaround und Asset Play nur über `category_override`.
 - **Mehrjahres-KGV:** Yahoo liefert nur etwa 4 Jahresabschlüsse und keine 5 Jahre Quartals-EPS. Genauer ginge es nur mit einer bezahlten Historien-Quelle.
 - **Fremdwährung:** Weicht die Bilanzwährung ab (z. B. TSM, ASML, RY), entfällt der Nettocash-Test.
 - **Datenqualität Yahoo:** `yfinance` ist inoffiziell; Felder können fehlen. Fehlgeschlagene Ticker stehen in `data/raw.json` unter `errors` und im Dashboard.
