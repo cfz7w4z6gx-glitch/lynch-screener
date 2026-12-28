@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-25",
+ "as_of": "2026-12-28",
  "params": {
   "start_cash": 30000.0,
   "currency": "USD",
@@ -81,7 +81,7 @@
    "row_now": "Günstig",
    "range_now": "Günstig",
    "quality": "A",
-   "peg": 0.6580615643201562,
+   "peg": 0.6567749264323915,
    "growth": 41.52450390903802,
    "story_check": "intakt: Intakt: Q3 2026 Umsatz 13,4 Mrd. USD (+45 %), Data Center 8,5 Mrd. (+97 %), Non-GAAP-EPS 2,09 (+74 %), Q4-Guide ca. 17 Mrd. über Erwartung 16,3 Mrd. Risiken: Client/Gaming −8 %, Q4-Bruttomarge 55 % leicht unter Erwartung, hohes Wachstum (>25 %) Playbook-Warnzone. Quellen: Constellation Research 03.11.2026, 24/7 Wall St 03.11.2026, Guru3D",
    "story_status": "intakt",
@@ -191,7 +191,7 @@
    "row_now": "Sehr günstig",
    "range_now": "Sehr günstig bis Günstig",
    "quality": "B",
-   "peg": 0.29647917293260295,
+   "peg": 0.29900601427867174,
    "growth": 30.747478515370418,
    "story_check": "intakt: Intakt: FQ1 2027 Umsatz 1,87 Mrd. USD (+23,1 %, über Jahresziel +14–18 %), Operatives Ergebnis +20,5 %, Nettogewinn +13,5 %, Dividende 2 USD/ADS, Rückkauf 300 Mio. USD abgeschlossen. Risiken: Marge sinkt (Kosten +23,7 % durch East-Buy-Handel), China-Regulierung. Quellen: PR Newswire 28.10.2026, Grafa, Econotimes",
    "story_status": "intakt",
@@ -220,8 +220,8 @@
    "row_now": "Sehr günstig",
    "range_now": "Sehr günstig",
    "quality": "B",
-   "peg": 0.9872071194287306,
-   "growth": 15.015967478615998,
+   "peg": 0.9871975128010901,
+   "growth": 15.016113602169145,
    "story_check": "intakt: Intakt: Dreijahresplan läuft, 2026-Ausblick angehoben (bereinigtes EPS ca. 20,75), 2027 über 23,50 (+13 %), DOJ-MA-Verfahren abgewiesen. Hauptrisiken: langfristige Commercial-Margenziele auf mittleres einstelliges Niveau gesenkt, MA flach bis minus 250.000, Commercial minus 1,2–1,5 Mio. Mitglieder, Optum unter Erwartung. Quellen: Becker's 16.12.2026, 24/7 Wall St 16.12.2026, stockanalysis.com",
    "story_status": "intakt",
    "story_note": "Intakt: Dreijahresplan läuft, 2026-Ausblick angehoben (bereinigtes EPS ca. 20,75), 2027 über 23,50 (+13 %), DOJ-MA-Verfahren abgewiesen. Hauptrisiken: langfristige Commercial-Margenziele auf mittleres einstelliges Niveau gesenkt, MA flach bis minus 250.000, Commercial minus 1,2–1,5 Mio. Mitglieder, Optum unter Erwartung. Quellen: Becker's 16.12.2026, 24/7 Wall St 16.12.2026, stockanalysis.com",
@@ -246,17 +246,17 @@
    "category_buy": "fast_grower",
    "category_now": "Fast Grower",
    "row_now": "Sehr günstig",
-   "range_now": "Sehr günstig",
+   "range_now": "Sehr günstig bis Günstig",
    "quality": "B",
-   "peg": 0.19045571281500123,
-   "growth": 23.452381312072596,
+   "peg": 0.22147647238528684,
+   "growth": 20.357381312072594,
    "story_check": "intakt: Intakt: Q3 2026 Produktion 169.023 boe/d (+33 %), adj. EBITDA 841,5 Mio. USD (+78 %), FCF 334 Mio. USD, 2027-Ziel 185.000 boe/d und 3,3 Mrd. USD EBITDA bei Brent 80 USD bestätigt. Risiken: Ölpreis (1 USD/bbl = 45–50 Mio. EBITDA), Argentinien-Länderrisiko, Kategorie nach Lynch eher Zykliker (Ölproduzent); EBITDA nur +4 % ggü. Q2 wegen niedrigerem Realpreis. Quellen: Quartr 29.10.2026, finsee.ai Q3 2026, Perfil 28.10.2026",
    "story_status": "intakt",
    "story_note": "Intakt: Q3 2026 Produktion 169.023 boe/d (+33 %), adj. EBITDA 841,5 Mio. USD (+78 %), FCF 334 Mio. USD, 2027-Ziel 185.000 boe/d und 3,3 Mrd. USD EBITDA bei Brent 80 USD bestätigt. Risiken: Ölpreis (1 USD/bbl = 45–50 Mio. EBITDA), Argentinien-Länderrisiko, Kategorie nach Lynch eher Zykliker (Ölproduzent); EBITDA nur +4 % ggü. Q2 wegen niedrigerem Realpreis. Quellen: Quartr 29.10.2026, finsee.ai Q3 2026, Perfil 28.10.2026",
    "flags": [
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
-    "Quellen weit auseinander: 12.4 bis 34.5 % p.a.",
-    "Kategorie unsicher: Stalwart bis Fast Grower je nach Quelle"
+    "Quellen weit auseinander: 6.2 bis 34.5 % p.a.",
+    "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle"
    ]
   }
  ],
@@ -360,6 +360,17 @@
   },
   {
    "date": "2026-12-25",
+   "nav": 30081.64,
+   "cash": 14259.58,
+   "invested": 15822.06,
+   "n_positions": 7.0,
+   "bench_price": 740.23,
+   "port_idx": 100.272,
+   "bench_idx": 103.244,
+   "drawdown_pct": 0.0
+  },
+  {
+   "date": "2026-12-28",
    "nav": 30081.64,
    "cash": 14259.58,
    "invested": 15822.06,

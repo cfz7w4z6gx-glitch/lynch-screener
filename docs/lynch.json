@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-25",
- "generated_utc": "2026-12-25T12:21:51+00:00",
+ "as_of": "2026-12-28",
+ "generated_utc": "2026-12-28T14:27:34+00:00",
  "missing": [],
  "errors": {},
  "warnings": [
@@ -26,27 +26,27 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "59 Analysten",
     "Spanne 2.9 PP"
    ],
    "pass": 9,
    "fail": 4,
    "rated": 15,
-   "growth": 30.71747233469337,
+   "growth": 30.711010648900377,
    "growth_low": 29.1,
    "growth_high": 32.0,
    "growth_basis": "FMP 2J-Forward-CAGR + Konsens-Datei 1J Stand 2026-12-21",
-   "g_fmp": 30.884944669386737,
+   "g_fmp": 30.872021297800757,
    "g_lt": null,
    "g_1y": 72.39,
    "g_hist": 206.60722620765335,
    "pe_ttm": 15.234157,
    "pe_fwd": 8.523114,
    "pe_basis": "Forward",
-   "peg": 0.27746794746433945,
-   "peg_ttm": 0.4959443548613217,
-   "peg_fwd": 0.27746794746433945,
+   "peg": 0.2775263275259609,
+   "peg_ttm": 0.49604870299328513,
+   "peg_fwd": 0.2775263275259609,
    "peg_low": 0.2663473125,
    "peg_high": 0.2928905154639175,
    "lynch_ratio": 3.69,
@@ -55,7 +55,7 @@
    "ev_fcf": 43.52217924485532,
    "tier": "core",
    "analysts": 59.0,
-   "inst_pct": 71.94800000000001,
+   "inst_pct": 71.943,
    "g_hist_pct": 206.60722620765335,
    "neglected": false,
    "g_warn": true,
@@ -64,11 +64,11 @@
    "gm_change_pp": -3.92061270062284,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.24836502891215645,
-   "pe_peer_ratio": 0.4995814896015992,
+   "pe_hist_ratio": 0.2483650041882989,
+   "pe_peer_ratio": 0.5001391457335101,
    "insider_buys": 0,
    "perf_3m": -37.79810493422171,
-   "perf_3y": 187.6871452115068,
+   "perf_3y": 187.6871897323054,
    "inventory_growth": 112.33134920634922,
    "sales_growth": 103.2,
    "price": 141.83,
@@ -135,7 +135,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "8.5 vs. 17.1 (n=22)",
+     "value": "8.5 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -186,7 +186,7 @@
     "FY+1→FY+2 (FY2028→FY2029); keine FY+3-Schätzung gefunden",
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer"
    ],
-   "fetched": "2026-12-25T12:17:13Z"
+   "fetched": "2026-12-28T14:23:18Z"
   },
   {
    "ticker": "AAPL",
@@ -203,7 +203,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "38 Analysten",
     "Spanne 0.5 PP"
    ],
@@ -232,7 +232,7 @@
    "ev_fcf": 47.90056809128971,
    "tier": "core",
    "analysts": 38.0,
-   "inst_pct": 66.543996,
+   "inst_pct": 66.538,
    "g_hist_pct": 13.572177900514792,
    "neglected": false,
    "g_warn": false,
@@ -241,8 +241,8 @@
    "gm_change_pp": 1.8804275592625643,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.1275999852812613,
-   "pe_peer_ratio": 1.9163462189988718,
+   "pe_hist_ratio": 1.1275999647259363,
+   "pe_peer_ratio": 1.9184853339223273,
    "insider_buys": 0,
    "perf_3m": 3.8774447882698126,
    "perf_3y": 81.8678467372564,
@@ -305,7 +305,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "32.7 vs. 17.1 (n=22)",
+     "value": "32.7 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -362,7 +362,7 @@
    "flags": [
     "FY+1→FY+2 (FY2028→FY2029)"
    ],
-   "fetched": "2026-12-25T12:17:15Z"
+   "fetched": "2026-12-28T14:23:20Z"
   },
   {
    "ticker": "GOOGL",
@@ -372,56 +372,56 @@
    "row": 1,
    "row_label": "Günstig",
    "row_lo": 1,
-   "row_hi": 2,
-   "stable": false,
-   "range_label": "Günstig bis Fair",
+   "row_hi": 1,
+   "stable": true,
+   "range_label": "Günstig",
    "metric": "PEG 0.89",
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "60 Analysten",
-    "Spanne 0.5 PP"
+    "Spanne 0.4 PP"
    ],
    "pass": 9,
    "fail": 2,
    "rated": 13,
-   "growth": 21.328326160208334,
-   "growth_low": 21.106652320416664,
+   "growth": 21.388884070189697,
+   "growth_low": 21.22776814037939,
    "growth_high": 21.6,
    "growth_basis": "FMP 2J-Forward-CAGR + Konsens-Datei 1J Stand 2026-12-21",
-   "g_fmp": 21.106652320416664,
+   "g_fmp": 21.22776814037939,
    "g_lt": null,
    "g_1y": -23.64,
    "g_hist": 33.33790189024399,
-   "pe_ttm": 15.153131,
-   "pe_fwd": 19.02212,
+   "pe_ttm": 15.311553,
+   "pe_fwd": 18.938486,
    "pe_basis": "Forward",
-   "peg": 0.8918712071971706,
-   "peg_ttm": 0.710469770866069,
-   "peg_fwd": 0.8918712071971706,
-   "peg_low": 0.8806537037037037,
-   "peg_high": 0.9012381362628371,
-   "lynch_ratio": 1.14,
-   "fair_gap_pct": 12.123812488872598,
+   "peg": 0.8854359085706165,
+   "peg_ttm": 0.7158649768615162,
+   "peg_fwd": 0.8854359085706165,
+   "peg_low": 0.8767817592592593,
+   "peg_high": 0.8921562490582925,
+   "lynch_ratio": 1.15,
+   "fair_gap_pct": 12.938722082587262,
    "div_yield": 0.3004335802806323,
    "ev_fcf": null,
    "tier": "core",
    "analysts": 56.0,
-   "inst_pct": 80.869,
+   "inst_pct": 80.856,
    "g_hist_pct": 33.33790189024399,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": -20.339420589756852,
+   "eps_outlook_pct": -19.15112388917929,
    "ws_saturated": true,
    "gm_change_pp": 1.4518796798608662,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.6363110141082479,
-   "pe_peer_ratio": 1.0430596911845562,
+   "pe_hist_ratio": 0.6429634997277685,
+   "pe_peer_ratio": 1.0408603887984795,
    "insider_buys": null,
    "perf_3m": -14.80586665047654,
-   "perf_3y": 111.844317935269,
+   "perf_3y": 111.84434131392567,
    "inventory_growth": null,
    "sales_growth": 24.7,
    "price": 292.91,
@@ -432,7 +432,7 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.14,
+     "value": 1.15,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
@@ -446,7 +446,7 @@
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 21.3,
+     "value": 21.4,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -460,7 +460,7 @@
     {
      "id": "hist_support",
      "label": "Historie stützt Wachstumsprognose",
-     "value": "Historie 33.3 % vs. Prognose 21.3 %",
+     "value": "Historie 33.3 % vs. Prognose 21.4 %",
      "status": "pass",
      "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
     },
@@ -474,7 +474,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "15.2 vs. 23.8 (4 J.)",
+     "value": "15.3 vs. 23.8 (4 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -488,7 +488,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "19.0 vs. 18.2 (n=6)",
+     "value": "18.9 vs. 18.2 (n=6)",
      "status": "neutral",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -525,7 +525,7 @@
     "FY+1→FY+2 (2027→2028); zwei TIKR-Stände, keine unabhängige Zweitquelle",
     "Free Cashflow negativ"
    ],
-   "fetched": "2026-12-25T12:17:18Z"
+   "fetched": "2026-12-28T14:23:22Z"
   },
   {
    "ticker": "MSFT",
@@ -542,49 +542,49 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "54 Analysten",
     "Spanne 1.5 PP"
    ],
    "pass": 7,
    "fail": 4,
    "rated": 15,
-   "growth": 22.158181332763156,
-   "growth_low": 21.41636266552631,
+   "growth": 22.167485708559948,
+   "growth_low": 21.434971417119897,
    "growth_high": 22.9,
    "growth_basis": "FMP 2J-Forward-CAGR + Konsens-Datei 1J Stand 2026-12-21",
-   "g_fmp": 21.41636266552631,
+   "g_fmp": 21.434971417119897,
    "g_lt": null,
    "g_1y": 20.879998999999998,
    "g_hist": 22.855998285745226,
    "pe_ttm": 24.354385,
-   "pe_fwd": 19.2601,
+   "pe_fwd": 19.222055,
    "pe_basis": "Forward",
-   "peg": 0.8692094225044524,
-   "peg_ttm": 1.0991147980177205,
-   "peg_fwd": 0.8692094225044524,
-   "peg_low": 0.841052401746725,
-   "peg_high": 0.8993170456065716,
-   "lynch_ratio": 1.19,
-   "fair_gap_pct": 15.047073134423773,
+   "peg": 0.8671283361909388,
+   "peg_ttm": 1.0986534657196412,
+   "peg_fwd": 0.8671283361909388,
+   "peg_low": 0.8393910480349346,
+   "peg_high": 0.8967614010741128,
+   "lynch_ratio": 1.2,
+   "fair_gap_pct": 15.323183231761362,
    "div_yield": 0.8400660051861217,
    "ev_fcf": 1180.54762662258,
    "tier": "core",
    "analysts": 54.0,
-   "inst_pct": 76.984,
+   "inst_pct": 76.973,
    "g_hist_pct": 22.855998285745226,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 26.449947807933192,
+   "eps_outlook_pct": 26.70020876826722,
    "ws_saturated": true,
    "gm_change_pp": -0.8796490155848744,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.7603167618545476,
-   "pe_peer_ratio": 1.1289288689410657,
+   "pe_hist_ratio": 0.7603167852199277,
+   "pe_peer_ratio": 1.1279565387653558,
    "insider_buys": 0,
    "perf_3m": -8.845505601901571,
-   "perf_3y": 26.984516649715218,
+   "perf_3y": 26.98452719550186,
    "inventory_growth": 48.93390191897655,
    "sales_growth": 18.8,
    "price": 466.63,
@@ -595,7 +595,7 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.19,
+     "value": 1.2,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
@@ -651,7 +651,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "19.3 vs. 17.1 (n=22)",
+     "value": "19.2 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -701,7 +701,7 @@
    "flags": [
     "FY+1→FY+2 (FY2028→FY2029); Einzelquelle für die Rate"
    ],
-   "fetched": "2026-12-25T12:17:20Z"
+   "fetched": "2026-12-28T14:23:24Z"
   },
   {
    "ticker": "AMZN",
@@ -718,7 +718,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "61 Analysten",
     "Spanne 3.3 PP"
    ],
@@ -733,11 +733,11 @@
    "g_lt": null,
    "g_1y": -16.430001,
    "g_hist": null,
-   "pe_ttm": 22.203238,
+   "pe_ttm": 22.16734,
    "pe_fwd": 25.084734,
    "pe_basis": "Forward",
    "peg": 0.84234993369366,
-   "peg_ttm": 0.7455887735179711,
+   "peg_ttm": 0.7443833121437451,
    "peg_fwd": 0.84234993369366,
    "peg_low": 0.8014292012779552,
    "peg_high": 0.8958833571428572,
@@ -747,17 +747,17 @@
    "ev_fcf": null,
    "tier": "core",
    "analysts": 61.0,
-   "inst_pct": 69.128996,
+   "inst_pct": 69.12,
    "g_hist_pct": null,
    "neglected": false,
    "g_warn": true,
-   "eps_outlook_pct": -11.487044534412949,
+   "eps_outlook_pct": -11.630153597413084,
    "ws_saturated": true,
    "gm_change_pp": 1.4312714040858765,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.5360586056526051,
-   "pe_peer_ratio": 1.887531004257656,
+   "pe_hist_ratio": 0.5351919108117122,
+   "pe_peer_ratio": 1.8773916649886466,
    "insider_buys": 0,
    "perf_3m": 10.058197139272472,
    "perf_3y": 80.47254643215092,
@@ -820,7 +820,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "25.1 vs. 13.3 (n=10)",
+     "value": "25.1 vs. 13.4 (n=10)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -872,7 +872,7 @@
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
     "Free Cashflow negativ"
    ],
-   "fetched": "2026-12-25T12:17:22Z"
+   "fetched": "2026-12-28T14:23:27Z"
   },
   {
    "ticker": "TSM",
@@ -889,31 +889,31 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "21 Analysten",
     "Spanne 13.8 PP breit"
    ],
    "pass": 9,
    "fail": 1,
    "rated": 14,
-   "growth": 20.767775556613987,
-   "growth_low": 13.935551113227973,
+   "growth": 20.76677143615777,
+   "growth_low": 13.933542872315542,
    "growth_high": 27.7,
    "growth_basis": "FMP 2J-Forward-CAGR + Konsens-Datei 1J Stand 2026-12-21",
-   "g_fmp": 13.935551113227973,
+   "g_fmp": 13.933542872315542,
    "g_lt": null,
    "g_1y": 33.82,
    "g_hist": 19.578286214432914,
    "pe_ttm": 22.560595,
    "pe_fwd": 14.860916,
    "pe_basis": "Forward",
-   "peg": 0.7155757225653949,
-   "peg_ttm": 1.0863269847316435,
-   "peg_fwd": 0.7155757225653949,
+   "peg": 0.7156103222730676,
+   "peg_ttm": 1.0863795111029602,
+   "peg_fwd": 0.7156103222730676,
    "peg_low": 0.5364951624548736,
-   "peg_high": 1.0664031784070347,
+   "peg_high": 1.0665568790495523,
    "lynch_ratio": 1.48,
-   "fair_gap_pct": 39.74761418888302,
+   "fair_gap_pct": 39.740857401776395,
    "div_yield": 1.1576800436643588,
    "ev_fcf": 11.070268889420673,
    "tier": "core",
@@ -927,11 +927,11 @@
    "gm_change_pp": 3.7689953417196165,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 32.72222776377785,
-   "pe_peer_ratio": 0.8710711310589345,
+   "pe_hist_ratio": 32.72222750431022,
+   "pe_peer_ratio": 0.872043461234644,
    "insider_buys": 4,
    "perf_3m": -23.454247093650217,
-   "perf_3y": 247.81837645424991,
+   "perf_3y": 247.81840296845874,
    "inventory_growth": 0.08361447992975002,
    "sales_growth": 50.9,
    "price": 348.11,
@@ -998,7 +998,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "14.9 vs. 17.1 (n=22)",
+     "value": "14.9 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -1045,7 +1045,7 @@
     "Kategorie unsicher: Stalwart bis Fast Grower je nach Quelle",
     "Kurs in USD, Bilanz in TWD: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:17:24Z"
+   "fetched": "2026-12-28T14:23:29Z"
   },
   {
    "ticker": "AVGO",
@@ -1061,7 +1061,7 @@
    "metric": "PEG 0.35",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "47 Analysten",
     "Spanne 15.9 PP breit"
    ],
@@ -1090,7 +1090,7 @@
    "ev_fcf": 58.217161341677595,
    "tier": "core",
    "analysts": 47.0,
-   "inst_pct": 79.56400500000001,
+   "inst_pct": 79.55600000000001,
    "g_hist_pct": 41.3008610570784,
    "neglected": false,
    "g_warn": true,
@@ -1099,11 +1099,11 @@
    "gm_change_pp": null,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.6297314215863778,
-   "pe_peer_ratio": 0.7579390953657418,
+   "pe_hist_ratio": 0.6297313982000776,
+   "pe_peer_ratio": 0.7587851422929063,
    "insider_buys": 0,
    "perf_3m": 13.646415660117528,
-   "perf_3y": 267.6552959466462,
+   "perf_3y": 267.6553218331992,
    "inventory_growth": 28.97727272727273,
    "sales_growth": 96.7,
    "price": 398.38,
@@ -1163,7 +1163,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "12.9 vs. 17.1 (n=22)",
+     "value": "12.9 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -1205,7 +1205,7 @@
     {
      "id": "insiders",
      "label": "Insider-Transaktionen (6 Monate): Käufe / Verkäufe",
-     "value": "0 / 10",
+     "value": "0 / 9",
      "status": "neutral",
      "rule": "Insiderkäufe erfüllt; Verkäufe sind häufig und zählen nicht negativ"
     }
@@ -1216,7 +1216,7 @@
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
     "Quellen weit auseinander: 28.9 bis 44.8 % p.a."
    ],
-   "fetched": "2026-12-25T12:17:26Z"
+   "fetched": "2026-12-28T14:23:31Z"
   },
   {
    "ticker": "META",
@@ -1233,7 +1233,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "62 Analysten",
     "Spanne 1.5 PP"
    ],
@@ -1249,30 +1249,30 @@
    "g_1y": 16.16,
    "g_hist": 39.83950890412,
    "pe_ttm": 25.14125,
-   "pe_fwd": 20.723978,
+   "pe_fwd": 20.72362,
    "pe_basis": "Forward",
-   "peg": 1.055892571024507,
+   "peg": 1.0558743308227259,
    "peg_ttm": 1.2809538352757317,
-   "peg_fwd": 1.055892571024507,
-   "peg_low": 1.023206645836879,
-   "peg_high": 1.102339255319149,
+   "peg_fwd": 1.0558743308227259,
+   "peg_low": 1.0231889702738568,
+   "peg_high": 1.1023202127659575,
    "lynch_ratio": 0.96,
-   "fair_gap_pct": -5.293395612233143,
+   "fair_gap_pct": -5.2917595580895815,
    "div_yield": 0.28498147620404674,
    "ev_fcf": 113.72298108628178,
    "tier": "core",
    "analysts": 59.0,
-   "inst_pct": 78.791,
+   "inst_pct": 78.78,
    "g_hist_pct": 39.83950890412,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 21.314773114977847,
+   "eps_outlook_pct": 21.316888433981585,
    "ws_saturated": true,
    "gm_change_pp": 0.33428564108159264,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.1197062539568126,
-   "pe_peer_ratio": 1.1363794410294716,
+   "pe_hist_ratio": 1.1197061791016019,
+   "pe_peer_ratio": 1.1389714663839519,
    "insider_buys": 0,
    "perf_3m": 1.692447462044755,
    "perf_3y": 110.33914321494053,
@@ -1385,7 +1385,7 @@
    "flags": [
     "FY+1→FY+2 (2027→2028); normalisiert, GAAP-EPS laut JPMorgan ca. 8-9 % tiefer"
    ],
-   "fetched": "2026-12-25T12:17:28Z"
+   "fetched": "2026-12-28T14:23:33Z"
   },
   {
    "ticker": "TSLA",
@@ -1398,11 +1398,11 @@
    "row_hi": 4,
    "stable": true,
    "range_label": "Sehr teuer",
-   "metric": "PEG 3.29",
+   "metric": "PEG 3.28",
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "43 Analysten",
     "Spanne 4.6 PP"
    ],
@@ -1417,31 +1417,31 @@
    "g_lt": null,
    "g_1y": 25.05,
    "g_hist": -33.18021688674605,
-   "pe_ttm": 432.43954,
-   "pe_fwd": 182.15903,
+   "pe_ttm": 437.24445,
+   "pe_fwd": 181.76527,
    "pe_basis": "Forward",
-   "peg": 3.288819842962596,
-   "peg_ttm": 7.807550029409013,
-   "peg_fwd": 3.288819842962596,
-   "peg_low": 3.1570022530329287,
-   "peg_high": 3.4321249147817428,
+   "peg": 3.2817106389809703,
+   "peg_ttm": 7.894301058724712,
+   "peg_fwd": 3.2817106389809703,
+   "peg_low": 3.150177989601386,
+   "peg_high": 3.424705938591298,
    "lynch_ratio": 0.3,
-   "fair_gap_pct": -83.53087409391674,
+   "fair_gap_pct": -83.49519685471267,
    "div_yield": 0.0,
    "ev_fcf": 293.05074312219205,
    "tier": "core",
    "analysts": 43.0,
-   "inst_pct": 44.86,
+   "inst_pct": 44.862,
    "g_hist_pct": -33.18021688674605,
    "neglected": false,
    "g_warn": true,
-   "eps_outlook_pct": 137.3967032967033,
+   "eps_outlook_pct": 140.5544444444444,
    "ws_saturated": false,
    "gm_change_pp": 0.16388476039545807,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 2.4494514169890422,
-   "pe_peer_ratio": 13.706775476690344,
+   "pe_hist_ratio": 2.476667692374047,
+   "pe_peer_ratio": 13.603676358792997,
    "insider_buys": 0,
    "perf_3m": 10.910062208347293,
    "perf_3y": 58.37089334353125,
@@ -1462,7 +1462,7 @@
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 3.29,
+     "value": 3.28,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -1497,7 +1497,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "432.4 vs. 176.5 (4 J.)",
+     "value": "437.2 vs. 176.5 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -1511,7 +1511,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "182.2 vs. 13.3 (n=10)",
+     "value": "181.8 vs. 13.4 (n=10)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -1562,7 +1562,7 @@
     "2J-CAGR 2027→2029 (2,17→5,40); 1J-Raten 47,9-50,9 %; sehr niedrige Basis, wenige Schätzer für 2029",
     "Wachstum > 50 %: Lynch warnt"
    ],
-   "fetched": "2026-12-25T12:17:30Z"
+   "fetched": "2026-12-28T14:23:35Z"
   },
   {
    "ticker": "BRK.B",
@@ -1578,7 +1578,7 @@
    "metric": "P/B 0.00",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "3 Analysten",
     "Spanne 0.6 PP"
    ],
@@ -1607,7 +1607,7 @@
    "ev_fcf": -4.64150358408055,
    "tier": "core",
    "analysts": 3.0,
-   "inst_pct": 67.557997,
+   "inst_pct": 67.549,
    "g_hist_pct": null,
    "neglected": false,
    "g_warn": false,
@@ -1718,7 +1718,7 @@
     "GAAP-Wert von SWS (−9,2 %) verworfen (Investmentgewinne); PEG für Holding nicht sinnvoll → P/B",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:17:32Z"
+   "fetched": "2026-12-28T14:23:36Z"
   },
   {
    "ticker": "LLY",
@@ -1734,7 +1734,7 @@
    "metric": "PEG 2.29",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "30 Analysten",
     "Spanne 5.4 PP breit"
    ],
@@ -1763,7 +1763,7 @@
    "ev_fcf": 133.4540412092136,
    "tier": "core",
    "analysts": 30.0,
-   "inst_pct": 85.746,
+   "inst_pct": 85.748,
    "g_hist_pct": 49.27183319275166,
    "neglected": false,
    "g_warn": false,
@@ -1772,11 +1772,11 @@
    "gm_change_pp": 1.7324268152360531,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.6699636193765861,
-   "pe_peer_ratio": 1.5828982927886794,
+   "pe_hist_ratio": 0.6699635767778226,
+   "pe_peer_ratio": 1.5742938847730654,
    "insider_buys": 0,
    "perf_3m": 16.798161251717758,
-   "perf_3y": 136.2305802619129,
+   "perf_3y": 136.23055502829123,
    "inventory_growth": 81.10422980629859,
    "sales_growth": 38.6,
    "price": 1349.81,
@@ -1893,7 +1893,7 @@
    "flags": [
     "FY2029 nur 2 Analysten; 2026 enthält $4,57 IPR&D-Kosten je Aktie"
    ],
-   "fetched": "2026-12-25T12:17:34Z"
+   "fetched": "2026-12-28T14:23:38Z"
   },
   {
    "ticker": "MU",
@@ -1909,7 +1909,7 @@
    "metric": "norm. KGV 10.5",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "46 Analysten",
     "Spanne 38.9 PP breit"
    ],
@@ -1938,7 +1938,7 @@
    "ev_fcf": 16.678000332156937,
    "tier": "core",
    "analysts": 46.0,
-   "inst_pct": 79.941005,
+   "inst_pct": 79.93900000000001,
    "g_hist_pct": null,
    "neglected": false,
    "g_warn": false,
@@ -1947,8 +1947,8 @@
    "gm_change_pp": 40.92519439479202,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.1245606592225854,
-   "pe_peer_ratio": 0.21657540326466249,
+   "pe_hist_ratio": 0.12456063456182492,
+   "pe_peer_ratio": 0.2168171548190444,
    "insider_buys": 0,
    "perf_3m": -28.616795170293287,
    "perf_3y": 798.1716495069321,
@@ -2011,7 +2011,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "3.7 vs. 17.1 (n=22)",
+     "value": "3.7 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -2053,7 +2053,7 @@
     {
      "id": "insiders",
      "label": "Insider-Transaktionen (6 Monate): Käufe / Verkäufe",
-     "value": "0 / 9",
+     "value": "0 / 8",
      "status": "neutral",
      "rule": "Insiderkäufe erfüllt; Verkäufe sind häufig und zählen nicht negativ"
     }
@@ -2065,7 +2065,7 @@
     "Zykliker: Peak laut Konsens FY2028, 1J-Rate nicht hochrechnen; Wachstum nur Anzeige, keine PEG-Bewertung",
     "Quellen weit auseinander: -19.9 bis 19.0 % p.a."
    ],
-   "fetched": "2026-12-25T12:17:36Z"
+   "fetched": "2026-12-28T14:23:40Z"
   },
   {
    "ticker": "JPM",
@@ -2082,7 +2082,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "24 Analysten",
     "Spanne 8.6 PP breit"
    ],
@@ -2111,7 +2111,7 @@
    "ev_fcf": null,
    "tier": "core",
    "analysts": 24.0,
-   "inst_pct": 75.6,
+   "inst_pct": 75.59700000000001,
    "g_hist_pct": 18.307585413289562,
    "neglected": false,
    "g_warn": false,
@@ -2120,7 +2120,7 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.102797999107497,
+   "pe_hist_ratio": 1.102797901607488,
    "pe_peer_ratio": 1.2458076371215627,
    "insider_buys": 0,
    "perf_3m": -5.373130288049621,
@@ -2230,7 +2230,7 @@
     "FY+1→FY+2 (2027→2028); ersetzt 7,4 (Jul 2026)",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:17:38Z"
+   "fetched": "2026-12-28T14:23:43Z"
   },
   {
    "ticker": "WMT",
@@ -2247,7 +2247,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "43 Analysten",
     "Spanne 2.5 PP"
    ],
@@ -2262,31 +2262,31 @@
    "g_lt": null,
    "g_1y": 11.68,
    "g_hist": 24.343980975625712,
-   "pe_ttm": 45.184784,
-   "pe_fwd": 38.630238,
+   "pe_ttm": 47.59924,
+   "pe_fwd": 38.644005,
    "pe_basis": "Forward",
-   "peg": 3.4598187043272617,
-   "peg_ttm": 4.046859893386812,
-   "peg_fwd": 3.4598187043272617,
-   "peg_low": 3.1153417741935483,
-   "peg_high": 3.902044242424242,
+   "peg": 3.461051710556798,
+   "peg_ttm": 4.263104484724178,
+   "peg_fwd": 3.461051710556798,
+   "peg_low": 3.116452016129032,
+   "peg_high": 3.9034348484848485,
    "lynch_ratio": 0.31,
-   "fair_gap_pct": -71.09675143529108,
+   "fair_gap_pct": -71.10704827235521,
    "div_yield": 0.7938417127736349,
    "ev_fcf": 231.16405574915063,
    "tier": "core",
    "analysts": 42.0,
-   "inst_pct": 37.973,
+   "inst_pct": 37.967997999999994,
    "g_hist_pct": 24.343980975625712,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 16.967391304347835,
+   "eps_outlook_pct": 23.173664122137396,
    "ws_saturated": false,
    "gm_change_pp": 0.07563845644584077,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.2588946505728222,
-   "pe_peer_ratio": 1.7479948184015162,
+   "pe_hist_ratio": 1.326163889485002,
+   "pe_peer_ratio": 1.7486177667940406,
    "insider_buys": 0,
    "perf_3m": 20.245064402434743,
    "perf_3y": 144.49071380387778,
@@ -2342,7 +2342,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "45.2 vs. 35.9 (4 J.)",
+     "value": "47.6 vs. 35.9 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -2406,7 +2406,7 @@
    "flags": [
     "2J-CAGR FY2028→FY2030 10,6 %; 1J 9,9-12,4 %; FY0 enthält 2,9 Mrd. USD Tarif-Rückerstattung"
    ],
-   "fetched": "2026-12-25T12:17:40Z"
+   "fetched": "2026-12-28T14:23:45Z"
   },
   {
    "ticker": "AMD",
@@ -2423,7 +2423,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "54 Analysten",
     "Spanne 6.2 PP breit"
    ],
@@ -2439,15 +2439,15 @@
    "g_1y": 118.09,
    "g_hist": 46.66355102918431,
    "pe_ttm": 102.79915,
-   "pe_fwd": 27.32568,
+   "pe_fwd": 27.272253,
    "pe_basis": "Forward",
-   "peg": 0.6580615643201562,
+   "peg": 0.6567749264323915,
    "peg_ttm": 2.475626204353648,
-   "peg_fwd": 0.6580615643201562,
-   "peg_low": 0.6113127516778523,
-   "peg_high": 0.708855598280449,
+   "peg_fwd": 0.6567749264323915,
+   "peg_low": 0.6101175167785234,
+   "peg_high": 0.7074696482126253,
    "lynch_ratio": 1.52,
-   "fair_gap_pct": 9.78683787558079,
+   "fair_gap_pct": 10.00191293326591,
    "div_yield": 0.0,
    "ev_fcf": 106.35689251836456,
    "tier": "core",
@@ -2456,13 +2456,13 @@
    "g_hist_pct": 46.66355102918431,
    "neglected": false,
    "g_warn": true,
-   "eps_outlook_pct": 276.1997863247864,
+   "eps_outlook_pct": 276.9367521367522,
    "ws_saturated": true,
    "gm_change_pp": 0.16604348786592737,
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": 0.7384408654219157,
-   "pe_peer_ratio": 1.6016920480914167,
+   "pe_peer_ratio": 1.6003448173576182,
    "insider_buys": 0,
    "perf_3m": -21.35804916574513,
    "perf_3y": 226.36862774000375,
@@ -2532,7 +2532,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "27.3 vs. 17.1 (n=22)",
+     "value": "27.3 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -2584,7 +2584,7 @@
     "Trailing-KGV 103 vs. Forward 27: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer"
    ],
-   "fetched": "2026-12-25T12:17:43Z"
+   "fetched": "2026-12-28T14:23:47Z"
   },
   {
    "ticker": "ASML",
@@ -2597,10 +2597,10 @@
    "row_hi": 4,
    "stable": false,
    "range_label": "Günstig bis Sehr teuer",
-   "metric": "norm. KGV 42.4",
+   "metric": "norm. KGV 41.9",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "27 Analysten",
     "Spanne 16.0 PP breit"
    ],
@@ -2615,11 +2615,11 @@
    "g_lt": null,
    "g_1y": 37.55,
    "g_hist": 20.478678306052124,
-   "pe_ttm": 33.454594,
+   "pe_ttm": 33.084156,
    "pe_fwd": 20.987112,
    "pe_basis": "Forward",
    "peg": 0.8566168163265306,
-   "peg_ttm": 1.3654936326530613,
+   "peg_ttm": 1.3503737142857144,
    "peg_fwd": 0.8566168163265306,
    "peg_low": 0.5996317714285714,
    "peg_high": 1.104584842105263,
@@ -2628,18 +2628,18 @@
    "div_yield": 0.6924301248010473,
    "ev_fcf": 2757.3912536209473,
    "tier": "core",
-   "analysts": 16.0,
-   "inst_pct": 20.003,
+   "analysts": 17.0,
+   "inst_pct": 19.999,
    "g_hist_pct": 20.478678306052124,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 59.405399353072895,
+   "eps_outlook_pct": 57.640329724409426,
    "ws_saturated": false,
    "gm_change_pp": 1.5538873442768164,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.8742850679706788,
-   "pe_peer_ratio": 1.2301575076193512,
+   "pe_hist_ratio": 0.8646042148267516,
+   "pe_peer_ratio": 1.23153066673677,
    "insider_buys": null,
    "perf_3m": -25.686590317082146,
    "perf_3y": 81.87808069218372,
@@ -2688,28 +2688,28 @@
     {
      "id": "coverage",
      "label": "Analystenabdeckung (vernachlässigt = besser)",
-     "value": 16,
+     "value": 17,
      "status": "neutral",
      "rule": "≤ 10 erfüllt, ≤ 20 neutral, > 20 verfehlt (Lynch: wenig beachtete Werte)"
     },
     {
      "id": "pe_norm",
      "label": "KGV auf normalisierten Gewinn",
-     "value": "42.4 (Näherung (Kurs- und Bilanzwährung verschieden))",
+     "value": "41.9 (Näherung (Kurs- und Bilanzwährung verschieden))",
      "status": "fail",
      "rule": "≤14 erfüllt, ≤20 neutral, >20 verfehlt"
     },
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "33.5 vs. 38.3 (4 J.)",
+     "value": "33.1 vs. 38.3 (4 J.)",
      "status": "neutral",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "21.0 vs. 17.1 (n=22)",
+     "value": "21.0 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -2743,13 +2743,13 @@
     }
    ],
    "flags": [
-    "Zykliker: KGV auf normalisierten Gewinn 42.4 (Näherung (Kurs- und Bilanzwährung verschieden)); kein PEG",
+    "Zykliker: KGV auf normalisierten Gewinn 41.9 (Näherung (Kurs- und Bilanzwährung verschieden)); kein PEG",
     "PEG-Sicht (nur zum Vergleich): Günstig",
     "Quellen widersprechen sich (FY28 €76,32 vs. €67,88)",
     "Quellen weit auseinander: 19.0 bis 35.0 % p.a.",
     "Kurs in USD, Bilanz in EUR: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:17:45Z"
+   "fetched": "2026-12-28T14:23:49Z"
   },
   {
    "ticker": "V",
@@ -2766,49 +2766,49 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "42 Analysten",
     "Spanne 0.5 PP"
    ],
    "pass": 5,
    "fail": 5,
    "rated": 14,
-   "growth": 13.746178247297738,
-   "growth_low": 13.542356494595476,
+   "growth": 13.736820308877986,
+   "growth_low": 13.523640617755973,
    "growth_high": 14.0,
    "growth_basis": "FMP 2J-Forward-CAGR + Konsens-Datei 1J Stand 2026-12-21",
-   "g_fmp": 13.542356494595476,
+   "g_fmp": 13.523640617755973,
    "g_lt": null,
    "g_1y": 14.01,
    "g_hist": 14.163372646989902,
-   "pe_ttm": 35.936546,
-   "pe_fwd": 26.087059,
+   "pe_ttm": 36.315746,
+   "pe_fwd": 26.114573,
    "pe_basis": "Forward",
-   "peg": 1.8977681309441965,
-   "peg_ttm": 2.6142936133586443,
-   "peg_fwd": 1.8977681309441965,
-   "peg_low": 1.863361357142857,
-   "peg_high": 1.9263308428197783,
+   "peg": 1.9010638861689397,
+   "peg_ttm": 2.6436791909208748,
+   "peg_fwd": 1.9010638861689397,
+   "peg_low": 1.865326642857143,
+   "peg_high": 1.9310312761278692,
    "lynch_ratio": 0.55,
-   "fair_gap_pct": -47.30652371623134,
+   "fair_gap_pct": -47.3978750911302,
    "div_yield": 0.6973469524597126,
    "ev_fcf": 39.498457756645195,
    "tier": "core",
    "analysts": 38.0,
-   "inst_pct": 89.851,
+   "inst_pct": 89.84100000000001,
    "g_hist_pct": 14.163372646989902,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 37.7562248995984,
+   "eps_outlook_pct": 39.06314935064936,
    "ws_saturated": true,
    "gm_change_pp": 0.03093833736357965,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.2270943899996685,
-   "pe_peer_ratio": 2.6710485743833945,
+   "pe_hist_ratio": 1.2400425737106682,
+   "pe_peer_ratio": 2.673865727151577,
    "insider_buys": 0,
    "perf_3m": 24.742771278600696,
-   "perf_3y": 75.7648431613771,
+   "perf_3y": 75.76485369744177,
    "inventory_growth": null,
    "sales_growth": 13.200000000000001,
    "price": 447.41,
@@ -2861,7 +2861,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "35.9 vs. 29.3 (4 J.)",
+     "value": "36.3 vs. 29.3 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -2910,7 +2910,7 @@
     {
      "id": "insiders",
      "label": "Insider-Transaktionen (6 Monate): Käufe / Verkäufe",
-     "value": "0 / 20",
+     "value": "0 / 19",
      "status": "neutral",
      "rule": "Insiderkäufe erfüllt; Verkäufe sind häufig und zählen nicht negativ"
     }
@@ -2919,7 +2919,7 @@
     "FY+1→FY+2 (FY2028→FY2029)",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:17:47Z"
+   "fetched": "2026-12-28T14:23:51Z"
   },
   {
    "ticker": "XOM",
@@ -2936,7 +2936,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "28 Analysten",
     "Spanne 10.4 PP breit"
    ],
@@ -2951,7 +2951,7 @@
    "g_lt": null,
    "g_1y": -9.71,
    "g_hist": -20.351593235352716,
-   "pe_ttm": 16.194136,
+   "pe_ttm": 16.477365,
    "pe_fwd": 13.147202,
    "pe_basis": "Forward",
    "peg": null,
@@ -2965,20 +2965,20 @@
    "ev_fcf": 24.08850238094119,
    "tier": "core",
    "analysts": 23.0,
-   "inst_pct": 67.732,
+   "inst_pct": 67.726,
    "g_hist_pct": -20.351593235352716,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 23.17553083923154,
+   "eps_outlook_pct": 25.329835390946485,
    "ws_saturated": true,
    "gm_change_pp": -0.6271727342122801,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.3517761697321224,
+   "pe_hist_ratio": 1.3754183436960883,
    "pe_peer_ratio": 1.382568505074896,
    "insider_buys": null,
    "perf_3m": -0.9702443126447857,
-   "perf_3y": 76.28710207742996,
+   "perf_3y": 76.2871168813632,
    "inventory_growth": 11.809216119707532,
    "sales_growth": 32.6,
    "price": 160.16,
@@ -3031,7 +3031,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "16.2 vs. 12.0 (4 J.)",
+     "value": "16.5 vs. 12.0 (4 J.)",
      "status": "neutral",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -3084,7 +3084,7 @@
     "Quellen widersprechen sich: FMP -6.9 % vs. Datei -17.3 % (> 10 PP)",
     "Quellen weit auseinander: -17.3 bis -6.9 % p.a."
    ],
-   "fetched": "2026-12-25T12:17:49Z"
+   "fetched": "2026-12-28T14:23:53Z"
   },
   {
    "ticker": "JNJ",
@@ -3101,7 +3101,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "22 Analysten",
     "Spanne 7.5 PP breit"
    ],
@@ -3130,7 +3130,7 @@
    "ev_fcf": 35.01976274609621,
    "tier": "core",
    "analysts": 22.0,
-   "inst_pct": 77.292997,
+   "inst_pct": 77.292,
    "g_hist_pct": 17.90172233284293,
    "neglected": false,
    "g_warn": false,
@@ -3139,11 +3139,11 @@
    "gm_change_pp": -1.1927862585716298,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 2.0560980604698917,
-   "pe_peer_ratio": 1.3679236480607257,
+   "pe_hist_ratio": 2.0560981144045747,
+   "pe_peer_ratio": 1.3604878113706844,
    "insider_buys": 0,
    "perf_3m": -2.15100775560203,
-   "perf_3y": 78.54867737042413,
+   "perf_3y": 78.54869624242076,
    "inventory_growth": 14.038894246223087,
    "sales_growth": 5.8999999999999995,
    "price": 257.76,
@@ -3260,7 +3260,7 @@
    "flags": [
     "bereinigt; roher Konsens 21,7-22,8 % ist durch 1,43 USD Akquisitionsverwässerung 2027 verzerrt; ersetzt 2,7 (Jul 2026)"
    ],
-   "fetched": "2026-12-25T12:17:51Z"
+   "fetched": "2026-12-28T14:23:55Z"
   },
   {
    "ticker": "MA",
@@ -3276,7 +3276,7 @@
    "metric": "PEG 1.97",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "40 Analysten",
     "Spanne 2.6 PP"
    ],
@@ -3289,36 +3289,36 @@
    "growth_basis": "Konsens-Datei 1-3J Stand 2026-12-20",
    "g_fmp": null,
    "g_lt": null,
-   "g_1y": 15.609999,
+   "g_1y": 15.7,
    "g_hist": 17.359895932136805,
    "pe_ttm": 35.870747,
-   "pe_fwd": 29.562632,
+   "pe_fwd": 29.568394,
    "pe_basis": "Forward",
-   "peg": 1.9708421333333335,
+   "peg": 1.9712262666666667,
    "peg_ttm": 2.3913831333333335,
-   "peg_fwd": 1.9708421333333335,
-   "peg_low": 1.8136584049079754,
-   "peg_high": 2.1578563503649635,
+   "peg_fwd": 1.9712262666666667,
+   "peg_low": 1.8140119018404908,
+   "peg_high": 2.1582769343065697,
    "lynch_ratio": 0.53,
-   "fair_gap_pct": -49.26026884209769,
+   "fair_gap_pct": -49.27015650562557,
    "div_yield": 0.5835241943719092,
    "ev_fcf": 36.72105117509145,
    "tier": "core",
    "analysts": 40.0,
-   "inst_pct": 91.504997,
+   "inst_pct": 91.49000000000001,
    "g_hist_pct": 17.359895932136805,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 21.33814756671899,
+   "eps_outlook_pct": 21.314495028780733,
    "ws_saturated": true,
    "gm_change_pp": 1.5780690485817814,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.0218104907567531,
-   "pe_peer_ratio": 3.026911774862046,
+   "pe_hist_ratio": 1.02181044805715,
+   "pe_peer_ratio": 3.027501744850062,
    "insider_buys": 0,
    "perf_3m": 24.490755971662704,
-   "perf_3y": 63.62429926325805,
+   "perf_3y": 63.62427542500204,
    "inventory_growth": null,
    "sales_growth": 14.000000000000002,
    "price": 685.49,
@@ -3399,7 +3399,7 @@
     {
      "id": "institutions",
      "label": "Institutioneller Anteil (%)",
-     "value": 92.0,
+     "value": 91.0,
      "status": "fail",
      "rule": "<50 % erfüllt, ≤65 % neutral"
     },
@@ -3428,7 +3428,7 @@
    "flags": [
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:17:53Z"
+   "fetched": "2026-12-28T14:23:57Z"
   },
   {
    "ticker": "INTC",
@@ -3445,7 +3445,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "49 Analysten",
     "Spanne 20.1 PP breit"
    ],
@@ -3474,7 +3474,7 @@
    "ev_fcf": 391.9380838661112,
    "tier": "core",
    "analysts": 42.0,
-   "inst_pct": 69.104,
+   "inst_pct": 69.106,
    "g_hist_pct": null,
    "neglected": false,
    "g_warn": false,
@@ -3484,7 +3484,7 @@
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": null,
-   "pe_peer_ratio": 1.8646230815635736,
+   "pe_peer_ratio": 1.8667044607114796,
    "insider_buys": 2,
    "perf_3m": -52.53264734144829,
    "perf_3y": 15.093193930106729,
@@ -3533,7 +3533,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "31.8 vs. 17.1 (n=22)",
+     "value": "31.8 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -3587,7 +3587,7 @@
     "Quellen widersprechen sich: FMP 61.8 % vs. Datei 41.7 % (> 10 PP)",
     "Quellen weit auseinander: 41.7 bis 61.8 % p.a."
    ],
-   "fetched": "2026-12-25T12:17:55Z"
+   "fetched": "2026-12-28T14:23:59Z"
   },
   {
    "ticker": "ABBV",
@@ -3604,7 +3604,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "29 Analysten",
     "Spanne 2.1 PP"
    ],
@@ -3619,31 +3619,31 @@
    "g_lt": null,
    "g_1y": 16.07,
    "g_hist": -29.02943338974997,
-   "pe_ttm": 50.71404,
-   "pe_fwd": 18.024366,
+   "pe_ttm": 50.278347,
+   "pe_fwd": 18.036665,
    "pe_basis": "Forward",
-   "peg": 1.9877141732250025,
-   "peg_ttm": 5.592708009230377,
-   "peg_fwd": 1.9877141732250025,
-   "peg_low": 1.7782922847126936,
-   "peg_high": 2.25304575,
+   "peg": 1.9890704981363194,
+   "peg_ttm": 5.544660097238637,
+   "peg_fwd": 1.9890704981363194,
+   "peg_low": 1.7795057097402192,
+   "peg_high": 2.254583125,
    "lynch_ratio": 0.63,
-   "fair_gap_pct": -49.69095589948267,
+   "fair_gap_pct": -49.72526107360395,
    "div_yield": 2.364841774314811,
    "ev_fcf": 33.223521426295264,
    "tier": "core",
    "analysts": 28.0,
-   "inst_pct": 77.577,
+   "inst_pct": 77.572995,
    "g_hist_pct": -29.02943338974997,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 181.36377816291164,
+   "eps_outlook_pct": 178.75635738831613,
    "ws_saturated": true,
    "gm_change_pp": 0.24219348753418046,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.8590902419881564,
-   "pe_peer_ratio": 1.0756467019914906,
+   "pe_hist_ratio": 0.8517096340383173,
+   "pe_peer_ratio": 1.0705296230150159,
    "insider_buys": 0,
    "perf_3m": 12.548926165594798,
    "perf_3y": 108.63246941768185,
@@ -3699,7 +3699,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "50.7 vs. 59.0 (4 J.)",
+     "value": "50.3 vs. 59.0 (4 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -3756,7 +3756,7 @@
    "flags": [
     "bereinigt um ca. 0,46 USD Apogee-Verwässerung 2027 (eigene Rechnung); roh 11,0-11,4 %"
    ],
-   "fetched": "2026-12-25T12:17:57Z"
+   "fetched": "2026-12-28T14:24:01Z"
   },
   {
    "ticker": "CSCO",
@@ -3773,7 +3773,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "28 Analysten",
     "Spanne 1.3 PP"
    ],
@@ -3802,7 +3802,7 @@
    "ev_fcf": 51.954599626608015,
    "tier": "core",
    "analysts": 24.0,
-   "inst_pct": 82.658,
+   "inst_pct": 82.648003,
    "g_hist_pct": 2.746874400366228,
    "neglected": false,
    "g_warn": false,
@@ -3811,11 +3811,11 @@
    "gm_change_pp": -0.4137654642971711,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.5002752049843968,
-   "pe_peer_ratio": 1.2909259794608696,
+   "pe_hist_ratio": 1.50027531169646,
+   "pe_peer_ratio": 1.2923669711774832,
    "insider_buys": 0,
    "perf_3m": 24.26506288675119,
-   "perf_3y": 184.49475636195092,
+   "perf_3y": 184.49477953625131,
    "inventory_growth": 79.96207332490519,
    "sales_growth": 24.4,
    "price": 133.23,
@@ -3875,7 +3875,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "22.0 vs. 17.1 (n=22)",
+     "value": "22.0 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -3933,7 +3933,7 @@
     "FY+1→FY+2 (FY2028→FY2029)",
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:17:59Z"
+   "fetched": "2026-12-28T14:24:03Z"
   },
   {
    "ticker": "BAC",
@@ -3950,7 +3950,7 @@
    "quality": "B",
    "quality_why": [
     "FMP",
-    "Datei veraltet (147 Tage)",
+    "Datei veraltet (150 Tage)",
     "23 Analysten",
     "Einzelquelle"
    ],
@@ -3965,11 +3965,11 @@
    "g_lt": null,
    "g_1y": 16.459998000000002,
    "g_hist": 6.09903426261329,
-   "pe_ttm": 11.406251,
+   "pe_ttm": 11.324582,
    "pe_fwd": 9.211482,
    "pe_basis": "Forward",
    "peg": 1.0486142257278606,
-   "peg_ttm": 1.2984617524978752,
+   "peg_ttm": 1.2891647387056355,
    "peg_fwd": 1.0486142257278606,
    "peg_low": 0.8738451881065504,
    "peg_high": 1.3107677821598256,
@@ -3979,20 +3979,20 @@
    "ev_fcf": null,
    "tier": "core",
    "analysts": 23.0,
-   "inst_pct": 71.803004,
+   "inst_pct": 71.795,
    "g_hist_pct": 6.09903426261329,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 23.826442307692307,
+   "eps_outlook_pct": 22.939856801909308,
    "ws_saturated": true,
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.9719150968252154,
+   "pe_hist_ratio": 0.9649562143304368,
    "pe_peer_ratio": 0.9431617364018803,
    "insider_buys": null,
    "perf_3m": -12.232407702517712,
-   "perf_3y": 51.25009568090177,
+   "perf_3y": 51.250114072320116,
    "inventory_growth": null,
    "sales_growth": 3.4000000000000004,
    "price": 47.45,
@@ -4052,7 +4052,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "11.4 vs. 11.7 (4 J.)",
+     "value": "11.3 vs. 11.7 (4 J.)",
      "status": "neutral",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -4093,7 +4093,7 @@
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:18:01Z"
+   "fetched": "2026-12-28T14:24:05Z"
   },
   {
    "ticker": "AMAT",
@@ -4109,7 +4109,7 @@
    "metric": "norm. KGV 23.7",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "35 Analysten",
     "Spanne 9.7 PP breit"
    ],
@@ -4138,7 +4138,7 @@
    "ev_fcf": 96.96322592185929,
    "tier": "core",
    "analysts": 35.0,
-   "inst_pct": 85.85199999999999,
+   "inst_pct": 85.828,
    "g_hist_pct": 15.881159896875797,
    "neglected": false,
    "g_warn": false,
@@ -4147,11 +4147,11 @@
    "gm_change_pp": null,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.0006912874764518,
-   "pe_peer_ratio": 0.7033216126975821,
+   "pe_hist_ratio": 1.000691248677878,
+   "pe_peer_ratio": 0.7041066930462136,
    "insider_buys": 1,
    "perf_3m": -41.73251824935089,
-   "perf_3y": 87.80887066285557,
+   "perf_3y": 87.8088887527555,
    "inventory_growth": 9.112709832134303,
    "sales_growth": 53.1,
    "price": 297.52,
@@ -4218,7 +4218,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "12.0 vs. 17.1 (n=22)",
+     "value": "12.0 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -4260,7 +4260,7 @@
     {
      "id": "insiders",
      "label": "Insider-Transaktionen (6 Monate): Käufe / Verkäufe",
-     "value": "1 / 4",
+     "value": "1 / 3",
      "status": "pass",
      "rule": "Insiderkäufe erfüllt; Verkäufe sind häufig und zählen nicht negativ"
     }
@@ -4270,7 +4270,7 @@
     "PEG-Sicht (nur zum Vergleich): Sehr günstig",
     "Zykliker; Substack sieht FY28 20 % unter Konsens"
    ],
-   "fetched": "2026-12-25T12:18:04Z"
+   "fetched": "2026-12-28T14:24:07Z"
   },
   {
    "ticker": "COST",
@@ -4287,7 +4287,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "36 Analysten",
     "Spanne 0.5 PP"
    ],
@@ -4302,11 +4302,11 @@
    "g_lt": null,
    "g_1y": 9.17,
    "g_hist": 11.490584815226379,
-   "pe_ttm": 47.984035,
+   "pe_ttm": 46.99777,
    "pe_fwd": 41.96449,
    "pe_basis": "Forward",
    "peg": 4.25032252911654,
-   "peg_ttm": 4.86000485168333,
+   "peg_ttm": 4.760112196031394,
    "peg_fwd": 4.25032252911654,
    "peg_low": 4.1549,
    "peg_high": 4.350231083406668,
@@ -4316,16 +4316,16 @@
    "ev_fcf": 22.923183024478693,
    "tier": "core",
    "analysts": 36.0,
-   "inst_pct": 74.477,
+   "inst_pct": 74.469,
    "g_hist_pct": 11.490584815226379,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 14.34438868613137,
+   "eps_outlook_pct": 11.994146559428053,
    "ws_saturated": true,
    "gm_change_pp": null,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.09799745249584,
+   "pe_hist_ratio": 1.0754292172968385,
    "pe_peer_ratio": 1.898867697290973,
    "insider_buys": 0,
    "perf_3m": 18.961699300582467,
@@ -4382,7 +4382,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "48.0 vs. 43.7 (4 J.)",
+     "value": "47.0 vs. 43.7 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -4446,7 +4446,7 @@
    "flags": [
     "nur FY0→FY+1 (FY2027→FY2028), Einzelquelle"
    ],
-   "fetched": "2026-12-25T12:18:06Z"
+   "fetched": "2026-12-28T14:24:09Z"
   },
   {
    "ticker": "CAT",
@@ -4462,7 +4462,7 @@
    "metric": "norm. KGV 27.8",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "26 Analysten",
     "Spanne 4.2 PP"
    ],
@@ -4491,7 +4491,7 @@
    "ev_fcf": 77.39767280813231,
    "tier": "core",
    "analysts": 26.0,
-   "inst_pct": 74.544,
+   "inst_pct": 74.542,
    "g_hist_pct": 14.168748532167829,
    "neglected": false,
    "g_warn": false,
@@ -4500,11 +4500,11 @@
    "gm_change_pp": -4.2114684907238065,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.1811775468378831,
+   "pe_hist_ratio": 1.181177667690368,
    "pe_peer_ratio": 1.128071331854379,
    "insider_buys": 1,
    "perf_3m": -27.209224849867553,
-   "perf_3y": 107.12992724364656,
+   "perf_3y": 107.12994948098196,
    "inventory_growth": 7.773221608129788,
    "sales_growth": 17.299999999999997,
    "price": 588.78,
@@ -4623,7 +4623,7 @@
     "PEG-Sicht (nur zum Vergleich): Fair",
     "Zykliker; Schätzungen vor Nscale-Pause"
    ],
-   "fetched": "2026-12-25T12:18:08Z"
+   "fetched": "2026-12-28T14:24:11Z"
   },
   {
    "ticker": "CVX",
@@ -4640,7 +4640,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "27 Analysten",
     "Spanne 3.0 PP"
    ],
@@ -4655,8 +4655,8 @@
    "g_lt": null,
    "g_1y": -11.03,
    "g_hist": -28.68529133996226,
-   "pe_ttm": 15.099351,
-   "pe_fwd": 12.904166,
+   "pe_ttm": 15.398678,
+   "pe_fwd": 12.904159,
    "pe_basis": "Forward",
    "peg": null,
    "peg_ttm": null,
@@ -4669,20 +4669,20 @@
    "ev_fcf": 16.723363823050253,
    "tier": "core",
    "analysts": 25.0,
-   "inst_pct": 72.283995,
+   "inst_pct": 72.282,
    "g_hist_pct": -28.68529133996226,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 17.011447084233254,
+   "eps_outlook_pct": 19.331130690161547,
    "ws_saturated": true,
    "gm_change_pp": 0.9779216306784804,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.0808764841733791,
-   "pe_peer_ratio": 1.357010677698441,
+   "pe_hist_ratio": 1.1023034812893993,
+   "pe_peer_ratio": 1.3570099415737862,
    "insider_buys": 0,
    "perf_3m": 3.555963638955384,
-   "perf_3y": 59.059232643047665,
+   "perf_3y": 59.05919582954149,
    "inventory_growth": 7.020057306590255,
    "sales_growth": 34.8,
    "price": 209.73,
@@ -4735,7 +4735,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "15.1 vs. 14.0 (4 J.)",
+     "value": "15.4 vs. 14.0 (4 J.)",
      "status": "neutral",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -4793,7 +4793,7 @@
     "Zykliker: KGV auf normalisierten Gewinn 16.8 (Schnitt aus 5 Gewinnjahren (inkl. Forward)); kein PEG",
     "Zykliker, Spitzenjahr 2026: nur FY0→FY+1; Spanne 12,45-22,50 USD EPS 2027; nur zur Anzeige"
    ],
-   "fetched": "2026-12-25T12:18:11Z"
+   "fetched": "2026-12-28T14:24:13Z"
   },
   {
    "ticker": "UNH",
@@ -4810,36 +4810,36 @@
    "quality": "B",
    "quality_why": [
     "FMP",
-    "Datei veraltet (147 Tage)",
+    "Datei veraltet (150 Tage)",
     "26 Analysten",
     "Einzelquelle"
    ],
    "pass": 3,
    "fail": 3,
    "rated": 13,
-   "growth": 15.015967478615998,
-   "growth_low": 12.0127739828928,
-   "growth_high": 18.019160974339197,
+   "growth": 15.016113602169145,
+   "growth_low": 12.012890881735316,
+   "growth_high": 18.019336322602975,
    "growth_basis": "FMP 2J-Forward-CAGR + (Konsens-Datei 2026-07-31 veraltet, ignoriert) + Einzelquelle, ±20 % Spanne angenommen",
-   "g_fmp": 15.015967478615998,
+   "g_fmp": 15.016113602169145,
    "g_lt": null,
    "g_1y": 14.109999,
    "g_hist": -14.517352798270888,
    "pe_ttm": 19.997147,
    "pe_fwd": 14.82387,
    "pe_basis": "Forward",
-   "peg": 0.9872071194287306,
-   "peg_ttm": 1.3317255134228028,
-   "peg_fwd": 0.9872071194287306,
-   "peg_low": 0.8226725995239422,
-   "peg_high": 1.2340088992859133,
+   "peg": 0.9871975128010901,
+   "peg_ttm": 1.331712554246481,
+   "peg_fwd": 0.9871975128010901,
+   "peg_low": 0.8226645940009085,
+   "peg_high": 1.2339968910013628,
    "lynch_ratio": 1.19,
-   "fair_gap_pct": 1.2958659150140939,
+   "fair_gap_pct": 1.2968516464941127,
    "div_yield": 2.648779791636934,
    "ev_fcf": 13.854159442654955,
    "tier": "core",
    "analysts": 26.0,
-   "inst_pct": 89.91900000000001,
+   "inst_pct": 89.917,
    "g_hist_pct": -14.517352798270888,
    "neglected": false,
    "g_warn": false,
@@ -4848,11 +4848,11 @@
    "gm_change_pp": -3.808062914067591,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.8073748890930937,
-   "pe_peer_ratio": 0.8846495281027136,
+   "pe_hist_ratio": 0.8073748536564037,
+   "pe_peer_ratio": 0.8798407001917263,
    "insider_buys": 0,
    "perf_3m": -3.942233819540475,
-   "perf_3y": -28.922040077866928,
+   "perf_3y": -28.922044478526942,
    "inventory_growth": null,
    "sales_growth": -0.4,
    "price": 350.35,
@@ -4957,7 +4957,7 @@
     "EPS-Konsens-Quelle veraltet (Okt 2025)",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:18:13Z"
+   "fetched": "2026-12-28T14:24:15Z"
   },
   {
    "ticker": "LRCX",
@@ -4973,7 +4973,7 @@
    "metric": "norm. KGV 31.5",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "31 Analysten",
     "Spanne 6.4 PP breit"
    ],
@@ -4989,33 +4989,33 @@
    "g_1y": 25.979999999999997,
    "g_hist": 20.160427998514162,
    "pe_ttm": 26.684053,
-   "pe_fwd": 14.615015,
+   "pe_fwd": 14.589648,
    "pe_basis": "Forward",
-   "peg": 0.6272538626609442,
+   "peg": 0.6261651502145923,
    "peg_ttm": 1.1452383261802574,
-   "peg_fwd": 0.6272538626609442,
-   "peg_low": 0.55151,
-   "peg_high": 0.7271151741293531,
-   "lynch_ratio": 1.64,
-   "fair_gap_pct": 59.425084408055696,
+   "peg_fwd": 0.6261651502145923,
+   "peg_low": 0.5505527547169812,
+   "peg_high": 0.7258531343283582,
+   "lynch_ratio": 1.65,
+   "fair_gap_pct": 59.702276573088,
    "div_yield": 0.7372242390393744,
    "ev_fcf": 48.35650860799775,
    "tier": "core",
    "analysts": 30.0,
-   "inst_pct": 89.223,
+   "inst_pct": 89.189005,
    "g_hist_pct": 20.160427998514162,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 82.57973174366614,
+   "eps_outlook_pct": 82.89716840536512,
    "ws_saturated": true,
    "gm_change_pp": 1.7639833623851473,
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": 0.6971876031569881,
-   "pe_peer_ratio": 0.8566576681069521,
+   "pe_peer_ratio": 0.8561253653620748,
    "insider_buys": 0,
    "perf_3m": -45.40936482987108,
-   "perf_3y": 134.10061987415784,
+   "perf_3y": 134.10057317051275,
    "inventory_growth": -0.7400201161051667,
    "sales_growth": 54.400000000000006,
    "price": 179.05,
@@ -5026,7 +5026,7 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.64,
+     "value": 1.65,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
@@ -5082,7 +5082,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "14.6 vs. 17.1 (n=22)",
+     "value": "14.6 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -5134,7 +5134,7 @@
     "PEG-Sicht (nur zum Vergleich): Günstig",
     "Zykliker; FY27 schon halb vorbei"
    ],
-   "fetched": "2026-12-25T12:18:15Z"
+   "fetched": "2026-12-28T14:24:17Z"
   },
   {
    "ticker": "GE",
@@ -5147,35 +5147,35 @@
    "row_hi": 4,
    "stable": true,
    "range_label": "Sehr teuer",
-   "metric": "PEG 2.85",
+   "metric": "PEG 2.88",
    "quality": "B",
    "quality_why": [
     "FMP",
-    "Datei veraltet (147 Tage)",
+    "Datei veraltet (150 Tage)",
     "22 Analysten",
     "Einzelquelle"
    ],
    "pass": 5,
    "fail": 7,
    "rated": 15,
-   "growth": 13.526699400230102,
-   "growth_low": 10.821359520184082,
-   "growth_high": 16.232039280276123,
+   "growth": 13.402473008196637,
+   "growth_low": 10.72197840655731,
+   "growth_high": 16.082967609835965,
    "growth_basis": "FMP 2J-Forward-CAGR + (Konsens-Datei 2026-07-31 veraltet, ignoriert) + Einzelquelle, ±20 % Spanne angenommen",
-   "g_fmp": 13.526699400230102,
+   "g_fmp": 13.402473008196637,
    "g_lt": null,
    "g_1y": 14.89,
    "g_hist": 446.0320482827598,
    "pe_ttm": 41.15657,
    "pe_fwd": 38.538837,
    "pe_basis": "Forward",
-   "peg": 2.849093918605482,
-   "peg_ttm": 3.0426173290507137,
-   "peg_fwd": 2.849093918605482,
-   "peg_low": 2.374244932171235,
-   "peg_high": 3.561367398256852,
+   "peg": 2.875501929862538,
+   "peg_ttm": 3.0708190924786503,
+   "peg_fwd": 2.875501929862538,
+   "peg_low": 2.3962516082187815,
+   "peg_high": 3.5943774123281718,
    "lynch_ratio": 0.36,
-   "fair_gap_pct": -64.90112195074775,
+   "fair_gap_pct": -65.22346274176194,
    "div_yield": 0.5220482061535043,
    "ev_fcf": 60.50568503030421,
    "tier": "core",
@@ -5211,14 +5211,14 @@
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 2.85,
+     "value": 2.88,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 13.5,
+     "value": 13.4,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -5232,7 +5232,7 @@
     {
      "id": "hist_support",
      "label": "Historie stützt Wachstumsprognose",
-     "value": "Historie 446.0 % vs. Prognose 13.5 %",
+     "value": "Historie 446.0 % vs. Prognose 13.4 %",
      "status": "pass",
      "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
     },
@@ -5310,7 +5310,7 @@
    "flags": [
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:18:17Z"
+   "fetched": "2026-12-28T14:24:20Z"
   },
   {
    "ticker": "HSBC",
@@ -5326,7 +5326,7 @@
    "metric": "norm. KGV 12.7",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "17 Analysten",
     "Spanne 1.0 PP"
    ],
@@ -5364,15 +5364,15 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.270285851122956,
+   "pe_hist_ratio": 1.2702857966937469,
    "pe_peer_ratio": 0.8578194342687477,
    "insider_buys": null,
    "perf_3m": -20.59434813903458,
-   "perf_3y": 135.14326208161958,
+   "perf_3y": 135.14320828145833,
    "inventory_growth": null,
    "sales_growth": 6.0,
    "price": 78.41,
-   "mcap": 267646615552.0,
+   "mcap": 267575197696.0,
    "sector": "Financial Services",
    "currency": "USD",
    "tests": [
@@ -5442,7 +5442,7 @@
     {
      "id": "net_cash",
      "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
-     "value": "273.06 (348 % des Kurses)",
+     "value": "273.13 (348 % des Kurses)",
      "status": "pass",
      "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
     },
@@ -5468,7 +5468,7 @@
     "Bank; ADR = 5 Aktien, Quellenlage dünn",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:18:19Z"
+   "fetched": "2026-12-28T14:24:22Z"
   },
   {
    "ticker": "KO",
@@ -5485,7 +5485,7 @@
    "quality": "B",
    "quality_why": [
     "FMP",
-    "Datei veraltet (147 Tage)",
+    "Datei veraltet (150 Tage)",
     "25 Analysten",
     "Einzelquelle"
    ],
@@ -5514,7 +5514,7 @@
    "ev_fcf": 99.49963957509064,
    "tier": "core",
    "analysts": 25.0,
-   "inst_pct": 68.325996,
+   "inst_pct": 68.316,
    "g_hist_pct": 11.551776147388226,
    "neglected": false,
    "g_warn": false,
@@ -5523,11 +5523,11 @@
    "gm_change_pp": 0.5624474933010077,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.170858598845398,
+   "pe_hist_ratio": 1.1708585771268598,
    "pe_peer_ratio": 1.204596532882915,
    "insider_buys": 0,
    "perf_3m": 9.889121987203776,
-   "perf_3y": 73.60749740045156,
+   "perf_3y": 73.60750962255398,
    "inventory_growth": -6.408629441624369,
    "sales_growth": 7.3999999999999995,
    "price": 94.07,
@@ -5645,7 +5645,7 @@
     "EPS-Konsens-Quelle veraltet (Aug 2025)",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:18:21Z"
+   "fetched": "2026-12-28T14:24:24Z"
   },
   {
    "ticker": "PG",
@@ -5661,7 +5661,7 @@
    "metric": "PEG 4.39",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "23 Analysten",
     "Spanne 1.4 PP"
    ],
@@ -5690,7 +5690,7 @@
    "ev_fcf": 34.2694656917908,
    "tier": "core",
    "analysts": 23.0,
-   "inst_pct": 72.193,
+   "inst_pct": 72.188,
    "g_hist_pct": 3.9127071473470387,
    "neglected": false,
    "g_warn": false,
@@ -5699,11 +5699,11 @@
    "gm_change_pp": -0.9834161731300952,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.126350489718867,
+   "pe_hist_ratio": 1.1263504863624365,
    "pe_peer_ratio": 1.0735012134077209,
    "insider_buys": 0,
    "perf_3m": 22.286874547693046,
-   "perf_3y": 30.375118819243596,
+   "perf_3y": 30.375162906268116,
    "inventory_growth": 8.19758972321547,
    "sales_growth": 4.0,
    "price": 176.49,
@@ -5818,7 +5818,7 @@
     }
    ],
    "flags": [],
-   "fetched": "2026-12-25T12:18:23Z"
+   "fetched": "2026-12-28T14:24:26Z"
   },
   {
    "ticker": "MS",
@@ -5834,7 +5834,7 @@
    "metric": "norm. KGV 19.6",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "22 Analysten",
     "Spanne 9.3 PP breit"
    ],
@@ -5849,31 +5849,31 @@
    "g_lt": null,
    "g_1y": 5.91,
    "g_hist": 18.408680655257537,
-   "pe_ttm": 13.343354,
-   "pe_fwd": 12.407173,
+   "pe_ttm": 13.3751,
+   "pe_fwd": 12.411738,
    "pe_basis": "Forward",
-   "peg": 2.7881287640449437,
-   "peg_ttm": 2.9985065168539324,
-   "peg_fwd": 2.7881287640449437,
-   "peg_low": 1.3634256043956046,
+   "peg": 2.789154606741573,
+   "peg_ttm": 3.005640449438202,
+   "peg_fwd": 2.789154606741573,
+   "peg_low": 1.3639272527472528,
    "peg_high": null,
    "lynch_ratio": 0.58,
-   "fair_gap_pct": -64.13365075186749,
+   "fair_gap_pct": -64.14684228751848,
    "div_yield": 2.727380528874659,
    "ev_fcf": null,
    "tier": "core",
    "analysts": 22.0,
-   "inst_pct": 62.931996999999996,
+   "inst_pct": 62.931000000000004,
    "g_hist_pct": 18.408680655257537,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 7.545490506329111,
+   "eps_outlook_pct": 7.761697065820772,
    "ws_saturated": true,
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.8781350860868101,
-   "pe_peer_ratio": 1.2703678767996862,
+   "pe_hist_ratio": 0.8802242699685175,
+   "pe_peer_ratio": 1.2708352862053252,
    "insider_buys": 0,
    "perf_3m": -9.779318390068859,
    "perf_3y": 97.07454020911474,
@@ -5936,7 +5936,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "13.3 vs. 15.2 (4 J.)",
+     "value": "13.4 vs. 15.2 (4 J.)",
      "status": "neutral",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -5989,7 +5989,7 @@
     "Bank; Konsens sieht 2029 Rückgang (Marktzyklus)",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:18:25Z"
+   "fetched": "2026-12-28T14:24:28Z"
   },
   {
    "ticker": "HD",
@@ -6002,10 +6002,10 @@
    "row_hi": 4,
    "stable": true,
    "range_label": "Sehr teuer",
-   "metric": "PEG 2.98",
+   "metric": "PEG 2.99",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "32 Analysten",
     "Spanne 2.2 PP"
    ],
@@ -6020,34 +6020,34 @@
    "g_lt": null,
    "g_1y": 4.5300003,
    "g_hist": -5.176454930934304,
-   "pe_ttm": 23.326315,
-   "pe_fwd": 21.193045,
+   "pe_ttm": 23.083334,
+   "pe_fwd": 21.219305,
    "pe_basis": "Forward",
-   "peg": 2.984935915492958,
-   "peg_ttm": 3.2853964788732397,
-   "peg_fwd": 2.984935915492958,
-   "peg_low": 2.5845176829268297,
-   "peg_high": 3.532174166666667,
+   "peg": 2.9886345070422533,
+   "peg_ttm": 3.2511738028169015,
+   "peg_fwd": 2.9886345070422533,
+   "peg_low": 2.5877201219512194,
+   "peg_high": 3.536550833333333,
    "lynch_ratio": 0.47,
-   "fair_gap_pct": -66.49844323927968,
+   "fair_gap_pct": -66.53990316836484,
    "div_yield": 2.8038507821901324,
    "ev_fcf": 33.83447866655085,
    "tier": "core",
    "analysts": 32.0,
-   "inst_pct": 76.47500000000001,
+   "inst_pct": 76.47,
    "g_hist_pct": -5.176454930934304,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 10.065894736842118,
+   "eps_outlook_pct": 8.784583333333341,
    "ws_saturated": true,
    "gm_change_pp": -0.10348890868667127,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.0260090633222485,
-   "pe_peer_ratio": 1.5946961810369484,
+   "pe_hist_ratio": 1.0153215533164692,
+   "pe_peer_ratio": 1.588095227314426,
    "insider_buys": 0,
    "perf_3m": 17.609692986187973,
-   "perf_3y": 3.580036174757173,
+   "perf_3y": 3.5800263246459796,
    "inventory_growth": 10.089121999061867,
    "sales_growth": 4.9,
    "price": 332.4,
@@ -6065,7 +6065,7 @@
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 2.98,
+     "value": 2.99,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -6100,14 +6100,14 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "23.3 vs. 22.7 (4 J.)",
+     "value": "23.1 vs. 22.7 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "21.2 vs. 13.3 (n=10)",
+     "value": "21.2 vs. 13.4 (n=10)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -6165,7 +6165,7 @@
     "Schätzungen sinken seit Monaten",
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:18:28Z"
+   "fetched": "2026-12-28T14:24:30Z"
   },
   {
    "ticker": "ORCL",
@@ -6181,7 +6181,7 @@
    "metric": "PEG 0.34",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "42 Analysten",
     "Spanne 11.8 PP breit"
    ],
@@ -6210,7 +6210,7 @@
    "ev_fcf": null,
    "tier": "core",
    "analysts": 41.0,
-   "inst_pct": 44.173,
+   "inst_pct": 44.171003,
    "g_hist_pct": 23.834995611269672,
    "neglected": false,
    "g_warn": true,
@@ -6219,11 +6219,11 @@
    "gm_change_pp": -4.687530242278797,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.5864363936063277,
-   "pe_peer_ratio": 0.6473924457583561,
+   "pe_hist_ratio": 0.5864364335498609,
+   "pe_peer_ratio": 0.6481150953653658,
    "insider_buys": 1,
    "perf_3m": -12.247655755713149,
-   "perf_3y": 17.953549915473733,
+   "perf_3y": 17.95355875819933,
    "inventory_growth": null,
    "sales_growth": 37.6,
    "price": 120.04,
@@ -6290,7 +6290,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "11.0 vs. 17.1 (n=22)",
+     "value": "11.0 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -6336,7 +6336,7 @@
     "Quellen weit auseinander: 26.2 bis 38.0 % p.a.",
     "Free Cashflow negativ"
    ],
-   "fetched": "2026-12-25T12:18:30Z"
+   "fetched": "2026-12-28T14:24:32Z"
   },
   {
    "ticker": "GS",
@@ -6353,7 +6353,7 @@
    "quality": "B",
    "quality_why": [
     "FMP",
-    "Datei veraltet (147 Tage)",
+    "Datei veraltet (150 Tage)",
     "21 Analysten",
     "Einzelquelle"
    ],
@@ -6369,30 +6369,30 @@
    "g_1y": 4.4499997,
    "g_hist": 19.517798624784866,
    "pe_ttm": 11.778432,
-   "pe_fwd": 11.017062,
+   "pe_fwd": 11.04323,
    "pe_basis": "Forward",
-   "peg": 2.295203721492005,
+   "peg": 2.300655346524523,
    "peg_ttm": 2.453821260127294,
-   "peg_fwd": 2.295203721492005,
-   "peg_low": 1.9126697679100042,
-   "peg_high": 2.8690046518650063,
+   "peg_fwd": 2.300655346524523,
+   "peg_low": 1.917212788770436,
+   "peg_high": 2.875819183155654,
    "lynch_ratio": 0.66,
-   "fair_gap_pct": -56.43088277366741,
+   "fair_gap_pct": -56.53412400468212,
    "div_yield": 2.4414360526861896,
    "ev_fcf": null,
    "tier": "core",
    "analysts": 21.0,
-   "inst_pct": 75.087,
+   "inst_pct": 75.084996,
    "g_hist_pct": 19.517798624784866,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 6.910826743350129,
+   "eps_outlook_pct": 6.657498202731849,
    "ws_saturated": true,
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.8333328015577683,
-   "pe_peer_ratio": 1.1280346990817733,
+   "pe_hist_ratio": 0.8333328433747565,
+   "pe_peer_ratio": 1.1307140351884024,
    "insider_buys": 0,
    "perf_3m": -8.476289028870498,
    "perf_3y": 126.51734291230431,
@@ -6509,7 +6509,7 @@
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:18:32Z"
+   "fetched": "2026-12-28T14:24:34Z"
   },
   {
    "ticker": "MRK",
@@ -6522,10 +6522,10 @@
    "row_hi": 4,
    "stable": false,
    "range_label": "Teuer bis Sehr teuer",
-   "metric": "PEG 3.44",
+   "metric": "PEG 3.48",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "26 Analysten",
     "Spanne 7.6 PP breit"
    ],
@@ -6538,33 +6538,33 @@
    "growth_basis": "Konsens-Datei 1J/3J Stand 2026-12-20",
    "g_fmp": null,
    "g_lt": null,
-   "g_1y": 217.71002,
+   "g_1y": 215.97,
    "g_hist": 8.433903046142621,
-   "pe_ttm": 138.86,
-   "pe_fwd": 15.489177,
+   "pe_ttm": 140.26262,
+   "pe_fwd": 15.6600485,
    "pe_basis": "Forward",
-   "peg": 3.4420393333333332,
-   "peg_ttm": 30.85777777777778,
-   "peg_fwd": 3.4420393333333332,
-   "peg_low": 1.8661659036144576,
-   "peg_high": 22.127395714285715,
+   "peg": 3.480010777777778,
+   "peg_ttm": 31.16947111111111,
+   "peg_fwd": 3.480010777777778,
+   "peg_low": 1.886752831325301,
+   "peg_high": 22.37149785714286,
    "lynch_ratio": 0.45,
-   "fair_gap_pct": -70.9474557621751,
+   "fair_gap_pct": -71.26445681186748,
    "div_yield": 2.5349272648710928,
    "ev_fcf": 27.568676761375972,
    "tier": "core",
    "analysts": 26.0,
-   "inst_pct": 82.39,
+   "inst_pct": 82.38799999999999,
    "g_hist_pct": 8.433903046142621,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 796.497,
+   "eps_outlook_pct": 795.6717171717173,
    "ws_saturated": true,
    "gm_change_pp": -1.5219018990027138,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.7342782855918312,
-   "pe_peer_ratio": 0.9243532980085096,
+   "pe_hist_ratio": 0.741695204855383,
+   "pe_peer_ratio": 0.929470376984984,
    "insider_buys": 0,
    "perf_3m": -3.8298941258252617,
    "perf_3y": 39.452016295988,
@@ -6585,7 +6585,7 @@
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 3.44,
+     "value": 3.48,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -6620,14 +6620,14 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "138.9 vs. 189.1 (4 J.)",
+     "value": "140.3 vs. 189.1 (4 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "15.5 vs. 16.8 (n=8)",
+     "value": "15.7 vs. 16.8 (n=8)",
      "status": "neutral",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -6683,10 +6683,10 @@
    ],
    "flags": [
     "Keytruda-Patentablauf 2028, Konsens stagniert ab 2028; aktuelle FY27-Schätzungen sinken",
-    "Trailing-KGV 139 vs. Forward 15: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
+    "Trailing-KGV 140 vs. Forward 16: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:18:34Z"
+   "fetched": "2026-12-28T14:24:36Z"
   },
   {
    "ticker": "PM",
@@ -6702,7 +6702,7 @@
    "metric": "PEG 1.96",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "16 Analysten",
     "Spanne 1.7 PP"
    ],
@@ -6717,11 +6717,11 @@
    "g_lt": null,
    "g_1y": 7.9,
    "g_hist": 7.709372585660357,
-   "pe_ttm": 27.113234,
+   "pe_ttm": 26.915329,
    "pe_fwd": 20.475386,
    "pe_basis": "Forward",
    "peg": 1.959367081339713,
-   "peg_ttm": 2.594567846889952,
+   "peg_ttm": 2.5756295693779907,
    "peg_fwd": 1.959367081339713,
    "peg_low": 1.8119810619469026,
    "peg_high": 2.1328527083333335,
@@ -6731,16 +6731,16 @@
    "ev_fcf": 28.667745238673817,
    "tier": "core",
    "analysts": 16.0,
-   "inst_pct": 84.285,
+   "inst_pct": 84.282,
    "g_hist_pct": 7.709372585660357,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 32.418676470588224,
+   "eps_outlook_pct": 31.45211678832116,
    "ws_saturated": false,
    "gm_change_pp": 2.306985304719632,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.3992289238409894,
+   "pe_hist_ratio": 1.3890156234471975,
    "pe_peer_ratio": 0.926498786592279,
    "insider_buys": null,
    "perf_3m": -1.6961838872781798,
@@ -6797,7 +6797,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "27.1 vs. 19.4 (4 J.)",
+     "value": "26.9 vs. 19.4 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -6847,7 +6847,7 @@
    "flags": [
     "FY2029+ nur 1 Analyst"
    ],
-   "fetched": "2026-12-25T12:18:36Z"
+   "fetched": "2026-12-28T14:24:38Z"
   },
   {
    "ticker": "NVS",
@@ -6863,7 +6863,7 @@
    "metric": "PEG 1.18",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "10 Analysten",
     "Spanne 7.8 PP breit"
    ],
@@ -6901,11 +6901,11 @@
    "gm_change_pp": 1.5070205283597033,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.6225171675090937,
-   "pe_peer_ratio": 0.9153256043385207,
+   "pe_hist_ratio": 1.6225172705024997,
+   "pe_peer_ratio": 0.9103500256783201,
    "insider_buys": null,
    "perf_3m": 7.000066784624304,
-   "perf_3y": 67.58125057725127,
+   "perf_3y": 67.58127866770639,
    "inventory_growth": 9.540450812510915,
    "sales_growth": 4.7,
    "price": 152.55,
@@ -7015,7 +7015,7 @@
    "flags": [
     "FY28 nur 4 Analysten; USD-Wert wechselkursabhängig"
    ],
-   "fetched": "2026-12-25T12:18:38Z"
+   "fetched": "2026-12-28T14:24:40Z"
   },
   {
    "ticker": "PLTR",
@@ -7028,11 +7028,11 @@
    "row_hi": 3,
    "stable": false,
    "range_label": "Fair bis Teuer",
-   "metric": "PEG 1.41",
+   "metric": "PEG 1.40",
    "quality": "B",
    "quality_why": [
     "FMP",
-    "Datei veraltet (147 Tage)",
+    "Datei veraltet (150 Tage)",
     "33 Analysten",
     "Einzelquelle"
    ],
@@ -7047,31 +7047,31 @@
    "g_lt": null,
    "g_1y": 50.43,
    "g_hist": null,
-   "pe_ttm": 139.7047,
-   "pe_fwd": 81.79497,
+   "pe_ttm": 136.94737,
+   "pe_fwd": 81.11763,
    "pe_basis": "Forward",
-   "peg": 1.4131140911018798,
-   "peg_ttm": 2.4135797123363547,
-   "peg_fwd": 1.4131140911018798,
-   "peg_low": 1.177595075918233,
-   "peg_high": 1.7663926138773494,
+   "peg": 1.4014121649508346,
+   "peg_ttm": 2.365943263825915,
+   "peg_fwd": 1.4014121649508346,
+   "peg_low": 1.1678434707923622,
+   "peg_high": 1.7517652061885431,
    "lynch_ratio": 0.71,
-   "fair_gap_pct": -63.32292804802056,
+   "fair_gap_pct": -63.0166709752245,
    "div_yield": 0.0,
    "ev_fcf": 185.23812347509187,
    "tier": "core",
    "analysts": 33.0,
-   "inst_pct": 66.79399599999999,
+   "inst_pct": 66.79899999999999,
    "g_hist_pct": null,
    "neglected": false,
    "g_warn": true,
-   "eps_outlook_pct": 70.79865771812082,
+   "eps_outlook_pct": 68.82565789473682,
    "ws_saturated": true,
    "gm_change_pp": 2.118344726698666,
    "inventory_red": null,
    "debt_relapse": true,
-   "pe_hist_ratio": 0.4812015532886634,
-   "pe_peer_ratio": 4.794404129115031,
+   "pe_hist_ratio": 0.4717041528509585,
+   "pe_peer_ratio": 4.760009331346144,
    "insider_buys": 1,
    "perf_3m": 11.285752614775578,
    "perf_3y": 1112.3471330061848,
@@ -7092,7 +7092,7 @@
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 1.41,
+     "value": 1.4,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -7120,7 +7120,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "139.7 vs. 290.3 (3 J.)",
+     "value": "136.9 vs. 290.3 (3 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -7134,7 +7134,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "81.8 vs. 17.1 (n=22)",
+     "value": "81.1 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -7179,7 +7179,7 @@
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Quellen weit auseinander: 46.3 bis 69.5 % p.a."
    ],
-   "fetched": "2026-12-25T12:18:40Z"
+   "fetched": "2026-12-28T14:24:42Z"
   },
   {
    "ticker": "NFLX",
@@ -7196,7 +7196,7 @@
    "quality": "A",
    "quality_why": [
     "FMP",
-    "Datei 4 Tage alt",
+    "Datei 7 Tage alt",
     "44 Analysten",
     "Spanne 0.4 PP"
    ],
@@ -7225,7 +7225,7 @@
    "ev_fcf": 10.937465186108062,
    "tier": "core",
    "analysts": 44.0,
-   "inst_pct": 82.835996,
+   "inst_pct": 82.821,
    "g_hist_pct": 36.48946982486683,
    "neglected": false,
    "g_warn": false,
@@ -7235,7 +7235,7 @@
    "inventory_red": null,
    "debt_relapse": true,
    "pe_hist_ratio": 0.49792560026926,
-   "pe_peer_ratio": 0.9569403088154438,
+   "pe_peer_ratio": 0.9591396112015204,
    "insider_buys": 0,
    "perf_3m": -5.734414182471692,
    "perf_3y": 34.71491272571514,
@@ -7348,7 +7348,7 @@
    "flags": [
     "FY+1→FY+2 (2027→2028)"
    ],
-   "fetched": "2026-12-25T12:18:42Z"
+   "fetched": "2026-12-28T14:24:44Z"
   },
   {
    "ticker": "RY",
@@ -7364,7 +7364,7 @@
    "metric": "norm. KGV 20.0",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "12 Analysten",
     "Spanne 3.3 PP"
    ],
@@ -7380,33 +7380,33 @@
    "g_1y": 10.319999600000001,
    "g_hist": 16.171502589867526,
    "pe_ttm": 16.018356,
-   "pe_fwd": 13.15416,
+   "pe_fwd": 14.384094,
    "pe_basis": "Forward",
-   "peg": 1.4697385474860336,
+   "peg": 1.607161340782123,
    "peg_ttm": 1.7897604469273745,
-   "peg_fwd": 1.4697385474860336,
-   "peg_low": 1.2409584905660378,
-   "peg_high": 1.8019397260273973,
-   "lynch_ratio": 0.9,
-   "fair_gap_pct": -31.9606877216029,
+   "peg_fwd": 1.607161340782123,
+   "peg_low": 1.35699,
+   "peg_high": 1.9704238356164383,
+   "lynch_ratio": 0.82,
+   "fair_gap_pct": -37.77849338303824,
    "div_yield": 2.870395634379263,
    "ev_fcf": null,
    "tier": "core",
    "analysts": 3.0,
-   "inst_pct": 50.178003000000004,
+   "inst_pct": 50.176995999999995,
    "g_hist_pct": 16.171502589867526,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 21.774082167832187,
+   "eps_outlook_pct": 11.361590909090902,
    "ws_saturated": false,
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.608623519652112,
-   "pe_peer_ratio": 1.3468517212005795,
+   "pe_hist_ratio": 1.6086234648750883,
+   "pe_peer_ratio": 1.472784409024288,
    "insider_buys": 57,
    "perf_3m": -6.199582011334959,
-   "perf_3y": 99.81905680426696,
+   "perf_3y": 99.81910667448453,
    "inventory_growth": null,
    "sales_growth": 7.000000000000001,
    "price": 183.25,
@@ -7417,14 +7417,14 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.9,
+     "value": 0.82,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 1.47,
+     "value": 1.61,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -7473,7 +7473,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "13.2 vs. 9.8 (n=20)",
+     "value": "14.4 vs. 9.8 (n=20)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -7506,7 +7506,7 @@
     "Kurs in USD, Bilanz in CAD: Nettocash nicht berechnet",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:18:44Z"
+   "fetched": "2026-12-28T14:24:46Z"
   },
   {
    "ticker": "RTX",
@@ -7519,10 +7519,10 @@
    "row_hi": 4,
    "stable": true,
    "range_label": "Sehr teuer",
-   "metric": "PEG 2.38",
+   "metric": "PEG 2.39",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "24 Analysten",
     "Spanne 1.3 PP"
    ],
@@ -7537,31 +7537,31 @@
    "g_lt": null,
    "g_1y": 4.65,
    "g_hist": 12.323650810265118,
-   "pe_ttm": 33.49921,
-   "pe_fwd": 26.113155,
+   "pe_ttm": 34.37073,
+   "pe_fwd": 26.152088,
    "pe_basis": "Forward",
-   "peg": 2.38476301369863,
-   "peg_ttm": 3.059288584474886,
-   "peg_fwd": 2.38476301369863,
-   "peg_low": 2.251134051724138,
-   "peg_high": 2.535257766990291,
+   "peg": 2.3883185388127854,
+   "peg_ttm": 3.1388794520547947,
+   "peg_fwd": 2.3883185388127854,
+   "peg_low": 2.254490344827586,
+   "peg_high": 2.5390376699029122,
    "lynch_ratio": 0.47,
-   "fair_gap_pct": -58.06711215094461,
+   "fair_gap_pct": -58.12953826096028,
    "div_yield": 1.381398429368909,
    "ev_fcf": 38.14710804099207,
    "tier": "core",
    "analysts": 24.0,
-   "inst_pct": 82.858,
+   "inst_pct": 82.848,
    "g_hist_pct": 12.323650810265118,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 28.284786053882737,
+   "eps_outlook_pct": 31.42634146341463,
    "ws_saturated": true,
    "gm_change_pp": 0.9907705845703205,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.0291169652408945,
-   "pe_peer_ratio": 1.6105044378884568,
+   "pe_hist_ratio": 1.055890569443958,
+   "pe_peer_ratio": 1.612905594289524,
    "insider_buys": 0,
    "perf_3m": 14.290730438468668,
    "perf_3y": 165.7607562316034,
@@ -7582,7 +7582,7 @@
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 2.38,
+     "value": 2.39,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -7617,14 +7617,14 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "33.5 vs. 32.6 (4 J.)",
+     "value": "34.4 vs. 32.6 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "26.1 vs. 16.2 (n=10)",
+     "value": "26.2 vs. 16.2 (n=10)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -7679,7 +7679,7 @@
     }
    ],
    "flags": [],
-   "fetched": "2026-12-25T12:18:46Z"
+   "fetched": "2026-12-28T14:24:48Z"
   },
   {
    "ticker": "DELL",
@@ -7695,7 +7695,7 @@
    "metric": "PEG 0.82",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "26 Analysten",
     "Spanne 1.9 PP"
    ],
@@ -7710,11 +7710,11 @@
    "g_lt": null,
    "g_1y": 8.01,
    "g_hist": 38.8859258627138,
-   "pe_ttm": 15.391756,
+   "pe_ttm": 15.586425,
    "pe_fwd": 10.5842905,
    "pe_basis": "Forward",
    "peg": 0.823680194552529,
-   "peg_ttm": 1.1978020233463034,
+   "peg_ttm": 1.2129513618677041,
    "peg_fwd": 0.823680194552529,
    "peg_low": 0.7669775724637681,
    "peg_high": 0.8894361764705881,
@@ -7724,17 +7724,17 @@
    "ev_fcf": 49.700727004899946,
    "tier": "core",
    "analysts": 26.0,
-   "inst_pct": 78.288,
+   "inst_pct": 78.25700599999999,
    "g_hist_pct": 38.8859258627138,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 45.42077435470442,
+   "eps_outlook_pct": 47.25999156829681,
    "ws_saturated": true,
    "gm_change_pp": -2.236237436473637,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.06118110550298,
-   "pe_peer_ratio": 0.6203971476113138,
+   "pe_hist_ratio": 1.0746024753161851,
+   "pe_peer_ratio": 0.6210896638089444,
    "insider_buys": 0,
    "perf_3m": -31.17908589377295,
    "perf_3y": 404.9521094695477,
@@ -7790,14 +7790,14 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "15.4 vs. 14.5 (4 J.)",
+     "value": "15.6 vs. 14.5 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "10.6 vs. 17.1 (n=22)",
+     "value": "10.6 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -7847,7 +7847,7 @@
    "flags": [
     "FY28-Konsens streut stark (28,48-34,78)"
    ],
-   "fetched": "2026-12-25T12:18:49Z"
+   "fetched": "2026-12-28T14:24:50Z"
   },
   {
    "ticker": "ARM",
@@ -7863,7 +7863,7 @@
    "metric": "PEG 1.61",
    "quality": "B",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "41 Analysten",
     "Spanne 5.1 PP breit"
    ],
@@ -7879,15 +7879,15 @@
    "g_1y": 36.66,
    "g_hist": 18.509379279561156,
    "pe_ttm": 212.40228,
-   "pe_fwd": 59.74323,
+   "pe_fwd": 59.719673,
    "pe_basis": "Forward",
-   "peg": 1.6081623149394344,
+   "peg": 1.6075282099596229,
    "peg_ttm": 5.71742341857335,
-   "peg_fwd": 1.6081623149394344,
-   "peg_low": 1.5048672544080604,
-   "peg_high": 1.7266829479768784,
+   "peg_fwd": 1.6075282099596229,
+   "peg_low": 1.5042738790931989,
+   "peg_high": 1.7260021098265896,
    "lynch_ratio": 0.62,
-   "fair_gap_pct": -49.78510535838119,
+   "fair_gap_pct": -49.765297609717315,
    "div_yield": 0.0,
    "ev_fcf": 171.11830654853486,
    "tier": "core",
@@ -7896,13 +7896,13 @@
    "g_hist_pct": 18.509379279561156,
    "neglected": false,
    "g_warn": true,
-   "eps_outlook_pct": 255.52528735632185,
+   "eps_outlook_pct": 255.66551724137932,
    "ws_saturated": true,
    "gm_change_pp": 0.5603659043827918,
    "inventory_red": null,
    "debt_relapse": false,
    "pe_hist_ratio": 0.8480677515772865,
-   "pe_peer_ratio": 3.501843555889426,
+   "pe_peer_ratio": 3.5043701442576705,
    "insider_buys": 0,
    "perf_3m": -36.20451876342177,
    "perf_3y": 145.91124032365408,
@@ -7972,7 +7972,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "59.7 vs. 17.1 (n=22)",
+     "value": "59.7 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -8017,7 +8017,7 @@
     "Trailing-KGV 212 vs. Forward 60: Einmaleffekt im Basisjahr möglich (Rating nutzt Forward)",
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer"
    ],
-   "fetched": "2026-12-25T12:18:51Z"
+   "fetched": "2026-12-28T14:24:52Z"
   },
   {
    "ticker": "KLAC",
@@ -8030,10 +8030,10 @@
    "row_hi": 4,
    "stable": false,
    "range_label": "Fair bis Sehr teuer",
-   "metric": "norm. KGV 38.0",
+   "metric": "norm. KGV 38.1",
    "quality": "A",
    "quality_why": [
-    "Datei 5 Tage alt",
+    "Datei 8 Tage alt",
     "26 Analysten",
     "Spanne 4.7 PP"
    ],
@@ -8048,34 +8048,34 @@
    "g_lt": null,
    "g_1y": 22.16,
    "g_hist": 14.86507049039818,
-   "pe_ttm": 34.824123,
-   "pe_fwd": 19.493261,
+   "pe_ttm": 34.39206,
+   "pe_fwd": 19.663313,
    "pe_basis": "Forward",
-   "peg": 0.939434265060241,
-   "peg_ttm": 1.6782709879518072,
-   "peg_fwd": 0.939434265060241,
-   "peg_low": 0.8438641125541125,
-   "peg_high": 1.0594163586956522,
-   "lynch_ratio": 1.1,
-   "fair_gap_pct": 6.447043416696663,
+   "peg": 0.9476295421686747,
+   "peg_ttm": 1.6574486746987953,
+   "peg_fwd": 0.9476295421686747,
+   "peg_low": 0.8512256709956709,
+   "peg_high": 1.0686583152173914,
+   "lynch_ratio": 1.09,
+   "fair_gap_pct": 5.526469522201083,
    "div_yield": 0.6637806637806639,
    "ev_fcf": 64.55533103668523,
    "tier": "core",
    "analysts": 26.0,
-   "inst_pct": 92.20099400000001,
+   "inst_pct": 92.187,
    "g_hist_pct": 14.86507049039818,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 78.64698492462313,
+   "eps_outlook_pct": 74.9047146401985,
    "ws_saturated": true,
    "gm_change_pp": 0.39164373999715707,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.8154421555845726,
-   "pe_peer_ratio": 1.142595578044921,
+   "pe_hist_ratio": 0.8053249799977079,
+   "pe_peer_ratio": 1.1538497040061442,
    "insider_buys": 0,
    "perf_3m": -28.790020917802494,
-   "perf_3y": 143.87540359614118,
+   "perf_3y": 143.87541996554495,
    "inventory_growth": 13.585577754954702,
    "sales_growth": 28.9,
    "price": 138.6,
@@ -8086,14 +8086,14 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.1,
+     "value": 1.09,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 0.94,
+     "value": 0.95,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -8128,21 +8128,21 @@
     {
      "id": "pe_norm",
      "label": "KGV auf normalisierten Gewinn",
-     "value": "38.0 (Schnitt aus 5 Gewinnjahren (inkl. Forward))",
+     "value": "38.1 (Schnitt aus 5 Gewinnjahren (inkl. Forward))",
      "status": "fail",
      "rule": "≤14 erfüllt, ≤20 neutral, >20 verfehlt"
     },
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "34.8 vs. 42.7 (4 J.)",
+     "value": "34.4 vs. 42.7 (4 J.)",
      "status": "neutral",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "19.5 vs. 17.1 (n=22)",
+     "value": "19.7 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -8190,11 +8190,11 @@
     }
    ],
    "flags": [
-    "Zykliker: KGV auf normalisierten Gewinn 38.0 (Schnitt aus 5 Gewinnjahren (inkl. Forward)); kein PEG",
+    "Zykliker: KGV auf normalisierten Gewinn 38.1 (Schnitt aus 5 Gewinnjahren (inkl. Forward)); kein PEG",
     "PEG-Sicht (nur zum Vergleich): Fair",
     "Zykliker; FY27 schon halb vorbei"
    ],
-   "fetched": "2026-12-25T12:18:53Z"
+   "fetched": "2026-12-28T14:24:54Z"
   },
   {
    "ticker": "AM",
@@ -8241,7 +8241,7 @@
    "ev_fcf": null,
    "tier": "ext",
    "analysts": 7.0,
-   "inst_pct": 61.758,
+   "inst_pct": 61.757,
    "g_hist_pct": 8.142526799205418,
    "neglected": false,
    "g_warn": true,
@@ -8250,11 +8250,11 @@
    "gm_change_pp": 1.5455305413365181,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.9766256196357929,
+   "pe_hist_ratio": 0.9766257212427999,
    "pe_peer_ratio": 1.4129371173926382,
    "insider_buys": 0,
    "perf_3m": 8.849207836788908,
-   "perf_3y": 103.64670689698205,
+   "perf_3y": 103.6467251147474,
    "inventory_growth": null,
    "sales_growth": 12.0,
    "price": 21.71,
@@ -8360,7 +8360,7 @@
     "Quellen weit auseinander: 8.1 bis 81.4 % p.a.",
     "Kategorie unsicher: Stalwart bis Fast Grower je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:18:55Z"
+   "fetched": "2026-12-28T14:24:56Z"
   },
   {
    "ticker": "HMY",
@@ -8393,11 +8393,11 @@
    "g_lt": null,
    "g_1y": 33.42,
    "g_hist": 81.32144746106604,
-   "pe_ttm": 5.451852,
+   "pe_ttm": 5.372263,
    "pe_fwd": 4.1197414,
    "pe_basis": "Forward",
    "peg": 0.07180912375012362,
-   "peg_ttm": 0.0950284682760328,
+   "peg_ttm": 0.09364119276642228,
    "peg_fwd": 0.07180912375012362,
    "peg_low": 0.0506599615307191,
    "peg_high": 0.12327173548773188,
@@ -8407,17 +8407,17 @@
    "ev_fcf": 1.0490766301587888,
    "tier": "ext",
    "analysts": 3.0,
-   "inst_pct": 15.098,
+   "inst_pct": 15.110000000000001,
    "g_hist_pct": 81.32144746106604,
    "neglected": true,
    "g_warn": true,
-   "eps_outlook_pct": 32.33481481481482,
+   "eps_outlook_pct": 30.402919708029195,
    "ws_saturated": false,
    "gm_change_pp": 12.270323127359852,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 10.5547964690947,
-   "pe_peer_ratio": 0.5206067901369906,
+   "pe_hist_ratio": 10.400711790296484,
+   "pe_peer_ratio": 0.5042596889881069,
    "insider_buys": null,
    "perf_3m": -14.59194697332553,
    "perf_3y": 156.26182105316286,
@@ -8473,7 +8473,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "5.5 vs. 0.5 (4 J.)",
+     "value": "5.4 vs. 0.5 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -8487,7 +8487,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "4.1 vs. 7.9 (n=6)",
+     "value": "4.1 vs. 8.2 (n=6)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -8512,7 +8512,7 @@
     "Quellen weit auseinander: 33.4 bis 81.3 % p.a.",
     "Kurs in USD, Bilanz in ZAR: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:18:57Z"
+   "fetched": "2026-12-28T14:24:59Z"
   },
   {
    "ticker": "AMKR",
@@ -8568,11 +8568,11 @@
    "gm_change_pp": -0.7791342397901513,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.6783169837633731,
-   "pe_peer_ratio": 0.64832741205596,
+   "pe_hist_ratio": 0.6783169596450447,
+   "pe_peer_ratio": 0.6490511053159069,
    "insider_buys": 0,
    "perf_3m": -41.46318817796954,
-   "perf_3y": -3.652140625920197,
+   "perf_3y": -3.6521579958442296,
    "inventory_growth": 40.81148885529575,
    "sales_growth": 0.2,
    "price": 30.58,
@@ -8625,7 +8625,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "11.1 vs. 17.1 (n=22)",
+     "value": "11.1 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -8685,7 +8685,7 @@
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle",
     "Free Cashflow negativ"
    ],
-   "fetched": "2026-12-25T12:19:00Z"
+   "fetched": "2026-12-28T14:25:01Z"
   },
   {
    "ticker": "CBC",
@@ -8732,7 +8732,7 @@
    "ev_fcf": null,
    "tier": "ext",
    "analysts": 5.0,
-   "inst_pct": 38.364,
+   "inst_pct": 38.365,
    "g_hist_pct": 14.369128179627966,
    "neglected": true,
    "g_warn": false,
@@ -8835,7 +8835,7 @@
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:19:02Z"
+   "fetched": "2026-12-28T14:25:03Z"
   },
   {
    "ticker": "PACS",
@@ -8892,7 +8892,7 @@
    "inventory_red": null,
    "debt_relapse": true,
    "pe_hist_ratio": null,
-   "pe_peer_ratio": 1.0841114590599987,
+   "pe_peer_ratio": 1.0782183847098323,
    "insider_buys": 0,
    "perf_3m": 24.76534561846435,
    "perf_3y": null,
@@ -8999,7 +8999,7 @@
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:19:05Z"
+   "fetched": "2026-12-28T14:25:05Z"
   },
   {
    "ticker": "ELPC",
@@ -9032,11 +9032,11 @@
    "g_lt": null,
    "g_1y": -13.05,
    "g_hist": 32.515444427556275,
-   "pe_ttm": 12.123595,
+   "pe_ttm": 11.988889,
    "pe_fwd": 14.862259,
    "pe_basis": "Forward",
    "peg": 1.5270402949505977,
-   "peg_ttm": 1.2456530386572855,
+   "peg_ttm": 1.2318125121282018,
    "peg_fwd": 1.5270402949505977,
    "peg_low": 0.4570830650373794,
    "peg_high": null,
@@ -9050,7 +9050,7 @@
    "g_hist_pct": 32.515444427556275,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": -18.42696629213484,
+   "eps_outlook_pct": -19.333333333333336,
    "ws_saturated": false,
    "gm_change_pp": 0.08365860963863625,
    "inventory_red": true,
@@ -9151,7 +9151,7 @@
     "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle",
     "Kurs in USD, Bilanz in BRL: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:19:07Z"
+   "fetched": "2026-12-28T14:25:08Z"
   },
   {
    "ticker": "GAP",
@@ -9182,11 +9182,11 @@
    "g_lt": null,
    "g_1y": 7.6,
    "g_hist": null,
-   "pe_ttm": 5.2754817,
+   "pe_ttm": 5.3641458,
    "pe_fwd": 7.6513996,
    "pe_basis": "Forward",
    "peg": 1.006763105263158,
-   "peg_ttm": 0.6941423289473685,
+   "peg_ttm": 0.7058086578947369,
    "peg_fwd": 1.006763105263158,
    "peg_low": 0.838969254385965,
    "peg_high": 1.2584538815789474,
@@ -9196,17 +9196,17 @@
    "ev_fcf": 17.240950148958586,
    "tier": "ext",
    "analysts": 18.0,
-   "inst_pct": 64.872,
+   "inst_pct": 64.87899999999999,
    "g_hist_pct": null,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": -31.05206611570247,
+   "eps_outlook_pct": -29.89327731092436,
    "ws_saturated": false,
    "gm_change_pp": -0.4853228232755882,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.43896108485736807,
-   "pe_peer_ratio": 0.5757387728713658,
+   "pe_hist_ratio": 0.4463385919397258,
+   "pe_peer_ratio": 0.5726460497662629,
    "insider_buys": 0,
    "perf_3m": -15.534535337160992,
    "perf_3y": 0.015041930626824573,
@@ -9255,14 +9255,14 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "5.3 vs. 12.0 (3 J.)",
+     "value": "5.4 vs. 12.0 (3 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "7.7 vs. 13.3 (n=10)",
+     "value": "7.7 vs. 13.4 (n=10)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -9321,7 +9321,7 @@
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:19:10Z"
+   "fetched": "2026-12-28T14:25:10Z"
   },
   {
    "ticker": "SSL",
@@ -9378,7 +9378,7 @@
    "inventory_red": false,
    "debt_relapse": null,
    "pe_hist_ratio": 16.192653310329813,
-   "pe_peer_ratio": 0.5091146342593029,
+   "pe_peer_ratio": 0.49312838786320073,
    "insider_buys": null,
    "perf_3m": -20.11577275224066,
    "perf_3y": 12.565348755529438,
@@ -9434,7 +9434,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "4.0 vs. 7.9 (n=6)",
+     "value": "4.0 vs. 8.2 (n=6)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -9480,7 +9480,7 @@
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle",
     "Kurs in USD, Bilanz in ZAR: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:19:12Z"
+   "fetched": "2026-12-28T14:25:12Z"
   },
   {
    "ticker": "EDU",
@@ -9513,31 +9513,31 @@
    "g_lt": null,
    "g_1y": 17.27,
    "g_hist": 44.22495703074083,
-   "pe_ttm": 14.003125,
-   "pe_fwd": 9.115987,
+   "pe_ttm": 13.916149,
+   "pe_fwd": 9.193681,
    "pe_basis": "Forward",
-   "peg": 0.29647917293260295,
-   "peg_ttm": 0.4554235233630605,
-   "peg_fwd": 0.29647917293260295,
-   "peg_low": 0.20612766211764694,
-   "peg_high": 0.5278510133178923,
-   "lynch_ratio": 3.76,
-   "fair_gap_pct": 229.09217619551234,
+   "peg": 0.29900601427867174,
+   "peg_ttm": 0.4525948036045762,
+   "peg_fwd": 0.29900601427867174,
+   "peg_low": 0.20788445297096522,
+   "peg_high": 0.5323497973364215,
+   "lynch_ratio": 3.73,
+   "fair_gap_pct": 226.3110825794369,
    "div_yield": 3.5706315554563717,
    "ev_fcf": 4.25641453587964,
    "tier": "ext",
    "analysts": 20.0,
-   "inst_pct": 34.285,
+   "inst_pct": 34.308997000000005,
    "g_hist_pct": 44.22495703074083,
    "neglected": false,
    "g_warn": true,
-   "eps_outlook_pct": 53.610625,
+   "eps_outlook_pct": 51.36645962732918,
    "ws_saturated": false,
    "gm_change_pp": -0.8090272735509458,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.49231937964660977,
-   "pe_peer_ratio": 0.41249287774555216,
+   "pe_hist_ratio": 0.4892614764943885,
+   "pe_peer_ratio": 0.41600848408017754,
    "insider_buys": 0,
    "perf_3m": -17.7073816649016,
    "perf_3y": -36.32736397271936,
@@ -9551,7 +9551,7 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 3.76,
+     "value": 3.73,
      "status": "pass",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
@@ -9593,7 +9593,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "14.0 vs. 28.4 (4 J.)",
+     "value": "13.9 vs. 28.4 (4 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -9607,7 +9607,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "9.1 vs. 22.1 (n=8)",
+     "value": "9.2 vs. 22.1 (n=8)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -9660,7 +9660,7 @@
     "Quellen weit auseinander: 17.3 bis 44.2 % p.a.",
     "Kategorie unsicher: Stalwart bis Fast Grower je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:19:15Z"
+   "fetched": "2026-12-28T14:25:14Z"
   },
   {
    "ticker": "SUPN",
@@ -9692,14 +9692,14 @@
    "g_1y": -1.8499999999999999,
    "g_hist": null,
    "pe_ttm": null,
-   "pe_fwd": 9.099793,
+   "pe_fwd": 8.96479,
    "pe_basis": "Forward",
    "peg": null,
    "peg_ttm": null,
    "peg_fwd": null,
    "peg_low": null,
    "peg_high": null,
-   "lynch_ratio": -0.2,
+   "lynch_ratio": -0.21,
    "fair_gap_pct": null,
    "div_yield": 0.0,
    "ev_fcf": 18.527326768161206,
@@ -9715,7 +9715,7 @@
    "inventory_red": true,
    "debt_relapse": false,
    "pe_hist_ratio": null,
-   "pe_peer_ratio": 0.543051685105332,
+   "pe_peer_ratio": 0.5320869051517443,
    "insider_buys": 2,
    "perf_3m": 22.194289369226073,
    "perf_3y": 186.88049228589767,
@@ -9729,7 +9729,7 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": -0.2,
+     "value": -0.21,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
@@ -9764,7 +9764,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "9.1 vs. 16.8 (n=8)",
+     "value": "9.0 vs. 16.8 (n=8)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -9815,7 +9815,7 @@
     "Wachstum nur 1-Jahres-Konsens – PEG grob",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:19:18Z"
+   "fetched": "2026-12-28T14:25:17Z"
   },
   {
    "ticker": "UGP",
@@ -9862,7 +9862,7 @@
    "ev_fcf": 5.5793432559704,
    "tier": "ext",
    "analysts": 8.0,
-   "inst_pct": 6.6610000000000005,
+   "inst_pct": 6.6599995,
    "g_hist_pct": 10.983756722037064,
    "neglected": true,
    "g_warn": false,
@@ -9871,11 +9871,11 @@
    "gm_change_pp": -0.6826279078083655,
    "inventory_red": false,
    "debt_relapse": true,
-   "pe_hist_ratio": 3.7592394769348862,
+   "pe_hist_ratio": 3.759239277195026,
    "pe_peer_ratio": 0.9613987798628683,
    "insider_buys": null,
    "perf_3m": -20.215350896482576,
-   "perf_3y": 16.822799965470516,
+   "perf_3y": 16.82278842705496,
    "inventory_growth": 8.3503102824658,
    "sales_growth": 20.0,
    "price": 5.64,
@@ -9974,7 +9974,7 @@
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle",
     "Kurs in USD, Bilanz in BRL: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:19:20Z"
+   "fetched": "2026-12-28T14:25:19Z"
   },
   {
    "ticker": "SGHC",
@@ -9987,7 +9987,7 @@
    "row_hi": 4,
    "stable": false,
    "range_label": "Günstig bis Sehr teuer",
-   "metric": "PEG 1.16",
+   "metric": "PEG 1.18",
    "quality": "C",
    "quality_why": [
     "Historie + Konsens nächstes GJ",
@@ -10008,15 +10008,15 @@
    "g_1y": 19.15,
    "g_hist": 3.2305423587787763,
    "pe_ttm": 14.444444,
-   "pe_fwd": 13.019674,
+   "pe_fwd": 13.163223,
    "pe_basis": "Forward",
-   "peg": 1.1634815449316427,
+   "peg": 1.1763095629214473,
    "peg_ttm": 1.2908037498326455,
-   "peg_fwd": 1.1634815449316427,
-   "peg_low": 0.6798785378590079,
-   "peg_high": 4.030182103825363,
-   "lynch_ratio": 1.25,
-   "fair_gap_pct": -14.051064724129137,
+   "peg_fwd": 1.1763095629214473,
+   "peg_low": 0.6873745691906006,
+   "peg_high": 4.074617057482577,
+   "lynch_ratio": 1.24,
+   "fair_gap_pct": -14.988364328482561,
    "div_yield": 5.128205128205128,
    "ev_fcf": null,
    "tier": "ext",
@@ -10025,16 +10025,16 @@
    "g_hist_pct": 3.2305423587787763,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 10.943209876543204,
+   "eps_outlook_pct": 9.733333333333327,
    "ws_saturated": false,
    "gm_change_pp": 3.264649593234786,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.738556796143811,
-   "pe_peer_ratio": 0.9796810418769955,
+   "pe_hist_ratio": 0.738556735787424,
+   "pe_peer_ratio": 0.9851619373196004,
    "insider_buys": null,
    "perf_3m": 4.490657466382797,
-   "perf_3y": 306.84733531976,
+   "perf_3y": 306.8473690498289,
    "inventory_growth": null,
    "sales_growth": 9.700000000000001,
    "price": 11.7,
@@ -10045,14 +10045,14 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.25,
+     "value": 1.24,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 1.16,
+     "value": 1.18,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -10094,7 +10094,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "13.0 vs. 13.3 (n=10)",
+     "value": "13.2 vs. 13.4 (n=10)",
      "status": "neutral",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -10139,7 +10139,7 @@
     "Quellen weit auseinander: 3.2 bis 19.1 % p.a.",
     "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:19:23Z"
+   "fetched": "2026-12-28T14:25:21Z"
   },
   {
    "ticker": "CMBT",
@@ -10172,7 +10172,7 @@
    "g_lt": null,
    "g_1y": -50.68,
    "g_hist": -11.503609926017033,
-   "pe_ttm": 4.8329415,
+   "pe_ttm": 4.913876,
    "pe_fwd": 9.509259,
    "pe_basis": "Forward",
    "peg": null,
@@ -10186,20 +10186,20 @@
    "ev_fcf": null,
    "tier": "ext",
    "analysts": 4.0,
-   "inst_pct": 17.761,
+   "inst_pct": 17.76,
    "g_hist_pct": -11.503609926017033,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": -49.17647058823529,
+   "eps_outlook_pct": -48.325358851674636,
    "ws_saturated": false,
    "gm_change_pp": -13.218176573378607,
    "inventory_red": true,
    "debt_relapse": true,
-   "pe_hist_ratio": 0.7565513747025239,
+   "pe_hist_ratio": 0.7692209913950523,
    "pe_peer_ratio": 1.0,
    "insider_buys": null,
-   "perf_3m": 16.151199561577823,
-   "perf_3y": 82.58139220041765,
+   "perf_3m": 16.15118703371541,
+   "perf_3y": 82.58137672249686,
    "inventory_growth": 191.22641509433964,
    "sales_growth": 76.8,
    "price": 20.54,
@@ -10245,7 +10245,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "4.8 vs. 6.4 (4 J.)",
+     "value": "4.9 vs. 6.4 (4 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -10304,7 +10304,7 @@
     "Quellen weit auseinander: -50.7 bis -11.5 % p.a.",
     "Free Cashflow negativ"
    ],
-   "fetched": "2026-12-25T12:19:25Z"
+   "fetched": "2026-12-28T14:25:24Z"
   },
   {
    "ticker": "AG",
@@ -10317,7 +10317,7 @@
    "row_hi": 4,
    "stable": true,
    "range_label": "Sehr teuer",
-   "metric": "PEG 2.80",
+   "metric": "PEG 2.41",
    "quality": "C",
    "quality_why": [
     "2 Analysten",
@@ -10335,34 +10335,34 @@
    "g_lt": null,
    "g_1y": 5.45,
    "g_hist": null,
-   "pe_ttm": 14.443037,
-   "pe_fwd": 15.281181,
+   "pe_ttm": 14.086419,
+   "pe_fwd": 13.114943,
    "pe_basis": "Forward",
-   "peg": 2.8038864220183486,
-   "peg_ttm": 2.650098532110092,
-   "peg_fwd": 2.8038864220183486,
-   "peg_low": 2.336572018348624,
-   "peg_high": 3.5048580275229355,
-   "lynch_ratio": 0.39,
-   "fair_gap_pct": -64.3352172845803,
+   "peg": 2.4064115596330273,
+   "peg_ttm": 2.5846640366972475,
+   "peg_fwd": 2.4064115596330273,
+   "peg_low": 2.0053429663608564,
+   "peg_high": 3.0080144495412844,
+   "lynch_ratio": 0.46,
+   "fair_gap_pct": -58.444348557214475,
    "div_yield": 0.5258545135845749,
    "ev_fcf": 6.5901654890706265,
    "tier": "ext",
    "analysts": 2.0,
-   "inst_pct": 54.055,
+   "inst_pct": 54.11,
    "g_hist_pct": null,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": -5.484810126582285,
+   "eps_outlook_pct": 7.407407407407396,
    "ws_saturated": false,
    "gm_change_pp": 19.40559812785987,
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": null,
-   "pe_peer_ratio": 1.931064554176233,
+   "pe_peer_ratio": 1.6052796610672582,
    "insider_buys": null,
    "perf_3m": -35.43406723458019,
-   "perf_3y": 87.0452914755091,
+   "perf_3y": 87.04526223345069,
    "inventory_growth": 35.55274774486597,
    "sales_growth": 38.3,
    "price": 11.41,
@@ -10373,14 +10373,14 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.39,
+     "value": 0.46,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 2.8,
+     "value": 2.41,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -10408,7 +10408,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "15.3 vs. 7.9 (n=6)",
+     "value": "13.1 vs. 8.2 (n=6)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -10459,7 +10459,7 @@
     "Wachstum nur 1-Jahres-Konsens – PEG grob",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:19:28Z"
+   "fetched": "2026-12-28T14:25:26Z"
   },
   {
    "ticker": "VIST",
@@ -10469,54 +10469,54 @@
    "row": 0,
    "row_label": "Sehr günstig",
    "row_lo": 0,
-   "row_hi": 0,
-   "stable": true,
-   "range_label": "Sehr günstig",
-   "metric": "PEG 0.19",
+   "row_hi": 1,
+   "stable": false,
+   "range_label": "Sehr günstig bis Günstig",
+   "metric": "PEG 0.22",
    "quality": "B",
    "quality_why": [
     "Historie + Konsens nächstes GJ",
     "12 Analysten",
     "stetige EPS-Historie",
-    "Spanne 22.1 PP breit",
+    "Spanne 28.3 PP breit",
     "kein Mehrjahreskonsens (max. B)"
    ],
    "pass": 8,
    "fail": 2,
    "rated": 14,
-   "growth": 23.452381312072596,
-   "growth_low": 12.379999999999999,
+   "growth": 20.357381312072594,
+   "growth_low": 6.1899999999999995,
    "growth_high": 34.52476262414519,
    "growth_basis": "EPS-Historie (bis 3 Intervalle) + Konsens nächstes GJ",
    "g_fmp": null,
    "g_lt": null,
-   "g_1y": 12.379999999999999,
+   "g_1y": 6.1899999999999995,
    "g_hist": 34.52476262414519,
    "pe_ttm": 7.3201694,
-   "pe_fwd": 4.46664,
+   "pe_fwd": 4.508681,
    "pe_basis": "Forward",
-   "peg": 0.19045571281500123,
-   "peg_ttm": 0.31212904577121947,
-   "peg_fwd": 0.19045571281500123,
-   "peg_low": 0.12937496627062156,
-   "peg_high": 0.36079483037156707,
-   "lynch_ratio": 5.25,
-   "fair_gap_pct": 425.0564476222081,
+   "peg": 0.22147647238528684,
+   "peg_ttm": 0.3595830567686473,
+   "peg_fwd": 0.22147647238528684,
+   "peg_low": 0.1305926719637115,
+   "peg_high": 0.7283814216478192,
+   "lynch_ratio": 4.52,
+   "fair_gap_pct": 351.51522833557294,
    "div_yield": 0.0,
    "ev_fcf": 11.483161413695415,
    "tier": "ext",
    "analysts": 12.0,
-   "inst_pct": 63.858000000000004,
+   "inst_pct": 63.803,
    "g_hist_pct": 34.52476262414519,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": 63.88536671368126,
+   "eps_outlook_pct": 62.35722143864599,
    "ws_saturated": false,
    "gm_change_pp": -2.135946132919152,
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": 0.9151334291923743,
-   "pe_peer_ratio": 0.46971483266992725,
+   "pe_peer_ratio": 0.4741358921867624,
    "insider_buys": null,
    "perf_3m": -20.58148012592296,
    "perf_3y": 75.87258937085224,
@@ -10530,21 +10530,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 5.25,
+     "value": 4.52,
      "status": "pass",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 0.19,
+     "value": 0.22,
      "status": "pass",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 23.5,
+     "value": 20.4,
      "status": "pass",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -10558,7 +10558,7 @@
     {
      "id": "hist_support",
      "label": "Historie stützt Wachstumsprognose",
-     "value": "Historie 34.5 % vs. Prognose 23.5 %",
+     "value": "Historie 34.5 % vs. Prognose 20.4 %",
      "status": "pass",
      "rule": "Historie ≥ 60 % der Prognose erfüllt, ≥ 30 % neutral, darunter verfehlt (nur Wachstumskategorien)"
     },
@@ -10628,10 +10628,10 @@
    ],
    "flags": [
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
-    "Quellen weit auseinander: 12.4 bis 34.5 % p.a.",
-    "Kategorie unsicher: Stalwart bis Fast Grower je nach Quelle"
+    "Quellen weit auseinander: 6.2 bis 34.5 % p.a.",
+    "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:19:30Z"
+   "fetched": "2026-12-28T14:25:28Z"
   },
   {
    "ticker": "ACT",
@@ -10687,7 +10687,7 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.293957253780148,
+   "pe_hist_ratio": 1.2939572134219826,
    "pe_peer_ratio": 0.8584181073891795,
    "insider_buys": 0,
    "perf_3m": -1.8577568193460015,
@@ -10793,7 +10793,7 @@
     {
      "id": "insiders",
      "label": "Insider-Transaktionen (6 Monate): Käufe / Verkäufe",
-     "value": "0 / 6",
+     "value": "0 / 5",
      "status": "neutral",
      "rule": "Insiderkäufe erfüllt; Verkäufe sind häufig und zählen nicht negativ"
     }
@@ -10802,7 +10802,7 @@
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:19:33Z"
+   "fetched": "2026-12-28T14:25:30Z"
   },
   {
    "ticker": "BVN",
@@ -10835,31 +10835,31 @@
    "g_lt": null,
    "g_1y": -18.56,
    "g_hist": 9.096799609250073,
-   "pe_ttm": 4.4745765,
-   "pe_fwd": 6.074517,
+   "pe_ttm": 4.5128207,
+   "pe_fwd": 6.587587,
    "pe_basis": "Forward",
    "peg": null,
    "peg_ttm": null,
    "peg_fwd": null,
-   "peg_low": 0.6677641875086632,
+   "peg_low": 0.7241653419848249,
    "peg_high": null,
-   "lynch_ratio": 0.42,
+   "lynch_ratio": 0.39,
    "fair_gap_pct": null,
    "div_yield": 7.291666666666667,
    "ev_fcf": 13.014694196908794,
    "tier": "ext",
    "analysts": 7.0,
-   "inst_pct": 60.132,
+   "inst_pct": 60.146,
    "g_hist_pct": 9.096799609250073,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": -26.338559322033895,
+   "eps_outlook_pct": -31.49508547008546,
    "ws_saturated": false,
    "gm_change_pp": 14.06436625278726,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.09275643812628961,
-   "pe_peer_ratio": 0.7676294431982024,
+   "pe_hist_ratio": 0.09354922768039213,
+   "pe_peer_ratio": 0.8063259921610849,
    "insider_buys": null,
    "perf_3m": -31.340242571337285,
    "perf_3y": 50.96988213729783,
@@ -10873,7 +10873,7 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.42,
+     "value": 0.39,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
@@ -10915,7 +10915,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "6.1 vs. 7.9 (n=6)",
+     "value": "6.6 vs. 8.2 (n=6)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -10967,7 +10967,7 @@
     "Quellen weit auseinander: -18.6 bis 9.1 % p.a.",
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:19:35Z"
+   "fetched": "2026-12-28T14:25:32Z"
   },
   {
    "ticker": "BILI",
@@ -11012,7 +11012,7 @@
    "ev_fcf": null,
    "tier": "ext",
    "analysts": 31.0,
-   "inst_pct": 10.735,
+   "inst_pct": 10.722,
    "g_hist_pct": null,
    "neglected": false,
    "g_warn": false,
@@ -11022,7 +11022,7 @@
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": null,
-   "pe_peer_ratio": 0.6045166140835638,
+   "pe_peer_ratio": 0.6059059534389335,
    "insider_buys": null,
    "perf_3m": -10.852197501754324,
    "perf_3y": 10.024652911919517,
@@ -11116,7 +11116,7 @@
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Kurs in USD, Bilanz in CNY: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:19:37Z"
+   "fetched": "2026-12-28T14:25:35Z"
   },
   {
    "ticker": "REYN",
@@ -11172,11 +11172,11 @@
    "gm_change_pp": -1.9049108323129609,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.8825568929382869,
-   "pe_peer_ratio": 1.0203189581230045,
+   "pe_hist_ratio": 0.8825569422127144,
+   "pe_peer_ratio": 1.0148380626803997,
    "insider_buys": 0,
    "perf_3m": 7.892380602891391,
-   "perf_3y": -3.945442090291462,
+   "perf_3y": -3.945411630550222,
    "inventory_growth": 2.998236331569659,
    "sales_growth": 1.4000000000000001,
    "price": 23.11,
@@ -11236,7 +11236,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "13.6 vs. 13.3 (n=10)",
+     "value": "13.6 vs. 13.4 (n=10)",
      "status": "neutral",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -11293,7 +11293,7 @@
    "flags": [
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ"
    ],
-   "fetched": "2026-12-25T12:19:40Z"
+   "fetched": "2026-12-28T14:25:37Z"
   },
   {
    "ticker": "HAFN",
@@ -11455,7 +11455,7 @@
     "Wachstum aus Vergangenheit, kein Konsens",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:19:43Z"
+   "fetched": "2026-12-28T14:25:39Z"
   },
   {
    "ticker": "PEGA",
@@ -11509,11 +11509,11 @@
    "gm_change_pp": 1.9566548231408234,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.28786868850725145,
-   "pe_peer_ratio": 0.6977611979666726,
+   "pe_hist_ratio": 0.287868708125441,
+   "pe_peer_ratio": 0.6985400715213471,
    "insider_buys": 0,
    "perf_3m": -15.007518108626062,
-   "perf_3y": 16.709137014093265,
+   "perf_3y": 16.70914620731365,
    "inventory_growth": null,
    "sales_growth": 3.1,
    "price": 28.26,
@@ -11566,7 +11566,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "11.9 vs. 17.1 (n=22)",
+     "value": "11.9 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -11617,7 +11617,7 @@
     "Wachstum nur 1-Jahres-Konsens – PEG grob",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:19:45Z"
+   "fetched": "2026-12-28T14:25:41Z"
   },
   {
    "ticker": "TRMD",
@@ -11664,7 +11664,7 @@
    "ev_fcf": 45.578425064544255,
    "tier": "ext",
    "analysts": 2.0,
-   "inst_pct": 41.978002,
+   "inst_pct": 41.976002,
    "g_hist_pct": -25.163755979530656,
    "neglected": true,
    "g_warn": false,
@@ -11673,11 +11673,11 @@
    "gm_change_pp": -8.333173892450858,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.5735226618820248,
+   "pe_hist_ratio": 1.573522594279309,
    "pe_peer_ratio": 0.5277404895586502,
    "insider_buys": null,
    "perf_3m": 4.066680634968622,
-   "perf_3y": 93.86752762172091,
+   "perf_3y": 93.8674900302382,
    "inventory_growth": -2.777777777777779,
    "sales_growth": 45.800000000000004,
    "price": 38.14,
@@ -11780,7 +11780,7 @@
    "flags": [
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ"
    ],
-   "fetched": "2026-12-25T12:19:48Z"
+   "fetched": "2026-12-28T14:25:44Z"
   },
   {
    "ticker": "BMA",
@@ -11836,7 +11836,7 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1048.5200371073408,
+   "pe_hist_ratio": 1048.520078743149,
    "pe_peer_ratio": 0.680121333952655,
    "insider_buys": null,
    "perf_3m": -10.877033835503958,
@@ -11926,7 +11926,7 @@
     "Kurs in USD, Bilanz in ARS: Nettocash nicht berechnet",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:19:50Z"
+   "fetched": "2026-12-28T14:25:46Z"
   },
   {
    "ticker": "DLO",
@@ -11973,7 +11973,7 @@
    "ev_fcf": 6.562180980442728,
    "tier": "ext",
    "analysts": 10.0,
-   "inst_pct": 63.318,
+   "inst_pct": 63.307,
    "g_hist_pct": 22.91789212788069,
    "neglected": false,
    "g_warn": true,
@@ -11983,7 +11983,7 @@
    "inventory_red": null,
    "debt_relapse": true,
    "pe_hist_ratio": 0.563970510602347,
-   "pe_peer_ratio": 0.6810239765427853,
+   "pe_peer_ratio": 0.6817841672311958,
    "insider_buys": 0,
    "perf_3m": -5.959306939380548,
    "perf_3y": -21.983664409608938,
@@ -12053,7 +12053,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "11.6 vs. 17.1 (n=22)",
+     "value": "11.6 vs. 17.0 (n=22)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -12097,7 +12097,7 @@
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer"
    ],
-   "fetched": "2026-12-25T12:19:53Z"
+   "fetched": "2026-12-28T14:25:48Z"
   },
   {
    "ticker": "BWLP",
@@ -12151,11 +12151,11 @@
    "gm_change_pp": -3.0046693863759035,
    "inventory_red": true,
    "debt_relapse": true,
-   "pe_hist_ratio": 1.320879073207392,
+   "pe_hist_ratio": 1.320879145164833,
    "pe_peer_ratio": null,
    "insider_buys": null,
    "perf_3m": -1.7229475849069198,
-   "perf_3y": 138.7134698786431,
+   "perf_3y": 138.71349324248538,
    "inventory_growth": 61.506270695903844,
    "sales_growth": 19.7,
    "price": 23.26,
@@ -12246,7 +12246,7 @@
     "Wachstum aus Vergangenheit, kein Konsens",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:19:55Z"
+   "fetched": "2026-12-28T14:25:50Z"
   },
   {
    "ticker": "COLM",
@@ -12302,11 +12302,11 @@
    "gm_change_pp": 0.32950603568669123,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.8101113255027171,
-   "pe_peer_ratio": 1.1597988578679725,
+   "pe_hist_ratio": 0.8101113623132977,
+   "pe_peer_ratio": 1.1535687116731779,
    "insider_buys": 0,
    "perf_3m": 16.745031539849077,
-   "perf_3y": -11.450444636737899,
+   "perf_3y": -11.450453597531162,
    "inventory_growth": -0.1533637936902199,
    "sales_growth": 2.0,
    "price": 66.76,
@@ -12359,7 +12359,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "15.4 vs. 13.3 (n=10)",
+     "value": "15.4 vs. 13.4 (n=10)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -12416,7 +12416,7 @@
    "flags": [
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ"
    ],
-   "fetched": "2026-12-25T12:19:58Z"
+   "fetched": "2026-12-28T14:25:52Z"
   },
   {
    "ticker": "WOR",
@@ -12472,7 +12472,7 @@
    "gm_change_pp": -0.266124112789484,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.9291807484280158,
+   "pe_hist_ratio": 0.9291806758413236,
    "pe_peer_ratio": 0.939519497045527,
    "insider_buys": 0,
    "perf_3m": 12.11247206383117,
@@ -12588,7 +12588,7 @@
     "Quellen weit auseinander: -15.4 bis 11.5 % p.a.",
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:20:00Z"
+   "fetched": "2026-12-28T14:25:55Z"
   },
   {
    "ticker": "SBLK",
@@ -12621,7 +12621,7 @@
    "g_lt": null,
    "g_1y": -13.600000000000001,
    "g_hist": -49.05190763708474,
-   "pe_ttm": 7.8579235,
+   "pe_ttm": 7.9447517,
    "pe_fwd": 7.456418,
    "pe_basis": "Forward",
    "peg": null,
@@ -12635,20 +12635,20 @@
    "ev_fcf": 21.92328618123498,
    "tier": "ext",
    "analysts": 5.0,
-   "inst_pct": 39.518002,
+   "inst_pct": 39.546,
    "g_hist_pct": -49.05190763708474,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 5.384699453551911,
+   "eps_outlook_pct": 6.549171270718235,
    "ws_saturated": false,
    "gm_change_pp": -12.9703514863083,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.7722610104885366,
+   "pe_hist_ratio": 0.7807943267553483,
    "pe_peer_ratio": 0.4598676138425775,
    "insider_buys": null,
    "perf_3m": 1.6114951379056386,
-   "perf_3y": 70.98044894248213,
+   "perf_3y": 70.98046833053309,
    "inventory_growth": -34.49846670653653,
    "sales_growth": 39.1,
    "price": 28.76,
@@ -12752,7 +12752,7 @@
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
     "Quellen weit auseinander: -49.1 bis -13.6 % p.a."
    ],
-   "fetched": "2026-12-25T12:20:03Z"
+   "fetched": "2026-12-28T14:25:57Z"
   },
   {
    "ticker": "AD",
@@ -12808,11 +12808,11 @@
    "gm_change_pp": 22.141530378520187,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.1302054362975782,
-   "pe_peer_ratio": 2.1962783369296237,
+   "pe_hist_ratio": 0.13020543301663504,
+   "pe_peer_ratio": 2.2013259664864524,
    "insider_buys": 0,
    "perf_3m": 11.654804753574188,
-   "perf_3y": 98.25319353310802,
+   "perf_3y": 98.2531736215417,
    "inventory_growth": null,
    "sales_growth": 14.299999999999999,
    "price": 37.65,
@@ -12917,7 +12917,7 @@
     "Quellen weit auseinander: -87.3 bis 17.0 % p.a.",
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:20:05Z"
+   "fetched": "2026-12-28T14:26:00Z"
   },
   {
    "ticker": "LIF",
@@ -12972,7 +12972,7 @@
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": null,
-   "pe_peer_ratio": 1.3433480409844771,
+   "pe_peer_ratio": 1.3448475486482676,
    "insider_buys": 1,
    "perf_3m": 2.147728941024929,
    "perf_3y": null,
@@ -13028,7 +13028,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "22.9 vs. 17.1 (n=22)",
+     "value": "22.9 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -13070,7 +13070,7 @@
     {
      "id": "insiders",
      "label": "Insider-Transaktionen (6 Monate): Käufe / Verkäufe",
-     "value": "1 / 26",
+     "value": "1 / 25",
      "status": "pass",
      "rule": "Insiderkäufe erfüllt; Verkäufe sind häufig und zählen nicht negativ"
     }
@@ -13080,7 +13080,7 @@
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Kategorie unsicher: Stalwart bis Fast Grower je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:20:08Z"
+   "fetched": "2026-12-28T14:26:02Z"
   },
   {
    "ticker": "AYA",
@@ -13125,7 +13125,7 @@
    "ev_fcf": 34.698130141367464,
    "tier": "ext",
    "analysts": null,
-   "inst_pct": 52.989,
+   "inst_pct": 52.998,
    "g_hist_pct": 217.48021039363988,
    "neglected": false,
    "g_warn": true,
@@ -13135,7 +13135,7 @@
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": 0.08392204085384629,
-   "pe_peer_ratio": 1.2323705568017977,
+   "pe_peer_ratio": 1.1936740078389152,
    "insider_buys": null,
    "perf_3m": -16.617098054809254,
    "perf_3y": 206.42076201051478,
@@ -13198,7 +13198,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "9.8 vs. 7.9 (n=6)",
+     "value": "9.8 vs. 8.2 (n=6)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -13244,7 +13244,7 @@
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Quellen weit auseinander: 174.0 bis 261.0 % p.a."
    ],
-   "fetched": "2026-12-25T12:20:11Z"
+   "fetched": "2026-12-28T14:26:04Z"
   },
   {
    "ticker": "CRK",
@@ -13257,7 +13257,7 @@
    "row_hi": 4,
    "stable": false,
    "range_label": "Günstig bis Sehr teuer",
-   "metric": "PEG 5.86",
+   "metric": "PEG 4.78",
    "quality": "C",
    "quality_why": [
     "Historie + Konsens nächstes GJ",
@@ -13277,16 +13277,16 @@
    "g_lt": null,
    "g_1y": 39.75,
    "g_hist": -29.666093698426167,
-   "pe_ttm": 7.413793,
-   "pe_fwd": 29.561392,
+   "pe_ttm": 7.1192055,
+   "pe_fwd": 24.114494,
    "pe_basis": "Forward",
-   "peg": 5.863083435312413,
-   "peg_ttm": 1.4704208425345844,
-   "peg_fwd": 5.863083435312413,
-   "peg_low": 0.7436828176100629,
+   "peg": 4.782768359566443,
+   "peg_ttm": 1.4119935840516247,
+   "peg_fwd": 4.782768359566443,
+   "peg_low": 0.6066539371069183,
    "peg_high": null,
-   "lynch_ratio": 0.17,
-   "fair_gap_pct": -82.94412810199562,
+   "lynch_ratio": 0.21,
+   "fair_gap_pct": -79.09160710240523,
    "div_yield": 0.0,
    "ev_fcf": null,
    "tier": "ext",
@@ -13295,13 +13295,13 @@
    "g_hist_pct": -29.666093698426167,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": -74.92068965517241,
+   "eps_outlook_pct": -70.4774834437086,
    "ws_saturated": false,
    "gm_change_pp": 30.26310363027215,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.7165775832321041,
-   "pe_peer_ratio": 3.108695640743406,
+   "pe_hist_ratio": 0.6881043309035878,
+   "pe_peer_ratio": 2.5358962249319323,
    "insider_buys": 1,
    "perf_3m": -12.743504332096656,
    "perf_3y": 21.468921317885183,
@@ -13315,14 +13315,14 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.17,
+     "value": 0.21,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 5.86,
+     "value": 4.78,
      "status": "fail",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
@@ -13357,14 +13357,14 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "7.4 vs. 10.3 (3 J.)",
+     "value": "7.1 vs. 10.3 (3 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "29.6 vs. 9.5 (n=15)",
+     "value": "24.1 vs. 9.5 (n=15)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -13417,7 +13417,7 @@
     "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle",
     "Free Cashflow negativ"
    ],
-   "fetched": "2026-12-25T12:20:13Z"
+   "fetched": "2026-12-28T14:26:06Z"
   },
   {
    "ticker": "SLDE",
@@ -13556,7 +13556,7 @@
     {
      "id": "insiders",
      "label": "Insider-Transaktionen (6 Monate): Käufe / Verkäufe",
-     "value": "0 / 15",
+     "value": "0 / 14",
      "status": "neutral",
      "rule": "Insiderkäufe erfüllt; Verkäufe sind häufig und zählen nicht negativ"
     }
@@ -13566,7 +13566,7 @@
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:16Z"
+   "fetched": "2026-12-28T14:26:09Z"
   },
   {
    "ticker": "HTGC",
@@ -13599,11 +13599,11 @@
    "g_lt": null,
    "g_1y": 1.35,
    "g_hist": 32.79494570377468,
-   "pe_ttm": 8.442106,
+   "pe_ttm": 8.57754,
    "pe_fwd": 8.238696,
    "pe_basis": "Forward",
    "peg": 0.4825719198076933,
-   "peg_ttm": 0.49448642110839475,
+   "peg_ttm": 0.502419308228788,
    "peg_fwd": 0.4825719198076933,
    "peg_low": 0.2512184674558473,
    "peg_high": 6.102737777777777,
@@ -13617,12 +13617,12 @@
    "g_hist_pct": 32.79494570377468,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 2.4689473684210483,
+   "eps_outlook_pct": 4.112834224598916,
    "ws_saturated": false,
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.9622367145681813,
+   "pe_hist_ratio": 0.9776736412281188,
    "pe_peer_ratio": 0.8435583791019974,
    "insider_buys": 1,
    "perf_3m": -1.76002033587368,
@@ -13679,7 +13679,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "8.4 vs. 8.8 (4 J.)",
+     "value": "8.6 vs. 8.8 (4 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -13739,7 +13739,7 @@
     "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:18Z"
+   "fetched": "2026-12-28T14:26:11Z"
   },
   {
    "ticker": "ARLP",
@@ -13795,11 +13795,11 @@
    "gm_change_pp": 1.411381991675725,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.669875241470348,
+   "pe_hist_ratio": 1.6698752205233052,
    "pe_peer_ratio": 0.7878419338457392,
    "insider_buys": 2,
    "perf_3m": -3.7924574192405025,
-   "perf_3y": 47.61882798062591,
+   "perf_3y": 47.61880975096031,
    "inventory_growth": 18.1980921755994,
    "sales_growth": 5.5,
    "price": 22.8,
@@ -13918,7 +13918,7 @@
     "Quellen weit auseinander: -18.2 bis 20.8 % p.a.",
     "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:20:21Z"
+   "fetched": "2026-12-28T14:26:13Z"
   },
   {
    "ticker": "AB",
@@ -13951,11 +13951,11 @@
    "g_lt": null,
    "g_1y": 6.0700003,
    "g_hist": 3.3557691160464698,
-   "pe_ttm": 9.424699,
+   "pe_ttm": 9.149123,
    "pe_fwd": 8.643647,
    "pe_basis": "Forward",
    "peg": 1.8340459263272486,
-   "peg_ttm": 1.9997728745528935,
+   "peg_ttm": 1.9412999822432517,
    "peg_fwd": 1.8340459263272486,
    "peg_low": 1.423994493048048,
    "peg_high": 2.575757360263013,
@@ -13969,16 +13969,16 @@
    "g_hist_pct": 3.3557691160464698,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 9.036144578313255,
+   "eps_outlook_pct": 5.84795321637428,
    "ws_saturated": false,
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.9589663545326348,
+   "pe_hist_ratio": 0.9309264574456769,
    "pe_peer_ratio": 0.8850212282198351,
    "insider_buys": 0,
    "perf_3m": -7.97194847811541,
-   "perf_3y": 31.887544311637495,
+   "perf_3y": 31.887565517802475,
    "inventory_growth": null,
    "sales_growth": null,
    "price": 31.29,
@@ -14031,7 +14031,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "9.4 vs. 9.8 (4 J.)",
+     "value": "9.1 vs. 9.8 (4 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -14075,7 +14075,7 @@
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:23Z"
+   "fetched": "2026-12-28T14:26:15Z"
   },
   {
    "ticker": "MCHB",
@@ -14131,11 +14131,11 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.3693669438233611,
+   "pe_hist_ratio": 0.36936696889009824,
    "pe_peer_ratio": 1.180880016722301,
    "insider_buys": null,
    "perf_3m": -12.151661790435952,
-   "perf_3y": 39.984785250593056,
+   "perf_3y": 39.98477041888553,
    "inventory_growth": null,
    "sales_growth": 27.0,
    "price": 12.6,
@@ -14226,7 +14226,7 @@
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:26Z"
+   "fetched": "2026-12-28T14:26:17Z"
   },
   {
    "ticker": "KYIV",
@@ -14257,11 +14257,11 @@
    "g_lt": null,
    "g_1y": 14.63,
    "g_hist": null,
-   "pe_ttm": 8.070968,
+   "pe_ttm": 8.123377,
    "pe_fwd": 0.19971201,
    "pe_basis": "Forward",
    "peg": 0.013650855092276143,
-   "peg_ttm": 0.5516724538619275,
+   "peg_ttm": 0.5552547505126452,
    "peg_fwd": 0.013650855092276143,
    "peg_low": 0.011375712576896787,
    "peg_high": 0.01706356886534518,
@@ -14275,13 +14275,13 @@
    "g_hist_pct": null,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 3941.303225806452,
+   "eps_outlook_pct": 3967.545454545454,
    "ws_saturated": false,
    "gm_change_pp": 0.19044788640465526,
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": null,
-   "pe_peer_ratio": 0.010951016368125475,
+   "pe_peer_ratio": 0.010976184705383831,
    "insider_buys": null,
    "perf_3m": 1.3776343127377855,
    "perf_3y": null,
@@ -14375,7 +14375,7 @@
     "Wachstum nur 1-Jahres-Konsens – PEG grob",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:20:28Z"
+   "fetched": "2026-12-28T14:26:20Z"
   },
   {
    "ticker": "CHA",
@@ -14388,7 +14388,7 @@
    "row_hi": 3,
    "stable": false,
    "range_label": "Fair bis Teuer",
-   "metric": "PEG 1.14",
+   "metric": "PEG 1.18",
    "quality": "C",
    "quality_why": [
     "12 Analysten",
@@ -14398,24 +14398,24 @@
    "pass": 4,
    "fail": 4,
    "rated": 11,
-   "growth": 7.6,
-   "growth_low": 6.08,
-   "growth_high": 9.12,
+   "growth": 7.32,
+   "growth_low": 5.856000000000001,
+   "growth_high": 8.784,
    "growth_basis": "Konsens nächstes GJ (Ersatz) + Einzelquelle, ±20 % Spanne angenommen",
    "g_fmp": null,
    "g_lt": null,
-   "g_1y": 7.6,
+   "g_1y": 7.32,
    "g_hist": null,
    "pe_ttm": 12.972222,
-   "pe_fwd": 8.645368,
+   "pe_fwd": 8.65623,
    "pe_basis": "Forward",
-   "peg": 1.1375484210526317,
-   "peg_ttm": 1.7068713157894737,
-   "peg_fwd": 1.1375484210526317,
-   "peg_low": 0.9479570175438596,
-   "peg_high": 1.4219355263157893,
-   "lynch_ratio": 0.88,
-   "fair_gap_pct": -12.091654166716792,
+   "peg": 1.1825450819672132,
+   "peg_ttm": 1.772161475409836,
+   "peg_fwd": 1.1825450819672132,
+   "peg_low": 0.9854542349726776,
+   "peg_high": 1.4781813524590164,
+   "lynch_ratio": 0.85,
+   "fair_gap_pct": -15.436627723616404,
    "div_yield": 0.0,
    "ev_fcf": -3.4212355672839165,
    "tier": "ext",
@@ -14424,13 +14424,13 @@
    "g_hist_pct": null,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 50.048249999999996,
+   "eps_outlook_pct": 49.85996296296295,
    "ws_saturated": false,
    "gm_change_pp": 0.04060304257522063,
    "inventory_red": true,
    "debt_relapse": false,
    "pe_hist_ratio": null,
-   "pe_peer_ratio": 0.6505311215664875,
+   "pe_peer_ratio": 0.6478495666816588,
    "insider_buys": null,
    "perf_3m": 40.6291103038509,
    "perf_3y": null,
@@ -14444,21 +14444,21 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 0.88,
+     "value": 0.85,
      "status": "fail",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
     {
      "id": "peg",
      "label": "PEG (Forward-KGV ÷ Wachstum)",
-     "value": 1.14,
+     "value": 1.18,
      "status": "neutral",
      "rule": "≤1 erfüllt, ≤2 neutral, >2 verfehlt"
     },
     {
      "id": "growth_fit",
      "label": "Wachstum passt zur Kategorie",
-     "value": 7.6,
+     "value": 7.3,
      "status": "neutral",
      "rule": "Fast: 18–25 % erfüllt, >50 % verfehlt · Stalwart 8–15 % · Slow ≤6 %"
     },
@@ -14479,7 +14479,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "8.6 vs. 13.3 (n=10)",
+     "value": "8.7 vs. 13.4 (n=10)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -14525,7 +14525,7 @@
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle",
     "Kurs in USD, Bilanz in CNY: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:20:31Z"
+   "fetched": "2026-12-28T14:26:22Z"
   },
   {
    "ticker": "NAD",
@@ -14578,15 +14578,15 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.41934806965344107,
+   "pe_hist_ratio": 0.419348115685466,
    "pe_peer_ratio": null,
    "insider_buys": 0,
    "perf_3m": -3.474194191621416,
-   "perf_3y": 3.895537011147665,
+   "perf_3y": 3.895547767920382,
    "inventory_growth": null,
    "sales_growth": -0.6,
    "price": 9.57,
-   "mcap": 2234253056.0,
+   "mcap": 2236867584.0,
    "sector": "Financial Services",
    "currency": "USD",
    "tests": [
@@ -14628,7 +14628,7 @@
     {
      "id": "net_cash",
      "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
-     "value": "-8.56 (-89 % des Kurses)",
+     "value": "-8.55 (-89 % des Kurses)",
      "status": "neutral",
      "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
     },
@@ -14665,7 +14665,7 @@
     "Kein Forward-KGV verfügbar: PEG mit Trailing-KGV",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:33Z"
+   "fetched": "2026-12-28T14:26:24Z"
   },
   {
    "ticker": "CRCT",
@@ -14712,7 +14712,7 @@
    "ev_fcf": 28.06470968684921,
    "tier": "ext",
    "analysts": 3.0,
-   "inst_pct": 57.001000000000005,
+   "inst_pct": 57.004999999999995,
    "g_hist_pct": 7.7217345015941685,
    "neglected": true,
    "g_warn": false,
@@ -14721,11 +14721,11 @@
    "gm_change_pp": 5.5734700247765545,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.322138821681537,
-   "pe_peer_ratio": 2.0282635780833727,
+   "pe_hist_ratio": 1.322138816532788,
+   "pe_peer_ratio": 2.0305276203767564,
    "insider_buys": 0,
    "perf_3m": 66.14420362590556,
-   "perf_3y": 112.85448998464713,
+   "perf_3y": 112.85446960344485,
    "inventory_growth": -10.924471823348226,
    "sales_growth": 10.7,
    "price": 10.6,
@@ -14778,7 +14778,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "34.6 vs. 17.1 (n=22)",
+     "value": "34.6 vs. 17.0 (n=22)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -14836,7 +14836,7 @@
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
     "Quellen weit auseinander: -32.3 bis 7.7 % p.a."
    ],
-   "fetched": "2026-12-25T12:20:36Z"
+   "fetched": "2026-12-28T14:26:26Z"
   },
   {
    "ticker": "NVG",
@@ -14866,7 +14866,7 @@
    "g_lt": null,
    "g_1y": null,
    "g_hist": null,
-   "pe_ttm": 11.325843,
+   "pe_ttm": 11.454545,
    "pe_fwd": null,
    "pe_basis": "Trailing (Ersatz)",
    "peg": null,
@@ -14889,11 +14889,11 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.3108369321785524,
+   "pe_hist_ratio": 0.3143691032449096,
    "pe_peer_ratio": null,
    "insider_buys": 0,
-   "perf_3m": -2.908337164617214,
-   "perf_3y": 6.469846316659589,
+   "perf_3m": -2.908328245877778,
+   "perf_3y": 6.4698677664422055,
    "inventory_growth": null,
    "sales_growth": -2.3,
    "price": 10.08,
@@ -14925,7 +14925,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "11.3 vs. 36.4 (3 J.)",
+     "value": "11.5 vs. 36.4 (3 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -14976,7 +14976,7 @@
     "Kein Forward-KGV verfügbar: PEG mit Trailing-KGV",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:38Z"
+   "fetched": "2026-12-28T14:26:29Z"
   },
   {
    "ticker": "BKE",
@@ -15009,7 +15009,7 @@
    "g_lt": null,
    "g_1y": -6.72,
    "g_hist": -6.8975752171025135,
-   "pe_ttm": 9.013637,
+   "pe_ttm": 9.180555,
    "pe_fwd": 9.8769245,
    "pe_basis": "Forward",
    "peg": null,
@@ -15027,16 +15027,16 @@
    "g_hist_pct": -6.8975752171025135,
    "neglected": false,
    "g_warn": false,
-   "eps_outlook_pct": -8.740454545454558,
+   "eps_outlook_pct": -7.050462962962978,
    "ws_saturated": false,
    "gm_change_pp": 0.31243374175790706,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.0147854485116363,
-   "pe_peer_ratio": 0.7432010728302738,
+   "pe_hist_ratio": 1.0335776503097325,
+   "pe_peer_ratio": 0.7392087845947322,
    "insider_buys": 0,
    "perf_3m": -6.930691385291432,
-   "perf_3y": 8.228251980386014,
+   "perf_3y": 8.228240713896607,
    "inventory_growth": 15.493960542764661,
    "sales_growth": 2.6,
    "price": 39.66,
@@ -15082,14 +15082,14 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "9.0 vs. 8.9 (4 J.)",
+     "value": "9.2 vs. 8.9 (4 J.)",
      "status": "fail",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "9.9 vs. 13.3 (n=10)",
+     "value": "9.9 vs. 13.4 (n=10)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -15146,7 +15146,7 @@
    "flags": [
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ"
    ],
-   "fetched": "2026-12-25T12:20:41Z"
+   "fetched": "2026-12-28T14:26:31Z"
   },
   {
    "ticker": "GAB",
@@ -15199,11 +15199,11 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.7512295394664614,
+   "pe_hist_ratio": 0.7512295580010627,
    "pe_peer_ratio": null,
    "insider_buys": null,
    "perf_3m": 2.964425470162535,
-   "perf_3y": 43.65454960446578,
+   "perf_3y": 43.654540214855466,
    "inventory_growth": null,
    "sales_growth": 36.6,
    "price": 5.24,
@@ -15279,7 +15279,7 @@
     "Kein Forward-KGV verfügbar: PEG mit Trailing-KGV",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:43Z"
+   "fetched": "2026-12-28T14:26:33Z"
   },
   {
    "ticker": "UPST",
@@ -15311,15 +15311,15 @@
    "g_1y": 57.29,
    "g_hist": null,
    "pe_ttm": 30.131145,
-   "pe_fwd": 6.323822,
+   "pe_fwd": 6.2525935,
    "pe_basis": "Forward",
-   "peg": 0.11038264967708152,
+   "peg": 0.10913935241752487,
    "peg_ttm": 0.5259407400942573,
-   "peg_fwd": 0.11038264967708152,
-   "peg_low": 0.09198554139756794,
-   "peg_high": 0.1379783120963519,
-   "lynch_ratio": 9.06,
-   "fair_gap_pct": 374.39665442828726,
+   "peg_fwd": 0.10913935241752487,
+   "peg_low": 0.0909494603479374,
+   "peg_high": 0.13642419052190607,
+   "lynch_ratio": 9.16,
+   "fair_gap_pct": 379.8009018177817,
    "div_yield": 0.0,
    "ev_fcf": 30.08888807462099,
    "tier": "ext",
@@ -15328,13 +15328,13 @@
    "g_hist_pct": null,
    "neglected": false,
    "g_warn": true,
-   "eps_outlook_pct": 376.47049180327866,
+   "eps_outlook_pct": 381.8983606557377,
    "ws_saturated": false,
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
    "pe_hist_ratio": null,
-   "pe_peer_ratio": 0.6474948263717403,
+   "pe_peer_ratio": 0.6402017549917711,
    "insider_buys": 6,
    "perf_3m": -20.052199461711197,
    "perf_3y": -55.01713439497558,
@@ -15348,7 +15348,7 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 9.06,
+     "value": 9.16,
      "status": "pass",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
@@ -15431,7 +15431,7 @@
     "Quellen weit auseinander: 45.8 bis 68.7 % p.a.",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:46Z"
+   "fetched": "2026-12-28T14:26:36Z"
   },
   {
    "ticker": "CEPU",
@@ -15590,7 +15590,7 @@
     "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle",
     "Kurs in USD, Bilanz in ARS: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:20:48Z"
+   "fetched": "2026-12-28T14:26:38Z"
   },
   {
    "ticker": "RQI",
@@ -15643,11 +15643,11 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.4392649681108671,
+   "pe_hist_ratio": 0.43926495340295985,
    "pe_peer_ratio": null,
    "insider_buys": null,
    "perf_3m": 11.655777732481853,
-   "perf_3y": 25.329042833193725,
+   "perf_3y": 25.3290680303627,
    "inventory_growth": null,
    "sales_growth": 4.3,
    "price": 11.89,
@@ -15723,7 +15723,7 @@
     "Kein Forward-KGV verfügbar: PEG mit Trailing-KGV",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:51Z"
+   "fetched": "2026-12-28T14:26:40Z"
   },
   {
    "ticker": "EFC",
@@ -15754,15 +15754,15 @@
    "g_lt": null,
    "g_1y": -6.0,
    "g_hist": null,
-   "pe_ttm": 7.202454,
-   "pe_fwd": 6.117961,
+   "pe_ttm": 7.3836474,
+   "pe_fwd": 6.0587606,
    "pe_basis": "Forward",
    "peg": null,
    "peg_ttm": null,
    "peg_fwd": null,
    "peg_low": null,
    "peg_high": null,
-   "lynch_ratio": 1.19,
+   "lynch_ratio": 1.2,
    "fair_gap_pct": null,
    "div_yield": 13.287904599659283,
    "ev_fcf": null,
@@ -15772,12 +15772,12 @@
    "g_hist_pct": null,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 17.72638036809817,
+   "eps_outlook_pct": 21.867295597484258,
    "ws_saturated": false,
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.7939853205020821,
+   "pe_hist_ratio": 0.8139598115516599,
    "pe_peer_ratio": null,
    "insider_buys": 2,
    "perf_3m": 1.484123910348445,
@@ -15792,7 +15792,7 @@
     {
      "id": "lynch_ratio",
      "label": "Lynch-Verhältnis (Wachstum + Div.) ÷ KGV",
-     "value": 1.19,
+     "value": 1.2,
      "status": "neutral",
      "rule": "≥1,5 erfüllt, ≥1 neutral"
     },
@@ -15827,7 +15827,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "7.2 vs. 9.1 (3 J.)",
+     "value": "7.4 vs. 9.1 (3 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -15878,7 +15878,7 @@
     "Wachstum nur 1-Jahres-Konsens – PEG grob",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:20:54Z"
+   "fetched": "2026-12-28T14:26:42Z"
   },
   {
    "ticker": "NAT",
@@ -15911,8 +15911,8 @@
    "g_lt": null,
    "g_1y": -4.32,
    "g_hist": -5.008574840700353,
-   "pe_ttm": 10.424658,
-   "pe_fwd": 8.59887,
+   "pe_ttm": 12.898306,
+   "pe_fwd": 8.647727,
    "pe_basis": "Forward",
    "peg": null,
    "peg_ttm": null,
@@ -15925,20 +15925,20 @@
    "ev_fcf": 20.60014004357203,
    "tier": "ext",
    "analysts": 2.0,
-   "inst_pct": 59.611000000000004,
+   "inst_pct": 59.602,
    "g_hist_pct": -5.008574840700353,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 21.232876712328764,
+   "eps_outlook_pct": 49.152542372881356,
    "ws_saturated": false,
    "gm_change_pp": -10.758679949196853,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.44874418381746006,
-   "pe_peer_ratio": 0.904262887360624,
+   "pe_hist_ratio": 0.5552258827657257,
+   "pe_peer_ratio": 0.9094007219700294,
    "insider_buys": 2,
    "perf_3m": 0.7965473579327753,
-   "perf_3y": 148.24013112484664,
+   "perf_3y": 148.24011181853191,
    "inventory_growth": -9.124070949797092,
    "sales_growth": 34.9,
    "price": 7.61,
@@ -15984,7 +15984,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "10.4 vs. 23.2 (4 J.)",
+     "value": "12.9 vs. 23.2 (4 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -16048,7 +16048,7 @@
    "flags": [
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ"
    ],
-   "fetched": "2026-12-25T12:20:56Z"
+   "fetched": "2026-12-28T14:26:45Z"
   },
   {
    "ticker": "BDJ",
@@ -16101,11 +16101,11 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.8150409058990183,
+   "pe_hist_ratio": 0.8150408769184979,
    "pe_peer_ratio": null,
    "insider_buys": null,
-   "perf_3m": 1.8209859432976483,
-   "perf_3y": 57.89345602018421,
+   "perf_3m": 1.8209980303781403,
+   "perf_3y": 57.89348508550418,
    "inventory_growth": null,
    "sales_growth": -19.8,
    "price": 8.18,
@@ -16174,7 +16174,7 @@
     "Kein Forward-KGV verfügbar: PEG mit Trailing-KGV",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:20:58Z"
+   "fetched": "2026-12-28T14:26:47Z"
   },
   {
    "ticker": "AGRO",
@@ -16228,7 +16228,7 @@
    "gm_change_pp": -4.024474813493121,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.9757324474864,
+   "pe_hist_ratio": 1.9757325325740713,
    "pe_peer_ratio": 0.43980871452628584,
    "insider_buys": 1,
    "perf_3m": -13.661042883688001,
@@ -16343,7 +16343,7 @@
     "Wachstum nur 1-Jahres-Konsens – PEG grob",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:21:01Z"
+   "fetched": "2026-12-28T14:26:49Z"
   },
   {
    "ticker": "TK",
@@ -16519,7 +16519,7 @@
     "Wachstum aus Vergangenheit, kein Konsens",
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen"
    ],
-   "fetched": "2026-12-25T12:21:03Z"
+   "fetched": "2026-12-28T14:26:51Z"
   },
   {
    "ticker": "NVGS",
@@ -16575,7 +16575,7 @@
    "gm_change_pp": -1.6280293153864704,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.5163575966354798,
+   "pe_hist_ratio": 0.5163575888862888,
    "pe_peer_ratio": 1.1563274278258695,
    "insider_buys": 0,
    "perf_3m": -13.12863049289833,
@@ -16698,7 +16698,7 @@
     "Quellen weit auseinander: -4.8 bis 28.7 % p.a.",
     "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:21:06Z"
+   "fetched": "2026-12-28T14:26:54Z"
   },
   {
    "ticker": "LOMA",
@@ -16755,7 +16755,7 @@
    "inventory_red": true,
    "debt_relapse": false,
    "pe_hist_ratio": 560.9070048241739,
-   "pe_peer_ratio": 1.5743017286430878,
+   "pe_peer_ratio": 1.5248685093986383,
    "insider_buys": null,
    "perf_3m": 5.9782630667118974,
    "perf_3y": 37.51762750584984,
@@ -16825,7 +16825,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "12.5 vs. 7.9 (n=6)",
+     "value": "12.5 vs. 8.2 (n=6)",
      "status": "fail",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -16864,7 +16864,7 @@
     "Quellen weit auseinander: 21.6 bis 35.6 % p.a.",
     "Kurs in USD, Bilanz in ARS: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:21:08Z"
+   "fetched": "2026-12-28T14:26:56Z"
   },
   {
    "ticker": "BKV",
@@ -17038,7 +17038,7 @@
     "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle",
     "Free Cashflow negativ"
    ],
-   "fetched": "2026-12-25T12:21:11Z"
+   "fetched": "2026-12-28T14:26:58Z"
   },
   {
    "ticker": "FLNG",
@@ -17071,7 +17071,7 @@
    "g_lt": null,
    "g_1y": -15.52,
    "g_hist": -26.741617865655243,
-   "pe_ttm": 9.149573,
+   "pe_ttm": 8.810699,
    "pe_fwd": 11.109093,
    "pe_basis": "Forward",
    "peg": null,
@@ -17089,12 +17089,12 @@
    "g_hist_pct": -26.741617865655243,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": -17.638888888888893,
+   "eps_outlook_pct": -20.689300411522638,
    "ws_saturated": false,
    "gm_change_pp": -5.3895504700248225,
    "inventory_red": true,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.9338546996416424,
+   "pe_hist_ratio": 0.8992673989005681,
    "pe_peer_ratio": 1.1682396073132513,
    "insider_buys": null,
    "perf_3m": -28.176178844226406,
@@ -17144,7 +17144,7 @@
     {
      "id": "pe_hist",
      "label": "KGV vs. eigener Mehrjahresschnitt",
-     "value": "9.1 vs. 9.8 (4 J.)",
+     "value": "8.8 vs. 9.8 (4 J.)",
      "status": "pass",
      "rule": "unter Schnitt erfüllt (Zykliker neutral)"
     },
@@ -17202,7 +17202,7 @@
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
     "Quellen weit auseinander: -26.7 bis -15.5 % p.a."
    ],
-   "fetched": "2026-12-25T12:21:13Z"
+   "fetched": "2026-12-28T14:27:01Z"
   },
   {
    "ticker": "GOLD",
@@ -17258,11 +17258,11 @@
    "gm_change_pp": -0.14505190962754533,
    "inventory_red": true,
    "debt_relapse": true,
-   "pe_hist_ratio": 0.8875488889039505,
+   "pe_hist_ratio": 0.8875489195132441,
    "pe_peer_ratio": 1.0568382635981195,
    "insider_buys": 4,
    "perf_3m": -9.071330651148246,
-   "perf_3y": 41.11014505863928,
+   "perf_3y": 41.11013519389572,
    "inventory_growth": 84.46963569081196,
    "sales_growth": -11.3,
    "price": 38.5,
@@ -17383,7 +17383,7 @@
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig",
     "Free Cashflow negativ"
    ],
-   "fetched": "2026-12-25T12:21:16Z"
+   "fetched": "2026-12-28T14:27:03Z"
   },
   {
    "ticker": "AFYA",
@@ -17416,11 +17416,11 @@
    "g_lt": null,
    "g_1y": 9.58,
    "g_hist": 25.99210498948732,
-   "pe_ttm": 7.0941176,
+   "pe_ttm": 7.1360946,
    "pe_fwd": 6.075124,
    "pe_basis": "Forward",
    "peg": 0.3415667417936268,
-   "peg_ttm": 0.3988584651988706,
+   "peg_ttm": 0.4012185729300496,
    "peg_fwd": 0.3415667417936268,
    "peg_low": 0.23372958836758792,
    "peg_high": 0.6341465553235908,
@@ -17434,16 +17434,16 @@
    "g_hist_pct": 25.99210498948732,
    "neglected": true,
    "g_warn": false,
-   "eps_outlook_pct": 16.77322941176471,
+   "eps_outlook_pct": 17.46419526627221,
    "ws_saturated": false,
    "gm_change_pp": 1.2511548044677028,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 2.2890741315621743,
+   "pe_hist_ratio": 2.302618997535059,
    "pe_peer_ratio": 0.274895672999651,
    "insider_buys": 0,
    "perf_3m": 0.1661167593608015,
-   "perf_3y": -41.828022587559545,
+   "perf_3y": -41.82801723562919,
    "inventory_growth": null,
    "sales_growth": 6.1,
    "price": 12.06,
@@ -17549,7 +17549,7 @@
     "Kategorie unsicher: Stalwart bis Fast Grower je nach Quelle",
     "Kurs in USD, Bilanz in BRL: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:21:18Z"
+   "fetched": "2026-12-28T14:27:05Z"
   },
   {
    "ticker": "OCSL",
@@ -17605,7 +17605,7 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.2246635005595965,
+   "pe_hist_ratio": 1.2246634711518865,
    "pe_peer_ratio": 0.8334052024356278,
    "insider_buys": 1,
    "perf_3m": -3.2147097838427285,
@@ -17714,7 +17714,7 @@
     "Quellen weit auseinander: -34.4 bis 4.5 % p.a.",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:21:21Z"
+   "fetched": "2026-12-28T14:27:07Z"
   },
   {
    "ticker": "SWBI",
@@ -17770,11 +17770,11 @@
    "gm_change_pp": 0.14152992492477523,
    "inventory_red": false,
    "debt_relapse": true,
-   "pe_hist_ratio": 1.197604133684555,
+   "pe_hist_ratio": 1.19760413669057,
    "pe_peer_ratio": 1.5354081218854694,
    "insider_buys": 0,
    "perf_3m": 19.577114591127277,
-   "perf_3y": 39.84834545521709,
+   "perf_3y": 39.84833427323835,
    "inventory_growth": -17.693847450484622,
    "sales_growth": 21.8,
    "price": 16.68,
@@ -17886,7 +17886,7 @@
     "Quellen weit auseinander: -20.0 bis -2.9 % p.a.",
     "Free Cashflow negativ"
    ],
-   "fetched": "2026-12-25T12:21:23Z"
+   "fetched": "2026-12-28T14:27:10Z"
   },
   {
    "ticker": "SB",
@@ -17942,11 +17942,11 @@
    "gm_change_pp": -9.637806999506076,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.283542184438044,
+   "pe_hist_ratio": 1.2835421763420356,
    "pe_peer_ratio": 0.5869430791390973,
    "insider_buys": null,
    "perf_3m": 0.35175047015312266,
-   "perf_3y": 143.18173650585706,
+   "perf_3y": 143.18176979852794,
    "inventory_growth": 27.696029026405977,
    "sales_growth": 24.6,
    "price": 8.47,
@@ -18050,7 +18050,7 @@
     "Kein Mehrjahres-Analystenkonsens: Wachstum aus EPS-Historie und Konsens fürs nächste GJ",
     "Quellen weit auseinander: -39.6 bis -18.4 % p.a."
    ],
-   "fetched": "2026-12-25T12:21:26Z"
+   "fetched": "2026-12-28T14:27:12Z"
   },
   {
    "ticker": "NXP",
@@ -18103,7 +18103,7 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.6237648479811222,
+   "pe_hist_ratio": 0.6237648912447316,
    "pe_peer_ratio": null,
    "insider_buys": 1,
    "perf_3m": -2.89846694909216,
@@ -18183,7 +18183,7 @@
     "Kein Forward-KGV verfügbar: PEG mit Trailing-KGV",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:21:28Z"
+   "fetched": "2026-12-28T14:27:14Z"
   },
   {
    "ticker": "GPRK",
@@ -18239,7 +18239,7 @@
    "gm_change_pp": -7.840594902752592,
    "inventory_red": null,
    "debt_relapse": false,
-   "pe_hist_ratio": 1.2348583996083384,
+   "pe_hist_ratio": 1.2348584309226025,
    "pe_peer_ratio": 0.6409004108522021,
    "insider_buys": 1,
    "perf_3m": -25.93301519244281,
@@ -18342,7 +18342,7 @@
     "Quellen weit auseinander: -36.7 bis 89.5 % p.a.",
     "Kategorie unsicher: Slow Grower bis Fast Grower je nach Quelle"
    ],
-   "fetched": "2026-12-25T12:21:31Z"
+   "fetched": "2026-12-28T14:27:16Z"
   },
   {
    "ticker": "HSHP",
@@ -18386,7 +18386,7 @@
    "ev_fcf": 17.324123577235774,
    "tier": "ext",
    "analysts": 1.0,
-   "inst_pct": 58.477000000000004,
+   "inst_pct": 58.509,
    "g_hist_pct": null,
    "neglected": true,
    "g_warn": false,
@@ -18395,11 +18395,11 @@
    "gm_change_pp": -2.5889354247480725,
    "inventory_red": false,
    "debt_relapse": false,
-   "pe_hist_ratio": 0.1919315649757948,
+   "pe_hist_ratio": 0.19193154868756337,
    "pe_peer_ratio": null,
    "insider_buys": null,
    "perf_3m": 2.740556325847865,
-   "perf_3y": 217.71760287453787,
+   "perf_3y": 217.717574709487,
    "inventory_growth": 13.33333333333333,
    "sales_growth": 65.2,
    "price": 17.09,
@@ -18466,7 +18466,7 @@
     {
      "id": "institutions",
      "label": "Institutioneller Anteil (%)",
-     "value": 58.0,
+     "value": 59.0,
      "status": "neutral",
      "rule": "<50 % erfüllt, ≤65 % neutral"
     },
@@ -18488,7 +18488,7 @@
    "flags": [
     "Kein Forward-KGV verfügbar: PEG mit Trailing-KGV"
    ],
-   "fetched": "2026-12-25T12:21:33Z"
+   "fetched": "2026-12-28T14:27:19Z"
   },
   {
    "ticker": "AEBI",
@@ -18645,7 +18645,7 @@
     "Einzelquelle für Wachstum: Spanne ±20 % angenommen",
     "Quellen weit auseinander: 82.8 bis 124.2 % p.a."
    ],
-   "fetched": "2026-12-25T12:21:36Z"
+   "fetched": "2026-12-28T14:27:21Z"
   },
   {
    "ticker": "MG",
@@ -18817,7 +18817,7 @@
     "Wachstum > 25 %: Playbook hält 20–25 % für nachhaltig, 30 % über 3 Jahre für sehr schwer",
     "Quellen weit auseinander: 20.4 bis 36.2 % p.a."
    ],
-   "fetched": "2026-12-25T12:21:38Z"
+   "fetched": "2026-12-28T14:27:23Z"
   },
   {
    "ticker": "ABX",
@@ -18984,7 +18984,7 @@
     "Kategorie unsicher: Slow Grower bis Stalwart je nach Quelle",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:21:41Z"
+   "fetched": "2026-12-28T14:27:25Z"
   },
   {
    "ticker": "GOOS",
@@ -19041,7 +19041,7 @@
    "inventory_red": false,
    "debt_relapse": false,
    "pe_hist_ratio": 0.6655311985230815,
-   "pe_peer_ratio": 0.659867369536439,
+   "pe_peer_ratio": 0.6563227288830209,
    "insider_buys": 74,
    "perf_3m": -12.46786941992516,
    "perf_3y": -42.53164790248797,
@@ -19097,7 +19097,7 @@
     {
      "id": "pe_peer",
      "label": "Forward-KGV vs. Sektor-Median im Universum",
-     "value": "8.8 vs. 13.3 (n=10)",
+     "value": "8.8 vs. 13.4 (n=10)",
      "status": "pass",
      "rule": "≤90 % des Medians erfüllt, ≤110 % neutral"
     },
@@ -19149,7 +19149,7 @@
     "Quellen weit auseinander: -30.7 bis 5.2 % p.a.",
     "Kurs in USD, Bilanz in CAD: Nettocash nicht berechnet"
    ],
-   "fetched": "2026-12-25T12:21:44Z"
+   "fetched": "2026-12-28T14:27:27Z"
   },
   {
    "ticker": "ETY",
@@ -19202,15 +19202,15 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.8357340159970371,
+   "pe_hist_ratio": 0.8357340767224007,
    "pe_peer_ratio": null,
    "insider_buys": null,
    "perf_3m": -4.304523100869739,
-   "perf_3y": 37.633491802052866,
+   "perf_3y": 37.63353307875563,
    "inventory_growth": null,
    "sales_growth": 2.1,
    "price": 13.13,
-   "mcap": null,
+   "mcap": 2091354368.0,
    "sector": "Financial Services",
    "currency": "USD",
    "tests": [
@@ -19268,7 +19268,7 @@
     "Kein Forward-KGV verfügbar: PEG mit Trailing-KGV",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:21:46Z"
+   "fetched": "2026-12-28T14:27:30Z"
   },
   {
    "ticker": "BHK",
@@ -19289,7 +19289,7 @@
    ],
    "pass": 2,
    "fail": 2,
-   "rated": 6,
+   "rated": 7,
    "growth": null,
    "growth_low": null,
    "growth_high": null,
@@ -19321,15 +19321,15 @@
    "gm_change_pp": null,
    "inventory_red": null,
    "debt_relapse": null,
-   "pe_hist_ratio": 0.8370350795155598,
+   "pe_hist_ratio": 0.8370351558502866,
    "pe_peer_ratio": null,
    "insider_buys": null,
    "perf_3m": 3.161958781144447,
-   "perf_3y": -1.0890567323163292,
+   "perf_3y": -1.0890453955547663,
    "inventory_growth": null,
    "sales_growth": 17.299999999999997,
    "price": 8.23,
-   "mcap": null,
+   "mcap": 594405312.0,
    "sector": "Financial Services",
    "currency": "USD",
    "tests": [
@@ -19369,6 +19369,13 @@
      "rule": "≤25 % erfüllt, ≤80 % neutral"
     },
     {
+     "id": "net_cash",
+     "label": "Nettocash je Aktie (Cash − langfr. Schulden)",
+     "value": "-4.78 (-58 % des Kurses)",
+     "status": "neutral",
+     "rule": "positiv erfüllt; bei Turnaround/Asset Play negativ = verfehlt"
+    },
+    {
      "id": "institutions",
      "label": "Institutioneller Anteil (%)",
      "value": 42.0,
@@ -19394,7 +19401,7 @@
     "Kein Forward-KGV verfügbar: PEG mit Trailing-KGV",
     "Finanzwert: Verschuldung, FCF und Lager nur eingeschränkt aussagekräftig"
    ],
-   "fetched": "2026-12-25T12:21:48Z"
+   "fetched": "2026-12-28T14:27:32Z"
   }
  ]
 }
