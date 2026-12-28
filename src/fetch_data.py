@@ -55,6 +55,16 @@ def quarterly_debt(qbs, n=6):
     return [v for v in (row_val(qbs, ["Total Debt"], i) for i in range(min(n, qbs.shape[1]))) if v is not None]
 
 
+def monthly_closes(hp):
+    """Monatsschlusskurse als Liste [{"m": "YYYY-MM", "c": Kurs}], alt -> neu, ohne Lücken-Werte (für den Lynch-Chart)."""
+    out = []
+    for idx, v in hp.items():
+        c = num(v)
+        if c is not None and c > 0:
+            out.append({"m": pd.Timestamp(idx).strftime("%Y-%m"), "c": round(c, 2)})
+    return out
+
+
 def price_perf(closes, months):
     """Kursänderung in % über `months` Monatsschlusskurse (Reihe alt -> neu); None wenn zu kurz."""
     try:
@@ -152,6 +162,7 @@ def fetch_one(sym):
         hp = t.history(period="6y", interval="1mo")["Close"]
         hp.index = pd.DatetimeIndex(hp.index).tz_localize(None)
         out["perf_3m"], out["perf_3y"] = price_perf(hp.values, 3), price_perf(hp.values, 36)
+        out["price_history"] = monthly_closes(hp)
         pes = []
         for i, e in enumerate(eps_hist):
             if e and e > 0:
@@ -164,6 +175,7 @@ def fetch_one(sym):
         out["eps_history"] = [{"fy_end": str(inc.columns[i].date()), "eps": e} for i, e in enumerate(eps_hist) if e is not None]
     except Exception as e:
         out.update(pe_5y_avg=None, pe_avg_years=0, eps_history=[], perf_3m=None, perf_3y=None, note_income=str(e)[:120])
+        out.setdefault("price_history", [])
     try:
         out["gm_hist"] = gross_margins(t.income_stmt)
     except Exception:
