@@ -218,7 +218,8 @@ def test_build_warns_on_stale_without_fmp():
 
 def test_no_warning_noise_for_stale_file_when_fmp_ok():
     ov = {"X": {"ticker": "X", "g_low": "10", "g_high": "10", "as_of": "2026-07-31", "horizon": "3J"}}
-    res = lynch.build(raw_one(g_fmp=11, g_lt=None), [{"ticker": "X", "name": "X", "category_override": ""}], ov, REF)
+    sec = {"X": {"years": [{"end": f"{y}-12-31", "ni": 1, "ni_chg": 5.0, "rev_chg": 5.0} for y in range(2020, 2026)]}}
+    res = lynch.build(raw_one(g_fmp=11, g_lt=None), [{"ticker": "X", "name": "X", "category_override": ""}], ov, REF, sec)
     assert res["warnings"] == []
 
 

@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import sec_history
 from universe import load_universe
 GROWTH_CATS = ("slow_grower", "stalwart", "fast_grower")
 CAT_LABEL = {"slow_grower": "Slow Grower", "stalwart": "Stalwart", "fast_grower": "Fast Grower",
@@ -24,6 +25,13 @@ BANK_SECTORS = ("Financial Services",)
 STALE_DAYS = 45          # manuelle Konsenswerte gelten danach als veraltet
 CONFLICT_PP = 10         # FMP vs. manuelle Quelle: ab dieser Abweichung Warnung
 MIN_REL_UNCERT = 0.20    # Annahme: Einzelquelle ist mindestens ±20 % unsicher
+# Zykliker-Erkennung aus der SEC-Historie (eigene Annahmen, Lynch nennt keine Zahlen)
+CYC_NI_DROP = -30.0      # Gewinnrückgang ggü. Vorjahr in %, ab dem ein Einbruch zählt
+CYC_REV_MAX = 2.0        # nur wenn der Umsatz höchstens so stark wuchs: trennt Nachfragezyklen von Übernahme-, Steuer- und Einmaleffekten
+CYC_HITS = 2             # so viele Einbrüche in CYC_YEARS Jahren machen einen Titel zum Zykliker
+CYC_YEARS = 10
+# Finanzwerte: Umsatz nicht vergleichbar. Defensive Sektoren: Einbrüche stammen meist aus Abschreibungen, Steuern oder Übernahmen (Beispiel Merck 2017/2023)
+CYC_SKIP_SECTORS = BANK_SECTORS + ("Healthcare", "Consumer Defensive", "Utilities")
 
 
 def ok(x):
@@ -100,6 +108,19 @@ def auto_category(g, override=None):
     if g is None:
         return "stalwart"
     return "slow_grower" if g < 8 else "stalwart" if g < 18 else "fast_grower"
+
+
+def profit_slumps(r):
+    """Nachfragebedingte Gewinneinbrüche der letzten CYC_YEARS Geschäftsjahre aus der SEC-Historie: {hits, checked} oder None ohne Daten."""
+    ys = [y for y in (r.get("sec_years") or [])[-CYC_YEARS:]]
+    rated = [y for y in ys if ok(y.get("ni_chg")) and ok(y.get("rev_chg"))]
+    if len(rated) < 3:
+        return None
+    return {"hits": [y for y in rated if y["ni_chg"] <= CYC_NI_DROP and y["rev_chg"] <= CYC_REV_MAX], "checked": len(rated)}
+
+
+def slump_text(hits):
+    return ", ".join(f"GJ bis {h['end'][:7]}: " + ("Verlust" if h["ni"] < 0 else f"Gewinn {h['ni_chg']:.0f} %") + f", Umsatz {h['rev_chg']:+.0f} %" for h in hits)
 
 
 def eps_track(r):
@@ -361,6 +382,12 @@ def evaluate(ticker, meta, r, ref=None):
     g = gi["g"]
     override = meta.get("category_override") or None
     cat = auto_category(g, override)
+    # Wiederholte Gewinneinbrüche bei stagnierendem Umsatz -> Zykliker. Manuelle Vorgabe und CYC_SKIP_SECTORS bleiben unberührt.
+    slumps = None if r.get("sector") in CYC_SKIP_SECTORS else profit_slumps(r)
+    auto_cyc = bool(slumps and not override and not r.get("not_rated") and len(slumps["hits"]) >= CYC_HITS)
+    growth_cat = cat
+    if auto_cyc:
+        cat = "cyclical"
     pe_f = r.get("pe_fwd") if ok(r.get("pe_fwd")) and r["pe_fwd"] > 0 else None
     pe_t = r.get("pe_ttm") if ok(r.get("pe_ttm")) and r["pe_ttm"] > 0 else None
     pe, pe_label = (pe_f, "Forward") if pe_f else (pe_t, "Trailing (Ersatz)") if pe_t else (None, "")
@@ -371,6 +398,10 @@ def evaluate(ticker, meta, r, ref=None):
     row, metric, notes, row_lo, row_hi = valuation_row(r, cat, g, pe, gi)
     grade, qwhy = quality(r, gi, ref)
     flags = list(notes)
+    if auto_cyc:
+        flags.append(f"Als Zykliker erkannt (nach Wachstum: {CAT_LABEL[growth_cat]}): {slump_text(slumps['hits'])}")
+    elif slumps and len(slumps["hits"]) == 1 and cat in GROWTH_CATS:
+        flags.append(f"Zyklik prüfen: ein Gewinneinbruch in {slumps['checked']} geprüften Jahren ({slump_text(slumps['hits'])})")
     if r.get("ov_note"):
         flags.append(r["ov_note"])
     if gi["stale"]:
@@ -402,7 +433,7 @@ def evaluate(ticker, meta, r, ref=None):
         flags.append("Einzelquelle für Wachstum: Spanne ±20 % angenommen")
     if gi["low"] is not None and gi["high"] - gi["low"] > 10:
         flags.append(f"Quellen weit auseinander: {gi['low']:.1f} bis {gi['high']:.1f} % p.a.")
-    if not override and gi["low"] is not None:
+    if not override and not auto_cyc and gi["low"] is not None:
         cl, ch = auto_category(gi["low"]), auto_category(gi["high"])
         if cl != ch:
             flags.append(f"Kategorie unsicher: {CAT_LABEL[cl]} bis {CAT_LABEL[ch]} je nach Quelle")
@@ -416,6 +447,8 @@ def evaluate(ticker, meta, r, ref=None):
     fair = (min(g, 30) / pe - 1) * 100 if pe and g and g > 0 else None
     return {
         "ticker": ticker, "name": meta["name"], "category": cat, "category_label": CAT_LABEL[cat],
+        "category_source": "manuell" if override else "Gewinnhistorie" if auto_cyc else "Wachstum", "growth_category": growth_cat,
+        "slumps": [h["end"] for h in slumps["hits"]] if slumps else None, "slump_years": slumps["checked"] if slumps else 0,
         "row": row, "row_label": VAL_LABEL[row], "row_lo": row_lo, "row_hi": row_hi, "stable": stable,
         "range_label": VAL_LABEL[row_lo] if stable else f"{VAL_LABEL[row_lo]} bis {VAL_LABEL[row_hi]}",
         "metric": metric, "quality": grade, "quality_why": qwhy,
@@ -483,7 +516,15 @@ def warnings_for(stocks):
     return W
 
 
-def build(raw=None, tickers=None, overrides=None, ref=None):
+def cycle_gap(stocks):
+    """Hinweis auf Titel, deren Zyklik mangels langer Historie nicht geprüft wurde."""
+    unchecked = [s["ticker"] for s in stocks if s.get("category_source") == "Wachstum" and not s.get("slump_years") and s.get("sector") not in CYC_SKIP_SECTORS]
+    if unchecked:
+        return [f"Zyklik nicht geprüft bei {len(unchecked)} Titeln (keine lange Gewinnhistorie): Einteilung nur nach Wachstum. " + ", ".join(unchecked[:12]) + (" …" if len(unchecked) > 12 else "")]
+    return []
+
+
+def build(raw=None, tickers=None, overrides=None, ref=None, sec=None):
     raw = raw or json.loads((ROOT / "data" / "raw.json").read_text(encoding="utf-8"))
     tickers = tickers or load_universe()
     ov = overrides if overrides is not None else read_overrides()
@@ -492,6 +533,7 @@ def build(raw=None, tickers=None, overrides=None, ref=None):
             ref = dt.date.fromisoformat(raw.get("as_of"))
         except (TypeError, ValueError):
             ref = dt.date.today()
+    sec = sec_history.load() if sec is None else sec
     med = sector_medians(raw["stocks"], tickers)
     out, missing = [], []
     for m in tickers:
@@ -500,10 +542,11 @@ def build(raw=None, tickers=None, overrides=None, ref=None):
             missing.append(m["ticker"])
             continue
         r = merge_override(r, ov.get(m["ticker"]))
+        r = dict(r, sec_years=(sec.get(m["ticker"]) or {}).get("years"))
         if r.get("sector") in med:
             r = dict(r, peer_pe=med[r["sector"]][0], peer_n=med[r["sector"]][1])
         out.append(evaluate(m["ticker"], m, r, ref))
-    return {"as_of": raw.get("as_of"), "generated_utc": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "missing": missing, "errors": raw.get("errors", {}), "warnings": warnings_for(out), "stocks": out}
+    return {"as_of": raw.get("as_of"), "generated_utc": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "missing": missing, "errors": raw.get("errors", {}), "warnings": warnings_for(out) + cycle_gap(out), "stocks": out}
 
 
 def write_history(res, path=None):
