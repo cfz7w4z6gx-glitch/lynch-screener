@@ -15,7 +15,7 @@ src/portfolio.py     Musterdepot (init, propose, order, fill, apply, mark) -> da
 docs/portfolio.html  Depot-Dashboard
 docs/index.html      Dashboard (liest docs/lynch.json), per GitHub Pages
 .github/workflows/lynch.yml   werktags automatisch, committet die Ergebnisse
-tests/               pytest (141 Tests)
+tests/               pytest (144 Tests)
 ```
 
 ## Einrichtung
@@ -121,8 +121,9 @@ Neustart 21.12.2026, 30.000 USD, Benchmark SPY (S&P 500), nur Long, ganze Stück
 - **Stalwart:** S7 PEG über 1 („P > E“) oder KGV über 130 % des eigenen Mehrjahresschnitts bei gleichzeitig nicht niedrigerem Sektor-Median (Schwelle eigene Annahme) · S8 +50 % (Playbook: 30–50 % mitnehmen, in den nächsten Stalwart rotieren).
 - **Zykliker:** S1 sehr teuer auf normalisiertem Gewinn · S4 Gewinn-Peak · S9 Konsens erwartet mehr als 5 % Gewinnrückgang und Lager wächst schneller als Umsatz.
 - **Turnaround:** S10 Lager wächst mehr als doppelt so schnell wie Umsatz · S11 Schulden sanken und steigen wieder (yfinance liefert meist nur ~5 Quartale, geprüft werden 3 Rückgänge statt 5).
-- **Alle:** S2 ≥ 5 verfehlte Tests · S3 Kategoriewechsel mit Bewertung ab „Fair“ · S5 Story-Status „gebrochen“ (Memo: bei geänderten Fundamentaldaten Fehler verkaufen).
-- **Prüfungen (`REVIEW`):** fehlende Daten (R1), nicht bewertbar (R2), Datenqualität C (R3), Story „dubios“ (R4), Fast Grower mit Bruttomarge −3 PP oder schlechter (R5), Turnaround über +100 % (R6). Kürzung auf 10 % bei Gewicht > 12 %. Kein Stoppkurs; Drawdown ab −20 % löst nur einen Alarm aus.
+- **Alle:** S2 ≥ 5 verfehlte Tests · S3 Kategoriewechsel mit Bewertung ab „Fair“ (außer R7) · S5 Story-Status „gebrochen“ (Memo: bei geänderten Fundamentaldaten Fehler verkaufen).
+- **Neu erkannte Zykliker (R7, eigene Annahme):** Stuft erst die Gewinnhistorie eine gehaltene Wachstumsaktie zum Zykliker um, lösen S1, S3 und S4 der Zykliker-Sicht keinen Verkauf aus. Der Jahresabschluss kommt spät im Zyklus, und der Mehrjahresschnitt überzeichnet die Bewertung bei dauerhaft gestiegenem Gewinn. Die Verkaufsregeln der Kaufkategorie (z. B. PEG über 2) sowie S2, S5 und S9 gelten weiter. R7 erscheint, bis verkauft ist oder die Einstufung wegfällt. Manuell gesetzte Zykliker sind nicht betroffen.
+- **Prüfungen (`REVIEW`):** fehlende Daten (R1), nicht bewertbar (R2), Datenqualität C (R3), Story „dubios“ (R4), Fast Grower mit Bruttomarge −3 PP oder schlechter (R5), Turnaround über +100 % (R6), neu als Zykliker erkannt (R7). Kürzung auf 10 % bei Gewicht > 12 %. Kein Stoppkurs; Drawdown ab −20 % löst nur einen Alarm aus.
 
 **Story-Status (feste Definitionen):** `intakt` = der Kaufgrund gilt unverändert, Risiken stehen nur als Notiz. `dubios` = eine konkrete, messbare Säule der These ist belegbar geschwächt (z. B. Prognosesenkung, fehlende Finanzierung); das löst nur einen Review-Punkt (R4) und bei Fast Growern ab +50 % den Verkauf (S6) aus, sperrt aber keinen Kauf. `gebrochen` = die These ist widerlegt; das löst Verkauf (S5) und Kaufsperre aus. Governance- oder Personalrisiken allein sind kein „dubios“.
 

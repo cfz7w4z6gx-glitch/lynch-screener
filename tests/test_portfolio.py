@@ -460,3 +460,34 @@ def test_create_orders_reserves_cash_so_nothing_is_ordered_twice():
     again = P.propose(cfg, S, eff, None, "2026-12-21")
     assert "AAA" not in [p["ticker"] for p in again["proposals"] if p["action"] == "BUY"]
     assert P.cash_from(cfg, eff) == 2000.0 - first[0]["shares"] * 100.0
+
+
+# ---- Neu erkannte Zykliker: Prüfung statt Verkauf
+def cyc_new(**kw):
+    base = dict(category="cyclical", category_label="Cyclical", category_source="Gewinnhistorie", row=4, row_label="Sehr teuer", row_lo=1, row_hi=4,
+                metric="norm. KGV 103.9", peg=0.66, flags=["Letzter Jahresgewinn 2.1× über Mehrjahresschnitt: Peak-Risiko"])
+    return st("AAA", **dict(base, **kw))
+
+
+def test_newly_cyclical_holding_is_reviewed_not_sold():
+    for cat in ("fast_grower", "stalwart"):
+        held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0, category=cat)]
+        assert acts(props(stocks(cyc_new()), held)) == [("REVIEW", "R7")]
+        assert acts(props(stocks(cyc_new(row=5, row_label="Nicht bewertbar", row_lo=5, row_hi=5, metric="norm. KGV n.m.")), held)) == [("REVIEW", "R7")]
+    assert acts(props(stocks(cyc_new(peg=None)), held)) == [("REVIEW", "R7")]
+
+
+def test_newly_cyclical_keeps_other_sell_rules():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
+    sells = lambda s, **kw: [p["rule"] for p in props(stocks(s), held, **kw) if p["action"] == "SELL"]
+    assert sells(cyc_new(peg=2.4)) == ["S1"]                                   # auch nach PEG zu teuer
+    assert sells(cyc_new(fail=5)) == ["S2"]
+    assert sells(cyc_new(), stories=story("gebrochen")) == ["S5"]
+    assert sells(cyc_new(eps_outlook_pct=-12.0, inventory_red=True)) == ["S9"]
+
+
+def test_manual_or_bought_cyclical_still_sells():
+    held = [trade("2026-12-01", "AAA", "BUY", 10, 100.0)]
+    assert [p["action"] for p in props(stocks(cyc_new(category_source="manuell")), held)][0] == "SELL"
+    heldc = [trade("2026-12-01", "AAA", "BUY", 10, 100.0, category="cyclical")]
+    assert [p["action"] for p in props(stocks(cyc_new()), heldc)][0] == "SELL"
