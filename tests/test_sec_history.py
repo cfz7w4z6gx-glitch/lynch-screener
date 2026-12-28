@@ -113,3 +113,10 @@ def test_no_contact_skips_and_keeps_file(monkeypatch, capsys):
     monkeypatch.setattr(sh, "get_json", lambda u: 1 / 0)
     sh.main()
     assert "nicht gesetzt" in capsys.readouterr().out
+
+
+def test_defensive_sector_is_exempt_and_loss_is_named():
+    assert ev(rec(NVDA, sector="Healthcare"))["category"] == "fast_grower"
+    f = facts({2020: 100, 2021: -50, 2022: 100, 2023: 40, 2024: 60}, {2020: 500, 2021: 400, 2022: 500, 2023: 450, 2024: 460})
+    s = ev(rec(f))
+    assert s["category"] == "cyclical" and any("2021-01: Verlust, Umsatz -20 %" in x for x in s["flags"])

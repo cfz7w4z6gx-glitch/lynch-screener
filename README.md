@@ -15,7 +15,7 @@ src/portfolio.py     Musterdepot (init, propose, order, fill, apply, mark) -> da
 docs/portfolio.html  Depot-Dashboard
 docs/index.html      Dashboard (liest docs/lynch.json), per GitHub Pages
 .github/workflows/lynch.yml   werktags automatisch, committet die Ergebnisse
-tests/               pytest (136 Tests)
+tests/               pytest (137 Tests)
 ```
 
 ## Einrichtung
@@ -36,7 +36,7 @@ Offen: Yahoos `forwardPE` bezieht sich laut Doku auf das nächste Geschäftsjahr
 
 **Zykliker-Erkennung.** Ein Titel wird automatisch zum Zykliker, wenn in den letzten 10 Geschäftsjahren mindestens zweimal der Jahresüberschuss um ≥ 30 % fiel **und** der Umsatz im selben Jahr höchstens 2 % wuchs. Die Umsatzbedingung trennt Nachfragezyklen von Übernahme-, Steuer- und Einmaleffekten (Broadcom 2019 und 2024 zählt nicht). Genau ein Treffer ergibt nur den Hinweis „Zyklik prüfen“.
 - **Eigene Annahmen:** Alle Schwellen (`CYC_*` in `src/lynch.py`) sind gesetzt, nicht von Lynch und nicht statistisch kalibriert.
-- `category_override` hat Vorrang; Finanzwerte und `not_rated` sind ausgenommen. Ohne SEC-Daten gilt die alte Einteilung nach Wachstum.
+- `category_override` hat Vorrang; Finanzwerte, defensive Sektoren (Gesundheit, Basiskonsum, Versorger) und `not_rated` sind ausgenommen, weil Einbrüche dort meist aus Abschreibungen, Steuern oder Übernahmen stammen (Merck 2017 und 2023). Ohne SEC-Daten gilt die alte Einteilung nach Wachstum.
 - Voraussetzung: GitHub-Secret `SEC_CONTACT` (Name und E-Mail, Vorgabe der SEC für automatische Abrufe). Ohne Secret wird der Abruf übersprungen, das Dashboard nennt die ungeprüften Titel.
 - Quelle: SEC-Pflichtmeldungen, Jahresüberschuss statt EPS (keine Split-Probleme). Jahre direkt nach einem Verlust sind nicht bewertbar.
 - Der Test „Gewinnhistorie stetig“ und der normalisierte Gewinn nutzen weiterhin die etwa 4 Yahoo-Jahre.

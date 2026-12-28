@@ -21,6 +21,6 @@ print("FINANZ", [t for t in b if (raw["stocks"].get(t) or {}).get("sector")=="Fi
 cfg=pf.load_config(); tr=pf.read_trades()+pf.pending_as_trades(pf.read_orders())
 for n,s in (("ALT",a),("NEU",b)):
     r=pf.propose(cfg,s,tr,pf.read_stories(),raw["as_of"])
-    print("DEPOT",n,[(p["action"],p["ticker"],p["rule"],p["reason"][:90]) for p in r["proposals"]],"Kandidaten",r["n_candidates"])
+    print("DEPOT",n,[(p["action"],p["ticker"],p["rule"],p["reason"][:90]) for p in r["proposals"]],"Kandidaten",r["n_candidates"],[t for t,x in s.items() if pf.eligible(cfg,x)[0]])
 for t in list(pf.positions_from(tr))+["NVDA","AMD","MU"]:
     print("REIHE",t,b.get(t,{}).get("category_label"),[(y["end"][:7],round(y["ni"]/1e6),y["ni_chg"],y["rev_chg"]) for y in (sec.get(t) or {}).get("years",[])])

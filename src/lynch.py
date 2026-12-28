@@ -30,6 +30,8 @@ CYC_NI_DROP = -30.0      # Gewinnrückgang ggü. Vorjahr in %, ab dem ein Einbru
 CYC_REV_MAX = 2.0        # nur wenn der Umsatz höchstens so stark wuchs: trennt Nachfragezyklen von Übernahme-, Steuer- und Einmaleffekten
 CYC_HITS = 2             # so viele Einbrüche in CYC_YEARS Jahren machen einen Titel zum Zykliker
 CYC_YEARS = 10
+# Finanzwerte: Umsatz nicht vergleichbar. Defensive Sektoren: Einbrüche stammen meist aus Abschreibungen, Steuern oder Übernahmen (Beispiel Merck 2017/2023)
+CYC_SKIP_SECTORS = BANK_SECTORS + ("Healthcare", "Consumer Defensive", "Utilities")
 
 
 def ok(x):
@@ -118,7 +120,7 @@ def profit_slumps(r):
 
 
 def slump_text(hits):
-    return ", ".join(f"GJ bis {h['end'][:7]}: Gewinn {h['ni_chg']:.0f} %, Umsatz {h['rev_chg']:+.0f} %" for h in hits)
+    return ", ".join(f"GJ bis {h['end'][:7]}: " + ("Verlust" if h["ni"] < 0 else f"Gewinn {h['ni_chg']:.0f} %") + f", Umsatz {h['rev_chg']:+.0f} %" for h in hits)
 
 
 def eps_track(r):
@@ -380,8 +382,8 @@ def evaluate(ticker, meta, r, ref=None):
     g = gi["g"]
     override = meta.get("category_override") or None
     cat = auto_category(g, override)
-    # Wiederholte Gewinneinbrüche bei stagnierendem Umsatz -> Zykliker. Manuelle Vorgabe und Finanzwerte (Umsatz nicht vergleichbar) bleiben unberührt.
-    slumps = None if r.get("sector") in BANK_SECTORS else profit_slumps(r)
+    # Wiederholte Gewinneinbrüche bei stagnierendem Umsatz -> Zykliker. Manuelle Vorgabe und CYC_SKIP_SECTORS bleiben unberührt.
+    slumps = None if r.get("sector") in CYC_SKIP_SECTORS else profit_slumps(r)
     auto_cyc = bool(slumps and not override and not r.get("not_rated") and len(slumps["hits"]) >= CYC_HITS)
     growth_cat = cat
     if auto_cyc:
@@ -516,7 +518,7 @@ def warnings_for(stocks):
 
 def cycle_gap(stocks):
     """Hinweis auf Titel, deren Zyklik mangels langer Historie nicht geprüft wurde."""
-    unchecked = [s["ticker"] for s in stocks if s.get("category_source") == "Wachstum" and not s.get("slump_years") and s.get("sector") not in BANK_SECTORS]
+    unchecked = [s["ticker"] for s in stocks if s.get("category_source") == "Wachstum" and not s.get("slump_years") and s.get("sector") not in CYC_SKIP_SECTORS]
     if unchecked:
         return [f"Zyklik nicht geprüft bei {len(unchecked)} Titeln (keine lange Gewinnhistorie): Einteilung nur nach Wachstum. " + ", ".join(unchecked[:12]) + (" …" if len(unchecked) > 12 else "")]
     return []
