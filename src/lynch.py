@@ -514,6 +514,14 @@ def warnings_for(stocks):
     return W
 
 
+def cycle_gap(stocks):
+    """Hinweis auf Titel, deren Zyklik mangels langer Historie nicht geprüft wurde."""
+    unchecked = [s["ticker"] for s in stocks if s.get("category_source") == "Wachstum" and not s.get("slump_years") and s.get("sector") not in BANK_SECTORS]
+    if unchecked:
+        return [f"Zyklik nicht geprüft bei {len(unchecked)} Titeln (keine lange Gewinnhistorie): Einteilung nur nach Wachstum. " + ", ".join(unchecked[:12]) + (" …" if len(unchecked) > 12 else "")]
+    return []
+
+
 def build(raw=None, tickers=None, overrides=None, ref=None, sec=None):
     raw = raw or json.loads((ROOT / "data" / "raw.json").read_text(encoding="utf-8"))
     tickers = tickers or load_universe()
@@ -536,7 +544,7 @@ def build(raw=None, tickers=None, overrides=None, ref=None, sec=None):
         if r.get("sector") in med:
             r = dict(r, peer_pe=med[r["sector"]][0], peer_n=med[r["sector"]][1])
         out.append(evaluate(m["ticker"], m, r, ref))
-    return {"as_of": raw.get("as_of"), "generated_utc": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "missing": missing, "errors": raw.get("errors", {}), "warnings": warnings_for(out), "stocks": out}
+    return {"as_of": raw.get("as_of"), "generated_utc": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat(), "missing": missing, "errors": raw.get("errors", {}), "warnings": warnings_for(out) + cycle_gap(out), "stocks": out}
 
 
 def write_history(res, path=None):

@@ -100,3 +100,16 @@ def test_update_keeps_old_data_on_error():
         raise OSError("weg")
     out, st = sh.update(uni, dict(cache), down, REF, pause=0)
     assert out["A"]["years"] == [1] and "*" in st
+
+
+def test_dashboard_names_unchecked_titles():
+    w = lynch.cycle_gap([dict(ev(rec(None)), ticker="AAA"), dict(ev(rec(NVDA)), ticker="BBB"), dict(ev(rec(None, sector="Financial Services")), ticker="CCC")])
+    hit = [x for x in w if "Zyklik nicht geprüft" in x]
+    assert len(hit) == 1 and "AAA" in hit[0] and "BBB" not in hit[0] and "CCC" not in hit[0]
+
+
+def test_no_contact_skips_and_keeps_file(monkeypatch, capsys):
+    monkeypatch.setattr(sh, "CONTACT", "")
+    monkeypatch.setattr(sh, "get_json", lambda u: 1 / 0)
+    sh.main()
+    assert "nicht gesetzt" in capsys.readouterr().out

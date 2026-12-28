@@ -6,7 +6,7 @@ Nicht-US-Firmen mit 20-F/40-F sind enthalten, sofern sie XBRL melden. Fehlende D
 
 Je Titel wird höchstens alle MAX_AGE_DAYS neu geladen. Schlägt ein Abruf fehl, bleibt der letzte Stand erhalten.
 """
-import datetime as dt, json, sys, time, urllib.error, urllib.request
+import datetime as dt, json, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -14,8 +14,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from universe import load_universe
 
 OUT = ROOT / "data" / "sec_history.json"
-# Die SEC verlangt eine Kontaktangabe im User-Agent und höchstens 10 Abrufe je Sekunde
-UA = "lynch-screener cfz7w4z6gx-glitch@users.noreply.github.com"
+# Die SEC verlangt eine echte Kontaktangabe (Name und E-Mail) im User-Agent und höchstens 10 Abrufe je Sekunde; sonst antwortet sie mit 403.
+# Sie kommt aus dem GitHub-Secret SEC_CONTACT und steht nie im Repo.
+CONTACT = os.environ.get("SEC_CONTACT", "").strip()
 TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
 FACTS_URL = "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json"
 MAX_AGE_DAYS = 7
@@ -28,7 +29,7 @@ REV_TAGS = (("us-gaap", "RevenueFromContractWithCustomerExcludingAssessedTax"), 
 
 
 def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    req = urllib.request.Request(url, headers={"User-Agent": CONTACT})
     with urllib.request.urlopen(req, timeout=60) as resp:
         return json.loads(resp.read().decode("utf-8"))
 
@@ -117,6 +118,9 @@ def update(universe, cache, fetch=get_json, today=None, pause=0.15):
 
 
 def main():
+    if "@" not in CONTACT:
+        print("SEC_CONTACT nicht gesetzt: SEC-Historie übersprungen, vorhandener Stand bleibt")
+        return
     uni = load_universe()
     cache, status = update(uni, load())
     OUT.parent.mkdir(exist_ok=True)

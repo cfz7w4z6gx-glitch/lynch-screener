@@ -32,6 +32,8 @@ jobs:
         run: python src/fetch_data.py
       - name: Gewinnhistorie (SEC, je Titel wöchentlich)
         continue-on-error: true
+        env:
+          SEC_CONTACT: ${{ secrets.SEC_CONTACT }}
         run: python src/sec_history.py
       - name: Lynch-Tests rechnen
         run: python src/lynch.py
