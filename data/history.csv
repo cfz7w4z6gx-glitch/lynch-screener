@@ -943,3 +943,121 @@ date,ticker,category,row_label,stable,peg,growth,quality,price
 2026-12-29,GOOS,slow_grower,Nicht bewertbar,1,,-12.73,C,6.91
 2026-12-29,ETY,stalwart,Nicht bewertbar,1,,,C,13.09
 2026-12-29,BHK,stalwart,Nicht bewertbar,1,,,C,8.18
+2026-12-30,NVDA,cyclical,Teuer,0,0.274,30.71,A,140.11
+2026-12-30,AAPL,stalwart,Sehr teuer,1,3.029,10.72,A,343.4
+2026-12-30,GOOGL,fast_grower,Günstig,1,0.863,21.39,A,285.55
+2026-12-30,MSFT,fast_grower,Günstig,1,0.86,22.17,A,461.84
+2026-12-30,AMZN,fast_grower,Günstig,1,0.842,29.78,A,273.99
+2026-12-30,TSM,fast_grower,Günstig,0,0.704,20.77,A,342.59
+2026-12-30,AVGO,fast_grower,Sehr günstig,1,0.351,36.85,B,397.98
+2026-12-30,META,fast_grower,Fair,1,1.035,19.63,A,722.07
+2026-12-30,TSLA,cyclical,Sehr teuer,1,3.211,55.39,A,384.24
+2026-12-30,BRK.B,asset_play,Nicht bewertbar,1,,3.8,B,590.88
+2026-12-30,LLY,stalwart,Sehr teuer,0,2.288,11.6,B,1350.39
+2026-12-30,MU,cyclical,Fair,0,0.224,15.3,B,712.35
+2026-12-30,JPM,cyclical,Fair,1,1.106,10.99,A,311.19
+2026-12-30,WMT,stalwart,Sehr teuer,1,3.458,11.17,A,124.61
+2026-12-30,AMD,fast_grower,Günstig,1,0.651,41.52,A,476.95
+2026-12-30,ASML,cyclical,Sehr teuer,0,0.876,24.5,B,1375.28
+2026-12-30,V,stalwart,Teuer,1,1.897,13.74,A,446.89
+2026-12-30,XOM,cyclical,Fair,1,,-12.09,A,162.84
+2026-12-30,JNJ,stalwart,Teuer,0,1.676,13.79,A,259.8
+2026-12-30,MA,stalwart,Teuer,0,1.964,15.0,A,683.18
+2026-12-30,INTC,turnaround,Sehr teuer,1,0.619,51.74,A,57.5
+2026-12-30,ABBV,stalwart,Sehr teuer,0,2.004,9.07,A,295.04
+2026-12-30,CSCO,stalwart,Sehr teuer,1,2.653,8.41,A,134.95
+2026-12-30,BAC,cyclical,Fair,1,1.043,8.78,B,47.19
+2026-12-30,AMAT,cyclical,Teuer,0,0.492,24.45,B,298.04
+2026-12-30,COST,stalwart,Sehr teuer,1,4.271,9.87,A,1056.83
+2026-12-30,CAT,cyclical,Teuer,0,0.997,18.2,A,584.0
+2026-12-30,CVX,cyclical,Fair,1,,-9.58,A,215.13
+2026-12-30,UNH,turnaround,Sehr günstig,1,0.985,15.19,B,353.85
+2026-12-30,LRCX,cyclical,Sehr teuer,0,0.635,23.3,B,181.22
+2026-12-30,GE,cyclical,Sehr teuer,1,2.83,13.4,B,354.47
+2026-12-30,HSBC,cyclical,Fair,1,0.955,8.7,A,77.76
+2026-12-30,KO,slow_grower,Sehr teuer,1,4.067,6.59,B,94.7
+2026-12-30,PG,slow_grower,Sehr teuer,1,4.364,5.4,A,175.31
+2026-12-30,MS,cyclical,Fair,0,2.757,4.45,B,166.79
+2026-12-30,HD,slow_grower,Sehr teuer,1,2.967,7.1,A,330.36
+2026-12-30,ORCL,fast_grower,Sehr günstig,1,0.33,32.1,B,115.26
+2026-12-30,GS,cyclical,Fair,0,2.288,4.8,B,813.62
+2026-12-30,MRK,slow_grower,Sehr teuer,0,3.423,4.5,B,138.08
+2026-12-30,PM,stalwart,Teuer,0,1.973,10.45,A,185.67
+2026-12-30,NVS,stalwart,Fair,0,1.168,13.0,B,151.08
+2026-12-30,PLTR,fast_grower,Teuer,0,1.403,57.88,B,208.53
+2026-12-30,NFLX,fast_grower,Günstig,1,0.875,19.17,A,63.03
+2026-12-30,RY,cyclical,Teuer,1,1.47,8.95,A,183.32
+2026-12-30,RTX,stalwart,Sehr teuer,1,2.361,10.95,A,208.96
+2026-12-30,DELL,stalwart,Günstig,1,0.796,12.85,A,357.18
+2026-12-30,ARM,fast_grower,Teuer,1,1.565,37.15,B,179.79
+2026-12-30,KLAC,cyclical,Sehr teuer,0,0.953,20.75,A,139.43
+2026-12-30,AM,fast_grower,Sehr günstig,0,0.296,44.79,B,21.44
+2026-12-30,HMY,fast_grower,Sehr günstig,1,0.069,57.37,B,14.08
+2026-12-30,AMKR,slow_grower,Nicht bewertbar,1,,-5.58,C,30.235
+2026-12-30,CBC,stalwart,Teuer,0,1.473,11.23,B,34.05
+2026-12-30,PACS,stalwart,Sehr teuer,0,2.223,8.13,B,51.58
+2026-12-30,ELPC,stalwart,Teuer,0,1.509,9.73,B,10.66
+2026-12-30,GAP,cyclical,Fair,1,0.993,7.6,C,18.88
+2026-12-30,SSL,cyclical,Fair,1,,-3.14,C,11.24
+2026-12-30,EDU,fast_grower,Sehr günstig,0,0.297,30.75,B,44.91
+2026-12-30,SUPN,slow_grower,Nicht bewertbar,1,,-1.85,C,33.9
+2026-12-30,UGP,slow_grower,Nicht bewertbar,1,,-11.79,C,5.79
+2026-12-30,SGHC,stalwart,Fair,0,1.165,11.19,C,11.72
+2026-12-30,CMBT,cyclical,Fair,1,,-31.09,C,21.71
+2026-12-30,AG,slow_grower,Sehr teuer,0,2.299,5.45,C,10.9
+2026-12-30,VIST,fast_grower,Sehr günstig,0,0.237,20.36,B,52.54
+2026-12-30,ACT,slow_grower,Sehr teuer,0,2.649,3.14,B,41.95
+2026-12-30,BVN,cyclical,Fair,1,,-4.73,C,20.4
+2026-12-30,BILI,fast_grower,Sehr günstig,1,0.387,24.75,C,11.64
+2026-12-30,REYN,slow_grower,Sehr teuer,1,2.574,5.46,B,23.93
+2026-12-30,HAFN,slow_grower,Nicht bewertbar,1,,-24.23,C,9.14
+2026-12-30,PEGA,stalwart,Fair,0,1.035,11.67,C,28.4
+2026-12-30,TRMD,cyclical,Fair,1,,-28.07,C,40.68
+2026-12-30,BMA,fast_grower,Sehr günstig,0,0.343,19.06,C,58.75
+2026-12-30,DLO,fast_grower,Sehr günstig,1,0.41,27.77,B,12.68
+2026-12-30,BWLP,slow_grower,Nicht bewertbar,1,,-1.61,C,24.41
+2026-12-30,COLM,slow_grower,Nicht bewertbar,1,,-11.59,B,67.26
+2026-12-30,WOR,cyclical,Fair,1,,-1.97,C,66.33
+2026-12-30,SBLK,cyclical,Fair,1,,-31.33,C,29.79
+2026-12-30,AD,cyclical,Sehr teuer,1,,-35.18,C,36.91
+2026-12-30,LIF,fast_grower,Fair,0,1.01,21.63,C,39.2
+2026-12-30,AYA,fast_grower,Sehr günstig,1,0.043,217.48,C,21.42
+2026-12-30,CRK,cyclical,Fair,0,5.634,5.04,C,10.33
+2026-12-30,SLDE,slow_grower,Nicht bewertbar,1,,-5.76,C,26.55
+2026-12-30,HTGC,stalwart,Sehr günstig,0,0.485,17.07,C,16.13
+2026-12-30,ARLP,cyclical,Fair,0,5.864,1.27,C,22.645
+2026-12-30,AB,slow_grower,Teuer,0,1.874,4.71,B,31.98
+2026-12-30,MCHB,slow_grower,Teuer,1,1.641,6.99,B,12.52
+2026-12-30,KYIV,stalwart,Sehr günstig,1,0.013,14.63,C,12.24
+2026-12-30,CHA,slow_grower,Fair,0,1.18,7.32,C,13.98
+2026-12-30,NAD,stalwart,Nicht bewertbar,1,,,C,9.59
+2026-12-30,CRCT,slow_grower,Nicht bewertbar,1,,-12.3,C,10.48
+2026-12-30,NVG,stalwart,Nicht bewertbar,1,,,C,10.05
+2026-12-30,BKE,slow_grower,Nicht bewertbar,1,,-6.81,C,39.57
+2026-12-30,GAB,stalwart,Nicht bewertbar,1,,,C,5.19
+2026-12-30,UPST,fast_grower,Sehr günstig,1,0.102,57.29,C,17.065
+2026-12-30,CEPU,stalwart,Sehr günstig,0,0.477,15.46,C,12.4
+2026-12-30,RQI,stalwart,Nicht bewertbar,1,,,C,11.83
+2026-12-30,EFC,slow_grower,Nicht bewertbar,1,,-6.0,C,11.64
+2026-12-30,NAT,cyclical,Teuer,1,,-4.66,C,8.18
+2026-12-30,BDJ,stalwart,Nicht bewertbar,1,,,C,8.05
+2026-12-30,AGRO,slow_grower,Nicht bewertbar,1,,-18.65,C,8.6
+2026-12-30,TK,stalwart,Sehr teuer,0,2.387,14.14,C,14.51
+2026-12-30,NVGS,stalwart,Fair,0,0.94,11.94,B,20.47
+2026-12-30,LOMA,fast_grower,Sehr günstig,0,0.436,28.63,C,9.77
+2026-12-30,BKV,fast_grower,Sehr günstig,0,0.152,25.87,C,10.7
+2026-12-30,FLNG,slow_grower,Nicht bewertbar,1,,-21.13,C,22.16
+2026-12-30,GOLD,slow_grower,Sehr teuer,0,3.472,2.83,C,36.7
+2026-12-30,AFYA,stalwart,Sehr günstig,0,0.342,17.79,B,12.09
+2026-12-30,OCSL,slow_grower,Nicht bewertbar,1,,-14.95,C,11.235
+2026-12-30,SWBI,cyclical,Teuer,1,,-11.44,C,16.61
+2026-12-30,SB,slow_grower,Nicht bewertbar,1,,-28.96,C,8.97
+2026-12-30,NXP,stalwart,Nicht bewertbar,1,,,C,12.76
+2026-12-30,GPRK,cyclical,Fair,0,0.232,26.41,C,7.79
+2026-12-30,HSHP,stalwart,Nicht bewertbar,1,,,C,17.77
+2026-12-30,AEBI,fast_grower,Sehr günstig,1,0.076,103.47,C,9.25
+2026-12-30,MG,fast_grower,Günstig,0,0.608,28.28,C,20.3
+2026-12-30,ABX,slow_grower,Nicht bewertbar,1,,-3.09,C,6.21
+2026-12-30,GOOS,slow_grower,Nicht bewertbar,1,,-12.73,C,6.78
+2026-12-30,ETY,stalwart,Nicht bewertbar,1,,,C,12.97
+2026-12-30,BHK,stalwart,Nicht bewertbar,1,,,C,8.15
